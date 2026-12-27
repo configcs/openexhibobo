@@ -1,0 +1,162 @@
+{
+  "GA": {
+    "fields": {},
+    "methods": {
+      "w(Lio/netty/channel/ChannelHandlerContext;Lio/netty/buffer/ByteBuf;Ljava/util/List;)V": "encode"
+    }
+  },
+  "H7": {
+    "fields": {
+      "w:J": "HEARTBEAT_INTERVAL_MS"
+    },
+    "methods": {}
+  },
+  "eD": {
+    "fields": {},
+    "methods": {
+      "J()LqE;": "createDecoder",
+      "a()LGA;": "createEncoder",
+      "N()Ljava/lang/String;": "getDecoderName",
+      "f()Ljava/lang/String;": "getEncoderName",
+      "Q()Ljava/lang/String;": "getDecompressName",
+      "F()Ljava/lang/String;": "getCompressName",
+      "V()Lcom/viaversion/viaversion/api/connection/UserConnection;": "getUserConnection"
+    }
+  },
+  "eo": {
+    "fields": {},
+    "methods": {
+      "N()Ljava/lang/String;": "getDecoderName",
+      "f()Ljava/lang/String;": "getEncoderName",
+      "Q()Ljava/lang/String;": "getDecompressName",
+      "F()Ljava/lang/String;": "getCompressName"
+    }
+  },
+  "i": {
+    "fields": {},
+    "methods": {
+      "G(Ljava/lang/Runnable;)LyP;": "executeTask",
+      "t(Ljava/lang/Runnable;J)LyP;": "scheduleRepeatingTask",
+      "A(Ljava/lang/Runnable;)LyP;": "runSyncTask",
+      "d(Ljava/lang/Runnable;J)LyP;": "scheduleDelayedTask",
+      "Z(Ljava/lang/Runnable;J)LyP;": "runRepeatingSyncTask",
+      "i()Ler;": "getViaVersionConfigImpl"
+    }
+  },
+  "net/DI": {
+    "fields": {},
+    "methods": {
+      "k(Lnet/minecraft/util/h;Lnet/minecraft/util/QW;)Z": "clickBlock",
+      "H(Lnet/minecraft/entity/player/s;Lnet/minecraft/world/e;Lnet/minecraft/item/aM;)Z": "sendUseItemWithEvent",
+      "C(Lnet/minecraft/client/entity/a;Lnet/minecraft/client/multiplayer/R;Lnet/minecraft/item/aM;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/T;Lnet/minecraft/util/m;)Z": "onPlayerRightClick"
+    }
+  },
+  "net/DS": {
+    "fields": {},
+    "methods": {
+      "N(I)Ljava/lang/String;": "getSourceName",
+      "g(I)Ljava/lang/String;": "getTypeName",
+      "i(I)Ljava/lang/String;": "getSeverityName"
+    }
+  },
+  "net/Q": {
+    "fields": {},
+    "methods": {
+      "W(Lnet/minecraft/util/h;)Lnet/minecraft/world/biome/d;": "getBiomeGenForCoords"
+    }
+  },
+  "net/S": {
+    "fields": {},
+    "methods": {
+      "A(Lnet/T1;)V": "putBakedQuad"
+    }
+  },
+  "net/TZ": {
+    "fields": {},
+    "methods": {
+      "F()Lnet/T8;": "getMultiTexID"
+    }
+  },
+  "net/Tm": {
+    "fields": {},
+    "methods": {
+      "b()Ljava/lang/Class;": "getEntityClass",
+      "r(Ljava/lang/Class;)V": "setEntityClass",
+      "T()Lnet/minecraft/util/QZ;": "getTextureLocation",
+      "v(Lnet/minecraft/util/QZ;)V": "setTextureLocation"
+    }
+  },
+  "net/j": {
+    "fields": {},
+    "methods": {
+      "q(Lcom/google/common/base/Optional;)Lcom/google/common/base/Optional;": "apply"
+    }
+  },
+  "net/u": {
+    "fields": {},
+    "methods": {
+      "C()LyF;": "getMatrixState"
+    }
+  },
+  "qE": {
+    "fields": {},
+    "methods": {
+      "A(Lio/netty/channel/ChannelHandlerContext;Lio/netty/buffer/ByteBuf;Ljava/util/List;)V": "decode"
+    }
+  },
+  "t4": {
+    "fields": {},
+    "methods": {
+      "j(Lcom/viaversion/viaversion/api/connection/UserConnection;)Lcom/viaversion/viaversion/api/protocol/version/ProtocolVersion;": "getPlayerProtocolVersion",
+      "H(Lcom/viaversion/viaversion/api/connection/UserConnection;Lio/netty/buffer/ByteBuf;)V": "sendRawPacket"
+    }
+  },
+  "yP": {
+    "fields": {},
+    "methods": {
+      "i()Lcom/viaversion/viaversion/api/scheduler/Task;": "getTask",
+      "U()Lcom/viaversion/viaversion/api/scheduler/TaskStatus;": "getStatus"
+    }
+  },
+  "yb": {
+    "fields": {
+      "c:J": "AUTH_STATE_MAGIC"
+    },
+    "methods": {}
+  },
+  "o2": {
+    "fields": {
+      "k:I": "initialCapacity",
+      "j:Ljava/lang/String;": "charsetName",
+      "c:Ljava/util/concurrent/ConcurrentHashMap;": "encryptedNameMap",
+      "d:Ljava/util/concurrent/ConcurrentHashMap;": "primitiveTypeMap",
+      "e:Z": "DEBUG",
+      "f:Ljava/lang/String;": "separator",
+      "h:Ljava/util/concurrent/ConcurrentHashMap;": "hierarchyCache"
+    },
+    "methods": {
+      "a(Ljava/util/concurrent/ConcurrentHashMap;)V": "loadNameTable",
+      "b(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopB",
+      "c(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopC",
+      "d(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopD",
+      "e(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopE",
+      "f(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopF",
+      "g(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopG",
+      "h(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopH",
+      "i(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopI",
+      "j(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopJ",
+      "k(Ljava/util/concurrent/ConcurrentHashMap;)V": "noopK",
+      "a(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)V": "parseNameEntries",
+      "a(Ljava/lang/String;)Ljava/lang/String;": "resolveClassName",
+      "b(Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/String;": "resolveMethodName",
+      "c(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;": "resolveFieldName",
+      "b(Ljava/lang/String;)Ljava/lang/String;": "lookupNameByKey",
+      "a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "decryptName",
+      "a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;": "lookupInHierarchy",
+      "a(Ljava/lang/Class;)Ljava/lang/String;": "getTypeDescriptor",
+      "b(Ljava/lang/Class;)Ljava/util/ArrayList;": "getClassHierarchy",
+      "b(Ljava/lang/Class;Ljava/util/ArrayList;Ljava/util/concurrent/ConcurrentHashMap;)V": "collectClassHierarchy",
+      "c(Ljava/lang/Class;)Ljava/lang/String;": "getInternalClassName"
+    }
+  }
+}

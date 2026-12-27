@@ -1,0 +1,229 @@
+{
+  "i": {
+    "methods": {
+      "u()Ljava/util/List;": "createVersionList"
+    }
+  },
+  "qE": {
+    "fields": {
+      "q:I": "lastWindowStateId"
+    }
+  },
+  "r6": {
+    "methods": {
+      "m(I)V": "throwNullParameter"
+    }
+  },
+  "rU": {
+    "methods": {
+      "I(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "writeHand",
+      "b(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "writeItemOnBlock",
+      "t(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "writeItemOnBlockWithSequence",
+      "E(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "writeUseItemWithSequence",
+      "e(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "writeUseItemWithRotation",
+      "s(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "writeItemOnBlockWithWorldBorder"
+    }
+  },
+  "UA": {
+    "fields": {
+      "c:Z": "ASSERTIONS_ENABLED"
+    }
+  },
+  "net/Tu": {
+    "fields": {
+      "u:Ljava/util/Map;": "resultMap"
+    },
+    "methods": {
+      "q(Lnet/TM;Lnet/DU;)V": "onResponse",
+      "g(Lnet/TM;Ljava/lang/Exception;)V": "onFailure"
+    }
+  },
+  "net/Du": {
+    "methods": {
+      "q(Lnet/TM;Lnet/DU;)V": "onResponse",
+      "g(Lnet/TM;Ljava/lang/Exception;)V": "onFailure"
+    }
+  },
+  "tM": {
+    "fields": {
+      "k:I": "loadedCount",
+      "I:Ljava/lang/String;": "platformName"
+    },
+    "methods": {
+      "j()V": "notifyPlatformList"
+    }
+  },
+  "U8": {
+    "fields": {
+      "a:Ljava/lang/String;": "CONFIG_FILE_NAME"
+    }
+  },
+  "net/UM": {
+    "methods": {
+      "g(Ljava/lang/Object;)Ljava/lang/String;": "getName"
+    }
+  },
+  "net/DZ": {
+    "fields": {
+      "a:Ljava/lang/String;": "SOURCE_NAME"
+    },
+    "methods": {
+      "q()V": "close",
+      "u(Ljava/lang/String;)Z": "isDirectory"
+    }
+  },
+  "net/Dm": {
+    "methods": {
+      "g(Ljava/lang/Object;)Ljava/lang/String;": "getName"
+    }
+  },
+  "Go": {
+    "fields": {
+      "a:Ljava/lang/String;": "CONFIG_FILE_NAME"
+    }
+  },
+  "er": {
+    "fields": {
+      "f:Ljava/util/List;": "UNSUPPORTED_OPTIONS"
+    }
+  },
+  "rB": {
+    "fields": {
+      "Q:Ljava/lang/String;": "code",
+      "l:Ljava/lang/String;": "message",
+      "N:J": "timestamp"
+    },
+    "methods": {
+      "z()Z": "isInvalidPassword",
+      "C()Z": "isPublicKey",
+      "x()Z": "isBanned",
+      "L()Z": "isInvalidHwid",
+      "b()Z": "isSuccess",
+      "O()Z": "isInvalidUser"
+    }
+  },
+  "GT": {
+    "fields": {
+      "D:Ljava/lang/Object;": "hardwareIdentification",
+      "f:Ljava/lang/String;": "processedUsername"
+    },
+    "methods": {
+      "G()I": "getMagicConstant",
+      "h(Ljava/lang/String;)Ljava/lang/String;": "encryptString",
+      "v(LHm;LGz;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;": "authenticate",
+      "b([B)Ljava/lang/String;": "decodeBytes",
+      "p(Ljava/lang/Object;Z)Ljava/lang/Object;": "runHwidCheck"
+    }
+  },
+  "em": {
+    "methods": {
+      "z(Ljava/lang/String;[B)Z": "isValidClass"
+    }
+  },
+  "Uh": {
+    "methods": {
+      "v()Ljava/lang/String;": "getCertificatePem"
+    }
+  },
+  "rX": {
+    "fields": {
+      "C:Ljava/lang/String;": "manufacturer",
+      "V:Ljava/lang/String;": "serialNumber",
+      "I:Ljava/lang/String;": "model",
+      "e:I": "totalRamGb"
+    },
+    "methods": {
+      "m()I": "getTotalRam"
+    }
+  },
+  "z": {
+    "methods": {
+      "t([B)Ljava/lang/String;": "parseDisplayName",
+      "U([B)Ljava/lang/String;": "parseSerialNumber"
+    }
+  },
+  "t9": {
+    "fields": {
+      "F:Ljava/lang/String;": "name",
+      "n:Ljava/lang/String;": "version",
+      "D:Ljava/lang/String;": "deviceId",
+      "j:Ljava/lang/String;": "vendor"
+    }
+  },
+  "UF": {
+    "methods": {
+      "O(Ljava/lang/String;)Ljava/lang/String;": "normalizeIdentifier"
+    }
+  },
+  "HI": {
+    "fields": {
+      "X:Ljava/lang/String;": "name",
+      "Y:Ljava/lang/String;": "serialNumber"
+    }
+  },
+  "yk": {
+    "fields": {
+      "D:Ljava/lang/String;": "USER_AGENT"
+    },
+    "methods": {
+      "E(Ljava/net/URL;Ljava/lang/String;)Ljava/lang/String;": "getRedirectLocation",
+      "q(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;": "postRequest"
+    }
+  },
+  "ej": {
+    "fields": {
+      "M:Ljava/util/Map;": "CONFIG_BY_AUTH_METHOD",
+      "s:Ljava/lang/String;": "clientId",
+      "u:Ljava/lang/String;": "redirectUri",
+      "d:Ljava/lang/String;": "scope",
+      "S:Ljava/lang/String;": "rpsTicketTemplate"
+    }
+  },
+  "yg": {
+    "fields": {
+      "e:Ljava/lang/String;": "contextPath",
+      "W:Z": "isRunning"
+    },
+    "methods": {
+      "d()V": "start",
+      "O(Z)V": "stop",
+      "Q()Z": "isRunning"
+    }
+  },
+  "rh": {
+    "fields": {
+      "a:Ljava/lang/String;": "ALLOWED_HOST"
+    }
+  },
+  "eN": {
+    "methods": {
+      "l(Ljava/lang/String;)Ljava/util/Map;": "parseQueryParams",
+      "C(Lcom/sun/net/httpserver/HttpExchange;Ljava/lang/String;I)V": "sendResponse"
+    }
+  },
+  "Uw": {
+    "fields": {
+      "m:Ljava/lang/String;": "family",
+      "f:Ljava/lang/String;": "version",
+      "G:Ljava/lang/String;": "buildNumber"
+    }
+  },
+  "Gm": {
+    "methods": {
+      "g()Ljava/lang/String;": "getPrivateKeyPem"
+    }
+  },
+  "Cl": {
+    "fields": {
+      "j:Ljava/lang/String;": "model",
+      "Y:Ljava/lang/String;": "serialNumber"
+    }
+  },
+  "yB": {
+    "fields": {
+      "Z:Ljava/lang/String;": "manufacturer",
+      "S:Ljava/lang/String;": "version",
+      "k:Ljava/lang/String;": "releaseDate"
+    }
+  }
+}

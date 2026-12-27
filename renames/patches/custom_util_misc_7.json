@@ -1,0 +1,435 @@
+{
+  "tD": {
+    "fields": {},
+    "methods": {
+      "O([Ljava/lang/String;)V": "execute"
+    }
+  },
+  "to": {
+    "fields": {
+      "o:Z": "teleportActive",
+      "u:Z": "cancelRequested",
+      "B:Z": "alternateMode",
+      "h:D": "targetX",
+      "D:D": "targetZ",
+      "Y:D": "maxHeight",
+      "R:I": "stage",
+      "m:I": "ticksRemaining"
+    },
+    "methods": {
+      "O([Ljava/lang/String;)V": "execute"
+    }
+  },
+  "tT": {
+    "fields": {},
+    "methods": {
+      "O([Ljava/lang/String;)V": "execute"
+    }
+  },
+  "tC": {
+    "fields": {},
+    "methods": {
+      "O([Ljava/lang/String;)V": "execute"
+    }
+  },
+  "GX": {
+    "fields": {},
+    "methods": {
+      "T(Ljava/lang/String;)V": "deleteConfig",
+      "w()Ljava/util/List;": "getConfigNames",
+      "w(Ljava/lang/String;)V": "saveConfig",
+      "h(Ljava/lang/String;)V": "createConfig",
+      "n(Ljava/lang/String;)V": "loadConfig",
+      "n()Ljava/util/List;": "serializeModules",
+      "N()Ljava/util/List;": "serializeSettings",
+      "D()Ljava/util/List;": "serializeKeybinds",
+      "i(Ljava/util/List;)V": "applyModules",
+      "J(Ljava/util/List;)V": "applySettings",
+      "X(Ljava/util/List;)V": "applyKeybinds"
+    }
+  },
+  "eJ": {
+    "fields": {
+      "T:Z": "fractionalMetrics",
+      "Q:I": "SHADOW_COLOR_DIVISOR",
+      "A:I": "baseColorDivisor",
+      "r:Z": "antialiasing"
+    },
+    "methods": {
+      "p(Ljava/lang/String;)F": "getStringHeight",
+      "B(Ljava/lang/String;FZ)Ljava/lang/String;": "trimStringToWidth",
+      "e(Ljava/lang/String;DDI)V": "drawString",
+      "b(Ljava/lang/String;DDI)V": "drawStringWithShadow",
+      "P(Ljava/lang/String;DDI)V": "drawCenteredString",
+      "N(Ljava/lang/String;)F": "getStringWidth",
+      "v(Ljava/lang/String;DDII)V": "drawStringWithOutline",
+      "f(ILjava/awt/image/BufferedImage;)V": "uploadTexture",
+      "R(Ljava/lang/String;DDIZ)V": "drawStringInternal",
+      "P(C[LO;DD)V": "drawGlyph",
+      "H(Lorg/lwjgl/util/vector/Vector2f;Lorg/lwjgl/util/vector/Vector2f;F)V": "drawLine",
+      "n()V": "initColorTable"
+    }
+  },
+  "GG": {
+    "fields": {
+      "M:Ljava/util/List;": "activeKeyModifiers"
+    },
+    "methods": {
+      "K(Z)V": "handleKeyboardInput",
+      "W(Z)V": "handleMouseInput",
+      "S(IZ)V": "updateKeyModifierState",
+      "v(LUe;LUx;LUx;)V": "replaceKeybind",
+      "a(LUe;LUx;)V": "removeKeybind"
+    }
+  },
+  "_e": {
+    "fields": {},
+    "methods": {
+      "T(Ljava/util/List;)V": "renderNotifications"
+    }
+  },
+  "GN": {
+    "fields": {
+      "v:Ljava/lang/String;": "base64Text",
+      "t:Z": "smoothTexture",
+      "T:I": "x",
+      "g:I": "y",
+      "O:I": "width",
+      "m:I": "height",
+      "f:Ljava/util/Map;": "customTextures"
+    },
+    "methods": {
+      "b(IIIIFFFF)V": "drawWithColor",
+      "T()I": "getHeight",
+      "s(I)V": "setSize",
+      "m(IIII)V": "drawDefault",
+      "N()V": "drawCurrent",
+      "R(Ljava/lang/Object;)V": "deleteTexture",
+      "Y(Ljava/lang/Object;)Ljava/lang/Object;": "getTexture",
+      "H(Ljava/lang/Object;Ljava/awt/image/BufferedImage;)V": "updateTextureImage",
+      "s(Ljava/lang/String;Lnet/minecraft/util/QZ;)V": "setBase64Image",
+      "V(I)V": "setWidth",
+      "A()I": "getY",
+      "F()I": "getWidth",
+      "r()I": "getX",
+      "g()Z": "isSmoothTexture",
+      "I(I)V": "setHeight",
+      "T(Ljava/lang/Object;)V": "bindTexture",
+      "W(Ljava/lang/String;Ljava/lang/String;)V": "setBase64ImageByName",
+      "r(Z)V": "setSmoothTexture",
+      "Z(I)V": "setY",
+      "c()V": "clear",
+      "f(Ljava/lang/Object;II)Ljava/lang/Object;": "createTexture",
+      "m(IIIILnet/minecraft/util/QZ;FFFF)V": "drawTexture",
+      "L()V": "decodeBase64Text",
+      "T(I)V": "setX",
+      "w(Ljava/awt/image/BufferedImage;Ljava/lang/String;)V": "setBufferedImage"
+    }
+  },
+  "_2": {
+    "fields": {
+      "k:Ljava/lang/String;": "AUTH_SCOPES",
+      "D:Z": "authorized",
+      "w:Z": "pollingActive",
+      "U:Z": "playing",
+      "l:J": "tokenExpiryTime",
+      "W:I": "volume",
+      "c:Ljava/lang/String;": "repeatState",
+      "R:Z": "reauthenticating",
+      "G:Z": "forbiddenNotified",
+      "a:Z": "usingFallbackEndpoint",
+      "E:Z": "tokenRefreshFailed",
+      "s:J": "playbackTimestamp",
+      "t:J": "latencyCompensation",
+      "e:J": "adjustedProgress"
+    },
+    "methods": {
+      "a()V": "startAuthThread",
+      "V()V": "startPollingThread",
+      "q()V": "cycleRepeatMode",
+      "b()Z": "isAuthorized",
+      "L()V": "openAuthorizationPage",
+      "A()Z": "completeAuthorization",
+      "I(J)V": "seekToPosition",
+      "s()V": "skipToNextTrack",
+      "R()V": "pausePlayback",
+      "j()V": "togglePlayPause",
+      "z(I)V": "setVolume",
+      "z()V": "restartOrPreviousTrack",
+      "d(Z)V": "setAuthorized",
+      "e()V": "cleanup",
+      "O()V": "resumePlayback",
+      "n(Z)V": "setShuffle",
+      "J()I": "getVolume",
+      "H()V": "initSpotifyApi",
+      "p()V": "pollPlaybackState",
+      "X()V": "handleForbidden"
+    }
+  },
+  "_1": {
+    "fields": {
+      "l:I": "duration",
+      "V:Ljava/lang/String;": "displayText"
+    },
+    "methods": {
+      "s()Z": "hasResources",
+      "y()I": "getDuration"
+    }
+  },
+  "_L": {
+    "fields": {
+      "T:Ljava/util/List;": "waypoints"
+    },
+    "methods": {
+      "c()V": "loadWaypoints",
+      "k()V": "saveWaypoints",
+      "J(Ljava/lang/String;)Z": "containsWaypoint",
+      "b()Ljava/util/List;": "getWaypoints"
+    }
+  },
+  "_Y": {
+    "fields": {
+      "L:Z": "onHypixel",
+      "m:Z": "verified",
+      "q:Ljava/util/List;": "scoreboardLines"
+    },
+    "methods": {
+      "r()Z": "isOnHypixel",
+      "K(Z)V": "setVerified",
+      "k()Z": "isHypixelScoreboard",
+      "o(Ljava/lang/String;)Z": "isScoreboardTitleContaining",
+      "y()Z": "isGameScoreboard",
+      "t()Z": "isGameStarting",
+      "J(Ljava/lang/String;)Z": "isScoreboardLineContaining"
+    }
+  },
+  "t0": {
+    "fields": {
+      "y:Ljava/util/List;": "bannedIps"
+    },
+    "methods": {
+      "V()Ljava/lang/String;": "fetchCurrentIp",
+      "f()V": "checkCurrentIp",
+      "o()V": "reportBannedIp"
+    }
+  },
+  "eQ": {
+    "fields": {
+      "k:J": "lastResetTime",
+      "a:J": "TOLERANCE_MS"
+    },
+    "methods": {
+      "T()V": "reset",
+      "d(J)V": "resetWithDelay",
+      "x()J": "getElapsedTime",
+      "M()J": "getTimeSinceReset",
+      "Q()J": "getCurrentTime"
+    }
+  },
+  "tR": {
+    "fields": {
+      "l:I": "AES_BLOCK_SIZE",
+      "R:Ljava/lang/String;": "cipherText",
+      "V:Ljava/lang/String;": "iv",
+      "d:Ljava/lang/String;": "errorMessage"
+    },
+    "methods": {
+      "y()Z": "hasError",
+      "s(Ljava/lang/String;)Z": "isValidKeyLength",
+      "M([B)Ljava/lang/String;": "toHex"
+    }
+  },
+  "_J": {
+    "fields": {
+      "A:Ljava/lang/String;": "algorithm"
+    },
+    "methods": {
+      "g([BLjava/security/PublicKey;)Ljava/lang/String;": "decryptToString",
+      "Z([B)Ljava/lang/String;": "bytesToString",
+      "G(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "decryptFromPublicKey"
+    }
+  },
+  "e3": {
+    "fields": {
+      "W:I": "GENSALT_DEFAULT_LOG2_ROUNDS",
+      "q:I": "BCRYPT_SALT_LEN",
+      "n:I": "BLOWFISH_NUM_ROUNDS"
+    },
+    "methods": {
+      "Z([BI)Ljava/lang/String;": "encodeBase64",
+      "L([II)V": "encipher",
+      "Y([B[I)I": "streamToWord",
+      "r()V": "initKey",
+      "E([B)V": "expandKey",
+      "A([B[B)V": "expandKeyWithSalt",
+      "n(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "hashPassword"
+    }
+  },
+  "r": {
+    "fields": {},
+    "methods": {
+      "y()Ljava/lang/String;": "getKeyFragment1",
+      "Q()Ljava/lang/String;": "getKeyFragment2",
+      "b()Ljava/lang/String;": "getKeyFragment3",
+      "M()Ljava/lang/String;": "getKeyFragment4",
+      "P()Ljava/lang/String;": "getKeyFragment5",
+      "H()Ljava/lang/String;": "getKeyFragment6",
+      "u()Ljava/lang/String;": "getKeyFragment7"
+    }
+  },
+  "_x": {
+    "fields": {},
+    "methods": {
+      "Y()Ljava/lang/String;": "getKeyFragment1",
+      "k()Ljava/lang/String;": "getKeyFragment2",
+      "L()Ljava/lang/String;": "getKeyFragment3",
+      "U()Ljava/lang/String;": "getKeyFragment4",
+      "q()Ljava/lang/String;": "getKeyFragment5"
+    }
+  },
+  "Hy": {
+    "fields": {},
+    "methods": {
+      "I()Ljava/lang/String;": "getKeyFragment1",
+      "g()Ljava/lang/String;": "getKeyFragment2",
+      "c()Ljava/lang/String;": "getKeyFragment3",
+      "y()Ljava/lang/String;": "getKeyFragment4",
+      "J()Ljava/lang/String;": "getKeyFragment5",
+      "X()Ljava/lang/String;": "getKeyFragment6"
+    }
+  },
+  "rF": {
+    "fields": {
+      "m:Ljava/lang/String;": "url",
+      "i:Ljava/lang/String;": "body",
+      "X:Ljava/lang/String;": "response",
+      "u:Ljava/util/Map;": "params",
+      "W:Ljava/util/Map;": "headers"
+    },
+    "methods": {
+      "H()Ljava/util/Map;": "getHeaders",
+      "a()Ljava/lang/String;": "getPayload",
+      "V()Ljava/util/Map;": "getParams"
+    }
+  },
+  "_B": {
+    "fields": {
+      "M:Ljava/lang/String;": "DEFAULT_USER_AGENT"
+    },
+    "methods": {
+      "g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Ljava/lang/String;": "sendRequest",
+      "O(Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;": "get",
+      "T(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;": "post"
+    }
+  },
+  "rl": {
+    "fields": {},
+    "methods": {
+      "z(Ljava/security/Key;Ljava/lang/String;)Ljava/lang/String;": "encrypt",
+      "R(Ljava/security/Key;Ljava/lang/String;)Ljava/lang/String;": "decrypt",
+      "K(Ljava/lang/String;)Ljava/lang/String;": "decryptWithKeyK",
+      "o(Ljava/lang/String;)Ljava/lang/String;": "decryptWithKeyT"
+    }
+  },
+  "ty": {
+    "fields": {
+      "S:Ljava/lang/Object;": "BYTE_ARRAY_CLASS"
+    },
+    "methods": {
+      "Y([Ljava/lang/Object;)Ljava/lang/Object;": "verifyHardware",
+      "I()Ljava/lang/String;": "getKeyFragment1",
+      "U()Ljava/lang/String;": "getKeyFragment2",
+      "l()Ljava/lang/String;": "getKeyFragment3",
+      "g()Ljava/lang/String;": "getKeyFragment4",
+      "L()Ljava/lang/String;": "getKeyFragment5",
+      "B()Ljava/lang/String;": "getKeyFragment6",
+      "d()Ljava/lang/String;": "getKeyFragment7",
+      "H()Ljava/lang/String;": "getKeyFragment8"
+    }
+  },
+  "q1": {
+    "fields": {},
+    "methods": {
+      "k()Ljava/lang/Object;": "checkInstrumentation"
+    }
+  },
+  "ro": {
+    "fields": {
+      "I:Ljava/lang/String;": "osFamily",
+      "U:Ljava/lang/String;": "processorName",
+      "x:Ljava/lang/String;": "processorIdentifier",
+      "q:Ljava/lang/String;": "processorId",
+      "n:Ljava/lang/String;": "processorVendor",
+      "l:Ljava/lang/String;": "systemManufacturer",
+      "P:Ljava/lang/String;": "systemModel",
+      "i:Ljava/lang/String;": "baseboardSerial",
+      "R:Ljava/lang/String;": "diskInfo"
+    },
+    "methods": {}
+  },
+  "K": {
+    "fields": {
+      "d:Ljava/lang/Object;": "systemInfo"
+    },
+    "methods": {
+      "F()Ljava/lang/Object;": "getVerifiedSystemInfo"
+    }
+  },
+  "UZ": {
+    "fields": {},
+    "methods": {
+      "g(Ljava/lang/Object;Ljava/lang/Object;)V": "setStaticField",
+      "t(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V": "setField",
+      "T(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;": "getFieldValue"
+    }
+  },
+  "UL": {
+    "fields": {},
+    "methods": {
+      "Z()Ljava/util/List;": "getJvmInputArguments",
+      "a(Ljava/lang/String;)Ljava/lang/Object;": "verifyRuntime"
+    }
+  },
+  "UQ": {
+    "fields": {
+      "v:I": "lastResponseCode",
+      "b:J": "REDIRECT_SNITCH_CODE"
+    },
+    "methods": {
+      "w(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V": "readResponse",
+      "d(LrF;LHg;)Ljava/lang/String;": "sendHttpsRequest"
+    }
+  },
+  "_U": {
+    "fields": {
+      "y:Ljava/lang/String;": "paramA",
+      "L:Ljava/lang/String;": "paramB",
+      "k:Ljava/lang/String;": "paramC",
+      "w:Ljava/lang/String;": "paramD"
+    },
+    "methods": {}
+  },
+  "Ua": {
+    "fields": {},
+    "methods": {
+      "u()Ljava/lang/String;": "getHardwareId",
+      "O()Ljava/lang/String;": "getCheckedHardwareId"
+    }
+  },
+  "rj": {
+    "fields": {
+      "N:Ljava/lang/String;": "processorName",
+      "d:J": "MILLIS_PER_SECOND"
+    },
+    "methods": {
+      "D()Ljava/lang/String;": "toJson",
+      "S()Ljava/lang/String;": "getFingerprint"
+    }
+  },
+  "y3": {
+    "fields": {},
+    "methods": {
+      "k()Ljava/lang/Object;": "createHostnameVerifier"
+    }
+  }
+}

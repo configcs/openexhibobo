@@ -1,0 +1,209 @@
+[
+ {
+  "chunk": "custom_modules_1",
+  "shard": "d1_modules",
+  "patch": "renames/patches/custom_modules_1.json",
+  "classes": 38,
+  "fields": 183,
+  "methods": 178,
+  "members": 361
+ },
+ {
+  "chunk": "custom_modules_2",
+  "shard": "d1_modules",
+  "patch": "renames/patches/custom_modules_2.json",
+  "classes": 41,
+  "fields": 190,
+  "methods": 177,
+  "members": 367
+ },
+ {
+  "chunk": "custom_modules_3",
+  "shard": "d1_modules",
+  "patch": "renames/patches/custom_modules_3.json",
+  "classes": 45,
+  "fields": 177,
+  "methods": 138,
+  "members": 315
+ },
+ {
+  "chunk": "custom_modules_4",
+  "shard": "d1_modules",
+  "patch": "renames/patches/custom_modules_4.json",
+  "classes": 15,
+  "fields": 58,
+  "methods": 44,
+  "members": 102
+ },
+ {
+  "chunk": "custom_gui_hud_1",
+  "shard": "d2_gui_hud",
+  "patch": "renames/patches/custom_gui_hud_1.json",
+  "classes": 45,
+  "fields": 131,
+  "methods": 198,
+  "members": 329
+ },
+ {
+  "chunk": "custom_gui_hud_2",
+  "shard": "d2_gui_hud",
+  "patch": "renames/patches/custom_gui_hud_2.json",
+  "classes": 45,
+  "fields": 179,
+  "methods": 163,
+  "members": 342
+ },
+ {
+  "chunk": "custom_gui_hud_3",
+  "shard": "d2_gui_hud",
+  "patch": "renames/patches/custom_gui_hud_3.json",
+  "classes": 26,
+  "fields": 125,
+  "methods": 133,
+  "members": 258
+ },
+ {
+  "chunk": "custom_net_sec_evt_1",
+  "shard": "d3_net_sec_evt",
+  "patch": "renames/patches/custom_net_sec_evt_1.json",
+  "classes": 45,
+  "fields": 53,
+  "methods": 93,
+  "members": 146
+ },
+ {
+  "chunk": "custom_net_sec_evt_2",
+  "shard": "d3_net_sec_evt",
+  "patch": "renames/patches/custom_net_sec_evt_2.json",
+  "classes": 45,
+  "fields": 96,
+  "methods": 115,
+  "members": 211
+ },
+ {
+  "chunk": "custom_net_sec_evt_3",
+  "shard": "d3_net_sec_evt",
+  "patch": "renames/patches/custom_net_sec_evt_3.json",
+  "classes": 32,
+  "fields": 43,
+  "methods": 42,
+  "members": 85
+ },
+ {
+  "chunk": "custom_mc_mgmt_1",
+  "shard": "d4_mc_mgmt",
+  "patch": "renames/patches/custom_mc_mgmt_1.json",
+  "classes": 45,
+  "fields": 138,
+  "methods": 146,
+  "members": 284
+ },
+ {
+  "chunk": "custom_mc_mgmt_2",
+  "shard": "d4_mc_mgmt",
+  "patch": "renames/patches/custom_mc_mgmt_2.json",
+  "classes": 43,
+  "fields": 190,
+  "methods": 223,
+  "members": 413
+ },
+ {
+  "chunk": "custom_mc_mgmt_3",
+  "shard": "d4_mc_mgmt",
+  "patch": "renames/patches/custom_mc_mgmt_3.json",
+  "classes": 45,
+  "fields": 123,
+  "methods": 98,
+  "members": 221
+ },
+ {
+  "chunk": "custom_mc_mgmt_4",
+  "shard": "d4_mc_mgmt",
+  "patch": "renames/patches/custom_mc_mgmt_4.json",
+  "classes": 38,
+  "fields": 87,
+  "methods": 215,
+  "members": 302
+ },
+ {
+  "chunk": "custom_mc_mgmt_5",
+  "shard": "d4_mc_mgmt",
+  "patch": "renames/patches/custom_mc_mgmt_5.json",
+  "classes": 9,
+  "fields": 192,
+  "methods": 219,
+  "members": 411
+ },
+ {
+  "chunk": "custom_mc_mgmt_6",
+  "shard": "d4_mc_mgmt",
+  "patch": "renames/patches/custom_mc_mgmt_6.json",
+  "classes": 35,
+  "fields": 64,
+  "methods": 122,
+  "members": 186
+ },
+ {
+  "chunk": "custom_util_misc_1",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_1.json",
+  "classes": 45,
+  "fields": 75,
+  "methods": 58,
+  "members": 133
+ },
+ {
+  "chunk": "custom_util_misc_2",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_2.json",
+  "classes": 45,
+  "fields": 152,
+  "methods": 168,
+  "members": 320
+ },
+ {
+  "chunk": "custom_util_misc_3",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_3.json",
+  "classes": 45,
+  "fields": 65,
+  "methods": 193,
+  "members": 258
+ },
+ {
+  "chunk": "custom_util_misc_4",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_4.json",
+  "classes": 45,
+  "fields": 97,
+  "methods": 196,
+  "members": 293
+ },
+ {
+  "chunk": "custom_util_misc_5",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_5.json",
+  "classes": 45,
+  "fields": 174,
+  "methods": 226,
+  "members": 400
+ },
+ {
+  "chunk": "custom_util_misc_6",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_6.json",
+  "classes": 45,
+  "fields": 125,
+  "methods": 155,
+  "members": 280
+ },
+ {
+  "chunk": "custom_util_misc_7",
+  "shard": "d5_util_misc",
+  "patch": "renames/patches/custom_util_misc_7.json",
+  "classes": 35,
+  "fields": 77,
+  "methods": 163,
+  "members": 240
+ }
+]

@@ -1,0 +1,375 @@
+{
+  "ec": {
+    "fields": {
+      "K:I": "lastNonZeroTime",
+      "Y:F": "accumulatedAngle"
+    },
+    "methods": {
+      "Z(DDI)V": "addSample"
+    }
+  },
+  "net/kY": {
+    "fields": {
+      "x:I": "MAX_POOL_SIZE"
+    },
+    "methods": {
+      "W([I)V": "releaseArray",
+      "h(II)J": "benchmarkClone",
+      "o(II)J": "benchmarkNew",
+      "d(II)J": "benchmarkCloneObj",
+      "Y(II)J": "benchmarkNewObj",
+      "Y(Ljava/lang/Class;II)J": "benchmarkNewObjDynamic"
+    }
+  },
+  "net/Do": {
+    "fields": {
+      "D:Ljava/lang/String;": "LETTERS",
+      "B:Ljava/lang/String;": "DIGITS"
+    },
+    "methods": {}
+  },
+  "net/kk": {
+    "fields": {
+      "I:Ljava/lang/String;": "modelName",
+      "W:F": "shadowSize"
+    },
+    "methods": {}
+  },
+  "net/VM": {
+    "fields": {
+      "Y:Ljava/lang/String;": "TYPE_KEY",
+      "e:Ljava/lang/String;": "ID_KEY",
+      "k:Ljava/lang/String;": "MODEL_TYPE_KEY"
+    },
+    "methods": {
+      "X(Lcom/google/gson/JsonObject;Ljava/util/Map;)V": "inheritBaseModel",
+      "h(Lcom/google/gson/JsonObject;Ljava/util/Map;Ljava/lang/String;)V": "loadExternalModel",
+      "x(Lcom/google/gson/JsonObject;Lcom/google/gson/JsonObject;)V": "copyMissingFields",
+      "h(Lcom/google/gson/JsonObject;Ljava/util/Map;)V": "registerModelById",
+      "W(Ljava/lang/Object;Ljava/lang/String;)V": "requireNonNull"
+    }
+  },
+  "tK": {
+    "fields": {
+      "a:J": "RESET_VALUE",
+      "b:J": "RESET_DELAY_MS"
+    },
+    "methods": {}
+  },
+  "Uc": {
+    "fields": {
+      "a:J": "RESET_VALUE",
+      "b:J": "RESET_DELAY_MS"
+    },
+    "methods": {}
+  },
+  "e6": {
+    "fields": {
+      "q:Ljava/util/List;": "entityList"
+    },
+    "methods": {}
+  },
+  "net/TK": {
+    "fields": {
+      "s:F": "scale",
+      "j:F": "offsetX",
+      "u:F": "offsetY"
+    },
+    "methods": {}
+  },
+  "f": {
+    "fields": {
+      "d:Z": "isValid",
+      "T:F": "panelX",
+      "o:F": "viewTop",
+      "b:F": "viewBottom",
+      "J:F": "viewHeight",
+      "e:F": "thumbY",
+      "G:F": "thumbHeight",
+      "h:F": "maxScroll"
+    },
+    "methods": {}
+  },
+  "net/Dj": {
+    "fields": {
+      "a:Ljava/lang/String;": "MESSAGE"
+    },
+    "methods": {}
+  },
+  "net/TX": {
+    "fields": {
+      "h:I": "glConstant"
+    },
+    "methods": {
+      "A()I": "getGlConstant"
+    }
+  },
+  "net/TS": {
+    "fields": {
+      "i:I": "glConstant"
+    },
+    "methods": {
+      "Q()I": "getGlConstant"
+    }
+  },
+  "eO": {
+    "fields": {
+      "h:F": "width",
+      "M:I": "height",
+      "t:I": "atlasX",
+      "w:I": "atlasY"
+    },
+    "methods": {}
+  },
+  "Hg": {
+    "fields": {
+      "f:Ljava/lang/String;": "methodName"
+    },
+    "methods": {}
+  },
+  "Hh": {
+    "fields": {
+      "a:J": "CONSTANT"
+    },
+    "methods": {
+      "A()I": "getConstant"
+    }
+  },
+  "tm": {
+    "fields": {
+      "X:I": "bestSwordSlot",
+      "v:D": "swordScore",
+      "Y:I": "bestPickaxeSlot",
+      "s:F": "pickaxeScore",
+      "O:I": "bestSpadeSlot",
+      "K:F": "spadeScore",
+      "o:I": "bestAxeSlot",
+      "N:F": "axeScore"
+    },
+    "methods": {}
+  },
+  "e2": {
+    "fields": {
+      "a:J": "DELAY_MS"
+    },
+    "methods": {}
+  },
+  "_O": {
+    "fields": {
+      "D:Ljava/lang/String;": "musicName"
+    },
+    "methods": {}
+  },
+  "ev": {
+    "fields": {
+      "c:Ljava/util/List;": "incomingPackets",
+      "p:Ljava/util/List;": "outgoingPackets"
+    },
+    "methods": {}
+  },
+  "Y": {
+    "fields": {
+      "e:Ljava/lang/String;": "command"
+    },
+    "methods": {
+      "J()V": "onKeyPressed",
+      "P()V": "onKeyReleased"
+    }
+  },
+  "rO": {
+    "fields": {
+      "M:D": "MAGIC_NUMBER"
+    },
+    "methods": {}
+  },
+  "Ul": {
+    "fields": {
+      "m:Z": "enabled"
+    },
+    "methods": {
+      "E(Z)V": "setEnabled",
+      "Z(Ljava/lang/String;)V": "logMouseState",
+      "v(Ljava/lang/String;IZ)V": "logKeybind"
+    }
+  },
+  "net/z": {
+    "fields": {},
+    "methods": {
+      "o(Ljava/lang/String;[BLjava/lang/Throwable;)V": "onResponse"
+    }
+  },
+  "P": {
+    "fields": {},
+    "methods": {
+      "R(I)V": "keyTyped",
+      "T(FFI)V": "mouseClicked",
+      "j(FF)V": "render",
+      "r(FFI)V": "mouseReleased"
+    }
+  },
+  "ef": {
+    "fields": {
+      "I:Ljava/lang/Object;": "wrapped"
+    },
+    "methods": {}
+  },
+  "tn": {
+    "fields": {
+      "N:Ljava/util/List;": "resultList",
+      "p:Z": "resultFlag"
+    },
+    "methods": {
+      "Y()Ljava/lang/Object;": "getResultList",
+      "Z()Z": "isResultFlag"
+    }
+  },
+  "yd": {
+    "fields": {
+      "w:Ljava/util/Set;": "directions"
+    },
+    "methods": {
+      "I()Ljava/util/Set;": "getDirections",
+      "q(I)V": "throwNullCheck"
+    }
+  },
+  "e9": {
+    "fields": {
+      "i:D": "distanceSq"
+    },
+    "methods": {}
+  },
+  "eL": {
+    "fields": {
+      "R:J": "timestamp",
+      "D:Ljava/lang/String;": "profileText"
+    },
+    "methods": {}
+  },
+  "net/V1": {
+    "fields": {
+      "X:F": "floatValue"
+    },
+    "methods": {}
+  },
+  "net/G2": {
+    "fields": {
+      "v:I": "maxValueCount"
+    },
+    "methods": {
+      "t()I": "getLeadingValueTypeCount"
+    }
+  },
+  "net/Ta": {
+    "fields": {},
+    "methods": {
+      "d(Lnet/f;Lnet/Vs;)V": "updateUniform",
+      "o(Lnet/Tc;Lnet/VI;)V": "updateBooleanUniform",
+      "D(Lnet/p;Lnet/VI;)V": "updateIntFromFloat",
+      "d(Lnet/p;Lnet/VJ;)V": "updateFloatUniform",
+      "e(Lnet/D_;Lnet/VL;)V": "updateVec2Uniform",
+      "H(Lnet/D_;Lnet/DM;)V": "updateVec3Uniform",
+      "U(Lnet/D_;Lnet/Dv;)V": "updateVec4Uniform"
+    }
+  },
+  "Ve": {
+    "fields": {
+      "r:Ljava/lang/Object;": "sharedObject"
+    },
+    "methods": {}
+  },
+  "H0": {
+    "fields": {
+      "H:Z": "isActive",
+      "p:I": "ticksRemaining",
+      "b:J": "DEFAULT_TICKS"
+    },
+    "methods": {
+      "c([FI)V": "setRotation",
+      "Q()V": "resetRotation",
+      "r([F)V": "setRotation",
+      "y()I": "getForwardInput",
+      "B()I": "getStrafeInput",
+      "e(FFF)F": "computeStrafeYaw",
+      "a(LHn;F)V": "applyStrafeInput"
+    }
+  },
+  "net/H": {
+    "fields": {},
+    "methods": {
+      "J()V": "invalidateCache"
+    }
+  },
+  "_f": {
+    "fields": {
+      "s:Ljava/lang/String;": "stateName",
+      "r:Ljava/lang/String;": "stateValue"
+    },
+    "methods": {}
+  },
+  "t2": {
+    "fields": {
+      "V:Ljava/lang/String;": "username",
+      "X:Ljava/lang/String;": "token"
+    },
+    "methods": {}
+  },
+  "HU": {
+    "fields": {
+      "o:Z": "isModified"
+    },
+    "methods": {}
+  },
+  "yE": {
+    "fields": {
+      "c:J": "createdAt"
+    },
+    "methods": {}
+  },
+  "net/DP": {
+    "fields": {},
+    "methods": {
+      "K(Lnet/VD;Z)V": "testTrigFunction",
+      "r(Ljava/lang/String;)V": "log"
+    }
+  },
+  "y6": {
+    "fields": {},
+    "methods": {
+      "R()V": "build"
+    }
+  },
+  "Vd": {
+    "fields": {
+      "G:J": "elapsedTimeNanos",
+      "z:I": "iterations"
+    },
+    "methods": {
+      "N(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)V": "findPath",
+      "y(L_s;L_s;)V": "reconstructPath"
+    }
+  },
+  "net/F": {
+    "fields": {
+      "u:Z": "enabled",
+      "U:I": "func",
+      "s:F": "ref"
+    },
+    "methods": {
+      "c()V": "disable",
+      "n()Z": "isEnabled",
+      "z()V": "enable",
+      "v(ZIF)V": "setState",
+      "U()I": "getFunc",
+      "x(IF)V": "setFuncAndRef",
+      "z(Z)V": "setEnabled"
+    }
+  },
+  "Uu": {
+    "fields": {
+      "g:F": "angle"
+    },
+    "methods": {
+      "g(F)V": "updateAngle"
+    }
+  }
+}

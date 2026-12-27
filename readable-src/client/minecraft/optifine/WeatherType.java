@@ -1,0 +1,19 @@
+package client.minecraft.optifine;
+
+import net.minecraft.world.World;
+
+public enum WeatherType {
+   CLEAR,
+   RAIN,
+   THUNDER;
+
+   public static WeatherType computeWeatherType(World var0, float var1) {
+      float var2 = var0.getThunderStrength(var1);
+      if (var2 > 0.5F) {
+         return THUNDER;
+      }
+
+      float var3 = var0.getRainStrength(var1);
+      return var3 > 0.5F ? RAIN : CLEAR;
+   }
+}

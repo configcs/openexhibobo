@@ -1,0 +1,17 @@
+{
+  "orig_owner": "net/minecraft/client/gui/oU",
+  "mapped": "net/minecraft/client/gui/GuiVideoSettings",
+  "current_methods": {
+    "o(Lnet/minecraft/client/gui/F;)V": "actionPerformed"
+  },
+  "declared_methods": [
+    "<init>(Lnet/minecraft/client/gui/ov;Lnet/minecraft/client/settings/g;)V",
+    "f(Lnet/minecraft/client/gui/F;)V",
+    "o(Lnet/minecraft/client/gui/F;)V",
+    "n(Lnet/minecraft/client/gui/F;I)V",
+    "O(Lnet/minecraft/client/gui/F;)I",
+    "I(Lnet/minecraft/client/gui/F;)I",
+    "s(Lnet/minecraft/client/gui/ov;IIIIII)V",
+    "T(Lnet/minecraft/client/gui/oP;)Ljava/lang/String;"
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "net/kf": {
+    "fields": {
+      "z:Ljava/lang/String;": "textureName",
+      "I:I": "width",
+      "D:I": "height",
+      "B:Z": "useMipmaps"
+    },
+    "methods": {
+      "b(IIII)I": "blendColors",
+      "F(II)I": "blendColors",
+      "s(II)I": "averageColors",
+      "v(IILjava/lang/String;)V": "allocateMipmaps"
+    }
+  },
+  "net/UB": {
+    "fields": {
+      "y:I": "DEFAULT_BUFFER_SIZE",
+      "I:I": "DEFAULT_SPECULAR_COLOR",
+      "u:I": "DEFAULT_NORMAL_COLOR",
+      "K:I": "DEFAULT_CLEAR_COLOR",
+      "n:Ljava/util/Map;": "multiTexMap"
+    },
+    "methods": {
+      "W(I)I": "nextPowerOfTwo",
+      "j(I)I": "getBitLength",
+      "M(Lnet/minecraft/client/renderer/texture/f;I)V": "deleteMultiTex",
+      "D(II)V": "bindMultiTex",
+      "q(III)V": "bindMultiTex",
+      "v(I)V": "bindMultiTexById",
+      "C(IIILnet/minecraft/client/renderer/texture/j;)V": "allocateDynamicTexture",
+      "Z(I[IIILnet/minecraft/client/renderer/texture/j;)V": "uploadDynamicTexture",
+      "i([IIIIII)V": "uploadTextureData",
+      "I(IIIILnet/minecraft/client/renderer/texture/M;Lnet/minecraft/client/renderer/texture/R;)V": "allocateTextureMap",
+      "M(Lnet/minecraft/client/renderer/texture/R;Ljava/lang/String;[[IIIIIZZ)V": "uploadTextureMap",
+      "L([[IIIIII)V": "uploadMipmapLayers",
+      "d(IIII)I": "blendColors",
+      "v(IIII)I": "averageColors",
+      "c([IIII)V": "generateMipmaps",
+      "K([IIII)V": "generateMipmapsAverage",
+      "c([IIIII)V": "copyTextureLevels",
+      "M(Lnet/T8;[IIIZZ)V": "uploadMultiTex",
+      "R(Lnet/T8;[IIIIIZZ)V": "uploadMultiTexRegion",
+      "Z(Lnet/minecraft/client/resources/P;Lnet/minecraft/util/QZ;II[I)V": "updateMultiTexMaps",
+      "x(Lnet/minecraft/client/resources/P;Lnet/minecraft/util/QZ;II[III)V": "updateMultiTexMap",
+      "b(ILjava/awt/image/BufferedImage;ZZLnet/minecraft/client/resources/P;Lnet/minecraft/util/QZ;Lnet/T8;)I": "uploadBufferedImage",
+      "x([IIII)V": "generateMipmapsNoop",
+      "T(III)I": "blendColors",
+      "o(Lnet/minecraft/client/renderer/texture/C;Lnet/minecraft/client/resources/P;Ljava/util/List;)V": "loadLayeredTexture",
+      "v()V": "updateTextureFilters",
+      "B(Lnet/minecraft/client/renderer/texture/L;[I)V": "updateSpriteMipmapsNoop"
+    }
+  },
+  "net/kp": {
+    "fields": {},
+    "methods": {
+      "Q()I": "getRandomId",
+      "l()I": "getMaxHealth",
+      "s()I": "getHealth",
+      "S()Ljava/lang/String;": "getName"
+    }
+  },
+  "net/VW": {
+    "fields": {},
+    "methods": {
+      "J(Lnet/minecraft/world/w;Lnet/minecraft/util/h;)Ljava/lang/String;": "getTileEntityName"
+    }
+  },
+  "net/k9": {
+    "fields": {
+      "P:I": "alternateOffset"
+    },
+    "methods": {
+      "b(I)I": "getAlternateValue",
+      "u(I)I": "getCurrentValue",
+      "Z()V": "reset",
+      "C(I)V": "toggle",
+      "r(IZ)I": "getValue"
+    }
+  },
+  "net/k": {
+    "fields": {
+      "x:I": "lastMouseX",
+      "V:I": "lastMouseY",
+      "l:J": "lastMoveTime",
+      "a:Ljava/lang/String;": "ELLIPSIS"
+    },
+    "methods": {
+      "d(IILjava/util/List;)V": "drawTooltip",
+      "y(IIIII)V": "drawBorder"
+    }
+  },
+  "net/Dw": {
+    "fields": {},
+    "methods": {
+      "i()Z": "isBorderEnabled"
+    }
+  },
+  "net/V4": {
+    "fields": {
+      "t:I": "vboId",
+      "Y:I": "capacity",
+      "c:I": "allocatedSize",
+      "P:I": "usedSize",
+      "x:I": "drawMode",
+      "U:I": "vertexSize"
+    },
+    "methods": {
+      "s()V": "unbindBuffer",
+      "n(Ljava/nio/ByteBuffer;Lnet/D5;)V": "upload",
+      "C()I": "getAllocatedSize",
+      "p()V": "deleteBuffer",
+      "Z()V": "bindBuffer",
+      "b(ILnet/D5;)V": "addRange",
+      "X(I)V": "compact",
+      "v()V": "validateRanges",
+      "I(I)V": "ensureCapacity",
+      "u(III)V": "copyBufferRange",
+      "N(I)V": "expandBuffer",
+      "A(I)J": "getByteOffset",
+      "i(J)I": "getVertexCount"
+    }
+  },
+  "net/Ve": {
+    "fields": {
+      "s:F": "minX",
+      "L:F": "minY",
+      "U:F": "minZ",
+      "m:F": "maxX",
+      "D:F": "maxY",
+      "Z:F": "maxZ"
+    },
+    "methods": {}
+  },
+  "net/T1": {
+    "fields": {},
+    "methods": {
+      "J()V": "setQuadColored",
+      "q(I)V": "setQuadTint",
+      "y(I[F)V": "put"
+    }
+  },
+  "GB": {
+    "fields": {},
+    "methods": {
+      "p(Lcom/viaversion/viabackwards/protocol/v1_20_3to1_20_2/Protocol1_20_3To1_20_2;)V": "fix"
+    }
+  },
+  "Hs": {
+    "fields": {
+      "Q:Ljava/lang/String;": "VERSION_PLACEHOLDER",
+      "G:Ljava/util/List;": "SUPPORTED_VERSIONS",
+      "S:I": "defaultProtocolVersion",
+      "d:J": "MAX_PROTOCOL_PATH_SIZE"
+    },
+    "methods": {
+      "f()I": "getDefaultProtocolVersion",
+      "p()Ljava/util/List;": "getPlatformLoaders",
+      "n()V": "initPlatform",
+      "a(Ljava/lang/String;)Z": "isClassAvailable",
+      "F()Ljava/util/List;": "getSupportedVersions"
+    }
+  },
+  "s": {
+    "fields": {
+      "s:I": "DEFAULT_PROTOCOL_VERSION"
+    },
+    "methods": {
+      "U()V": "initDefaultSlider",
+      "a(IIII)V": "initSlider",
+      "a()V": "init",
+      "E()V": "fixTransactions"
+    }
+  },
+  "net/UE": {
+    "fields": {},
+    "methods": {
+      "k(I)D": "getBrightnessFactor"
+    }
+  },
+  "net/V": {
+    "fields": {
+      "b:J": "REPORT_DELAY_MS"
+    },
+    "methods": {
+      "o(Lnet/minecraft/crash/Z;Lnet/minecraft/crash/U;)V": "sendCrashReport"
+    }
+  },
+  "net/I": {
+    "fields": {
+      "q:I": "minDimensionId"
+    },
+    "methods": {
+      "s()V": "reload",
+      "l(Ljava/lang/String;)V": "logWarning",
+      "P(Ljava/lang/String;)V": "logInfo"
+    }
+  },
+  "net/d": {
+    "fields": {
+      "C:Ljava/lang/String;": "BLOCKS_PREFIX",
+      "Zo:Ljava/lang/String;": "ITEMS_PREFIX"
+    },
+    "methods": {
+      "s()V": "loadSprites",
+      "C(I)I": "nextPowerOfTwo",
+      "i(I)I": "getPowerOfTwoExponent",
+      "E(I)I": "getPowerOfTwo",
+      "a()V": "register",
+      "c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "normalizeResourcePath",
+      "D(Ljava/lang/String;)Ljava/lang/String;": "getDirectory",
+      "j()V": "applyAnisotropicFiltering",
+      "u(I)V": "bindTexture",
+      "L(II)I": "roundUpToMultiple",
+      "R(II)I": "roundUpToMinSize",
+      "R(Ljava/lang/String;IIII)V": "exportTexture",
+      "e(Lnet/minecraft/client/renderer/texture/L;I)V": "updateSpriteMipmaps",
+      "n()I": "getMaxTextureSize"
+    }
+  },
+  "net/TQ": {
+    "fields": {
+      "M:I": "minX",
+      "Y:I": "minZ",
+      "S:I": "maxX",
+      "D:I": "maxZ",
+      "c:I": "UNSET"
+    },
+    "methods": {
+      "I(IIII)V": "setBounds",
+      "V()V": "resetBounds",
+      "E(Lnet/minecraft/world/z;Z)Ljava/util/Set;": "getEntriesFor",
+      "f(IIZ)Ljava/util/Set;": "getChunkEntries"
+    }
+  },
+  "net/Uf": {
+    "fields": {},
+    "methods": {
+      "v()Z": "shouldSkipCache",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColor"
+    }
+  },
+  "net/kS": {
+    "fields": {},
+    "methods": {
+      "v()Z": "shouldSkipCache",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColor"
+    }
+  },
+  "net/DK": {
+    "fields": {
+      "K:Ljava/lang/String;": "title",
+      "c:J": "TITLE_COLOR"
+    },
+    "methods": {}
+  },
+  "net/DV": {
+    "fields": {
+      "z:Ljava/lang/String;": "title",
+      "c:J": "TITLE_COLOR"
+    },
+    "methods": {}
+  },
+  "net/DH": {
+    "fields": {
+      "Q:Ljava/lang/String;": "title",
+      "c:J": "TITLE_COLOR"
+    },
+    "methods": {}
+  },
+  "net/T": {
+    "fields": {
+      "j:Ljava/lang/String;": "KEY_TYPE",
+      "B:Ljava/lang/String;": "KEY_ID",
+      "D:Ljava/lang/String;": "KEY_ENTRY_TYPE"
+    },
+    "methods": {
+      "U(Ljava/lang/Object;Ljava/lang/String;)V": "validateNotNull",
+      "P(Ljava/lang/String;)I": "getAttachModelIndex"
+    }
+  },
+  "net/VC": {
+    "fields": {
+      "n:Ljava/util/Map;": "modelAdapters"
+    },
+    "methods": {
+      "y()Ljava/util/Map;": "createModelMap",
+      "D(Ljava/util/Map;Lnet/kk;)V": "registerModel",
+      "Q(Ljava/util/Map;Lnet/kk;Ljava/lang/String;)V": "putModel"
+    }
+  },
+  "net/Gn": {
+    "fields": {},
+    "methods": {
+      "C(Ljava/lang/String;[BLjava/lang/Throwable;)V": "onPlayerConfigDownloaded"
+    }
+  },
+  "net/Vh": {
+    "fields": {
+      "a:Ljava/lang/String;": "NOT_REGISTERED_MESSAGE"
+    },
+    "methods": {
+      "R(Lnet/minecraft/entity/z;FF)V": "renderPlayerItems",
+      "i(Ljava/util/Map;)V": "registerLayers"
+    }
+  },
+  "net/TG": {
+    "fields": {
+      "m:Ljava/lang/String;": "baseUrl",
+      "X:Ljava/lang/String;": "DEFAULT_PLAYER_MODELS_URL",
+      "Z:Ljava/lang/String;": "OPTIFINE_URL"
+    },
+    "methods": {
+      "l(Ljava/lang/String;Ljava/util/Map;[B)Ljava/lang/String;": "postRequest",
+      "M()Ljava/lang/String;": "getBaseUrl"
+    }
+  },
+  "net/DY": {
+    "fields": {
+      "b:Ljava/lang/String;": "VALUE_SEPARATOR"
+    },
+    "methods": {
+      "B()V": "updateDisplayString"
+    }
+  },
+  "net/TB": {
+    "fields": {
+      "a:Ljava/lang/String;": "DOWNLOAD_TRANSLATION_KEY"
+    },
+    "methods": {
+      "i()Z": "isBorderEnabled"
+    }
+  },
+  "net/U9": {
+    "fields": {
+      "A:Z": "isEnabled",
+      "S:Ljava/util/Map;": "macros",
+      "w:Ljava/util/List;": "directives"
+    },
+    "methods": {
+      "b(Ljava/lang/String;)Z": "processLine",
+      "d(Ljava/lang/String;)Z": "isDirective",
+      "q(Ljava/lang/String;Ljava/lang/String;)V": "processDirective",
+      "L(Ljava/lang/String;)Z": "evaluateExpression"
+    }
+  },
+  "net/Uv": {
+    "fields": {
+      "J:Ljava/lang/String;": "translationKey",
+      "z:Ljava/lang/String;": "configKey",
+      "P:Ljava/lang/String;": "defaultValue"
+    },
+    "methods": {}
+  },
+  "net/Tp": {
+    "fields": {
+      "c:Ljava/util/List;": "uniforms"
+    },
+    "methods": {
+      "v()V": "resetUniforms",
+      "B(I)V": "setShaderProgram"
+    }
+  },
+  "net/Vu": {
+    "fields": {},
+    "methods": {
+      "s()Ljava/lang/String;": "getComment",
+      "y()Ljava/lang/String;": "getDisplayName"
+    }
+  },
+  "net/VI": {
+    "fields": {
+      "f:I": "UNSET_VALUE"
+    },
+    "methods": {
+      "D()I": "getIntValue",
+      "N(I)V": "setValue",
+      "X(I)V": "ensureCapacity",
+      "Y()V": "resetCache"
+    }
+  }
+}

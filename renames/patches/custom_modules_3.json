@@ -1,0 +1,572 @@
+{
+  "q4": {
+    "fields": {},
+    "methods": {
+      "s(I)Ljava/lang/String;": "getEnchantmentColor",
+      "b(Ljava/lang/String;II)V": "renderEnchantmentText"
+    }
+  },
+  "qS": {
+    "fields": {
+      "_I:Ljava/lang/String;": "speedKey",
+      "_V:Ljava/lang/String;": "colorKey",
+      "_2:Ljava/lang/String;": "clientNameKey",
+      "_H:I": "ping",
+      "E:Z": "draggingKeybinds",
+      "_T:D": "dragMouseStartX",
+      "W:D": "dragMouseStartY",
+      "_7:D": "dragWidgetStartX",
+      "_X:D": "dragWidgetStartY",
+      "_s:I": "fadeColor",
+      "_C:Z": "fadeIn"
+    },
+    "methods": {
+      "o()Z": "isVapeTheme",
+      "j()Z": "isVirtueTheme",
+      "I()Z": "isModernTheme",
+      "X()Z": "isEtbTheme",
+      "h()I": "getArrayColor",
+      "J()Z": "isOldTheme",
+      "X()Ljava/lang/String;": "getProtocolVersion",
+      "x()V": "updateFadeColor",
+      "K()Z": "shouldShowKeybinds",
+      "w()Ljava/lang/String;": "getCurrentTime"
+    }
+  },
+  "qR": {
+    "fields": {
+      "m:Ljava/util/Map;": "renderPoints",
+      "Kk:Ljava/lang/String;": "radiusKey",
+      "Kj:Ljava/lang/String;": "invisiblesKey",
+      "W:Z": "expanded"
+    },
+    "methods": {
+      "x()V": "updateRenderPoints",
+      "G(DDDD)F": "calculateAngle"
+    }
+  },
+  "q8": {
+    "fields": {
+      "W:Ljava/lang/String;": "scaleKey",
+      "v:Ljava/lang/String;": "xKey",
+      "_Q:Ljava/lang/String;": "yKey",
+      "m:Ljava/lang/String;": "sizeKey",
+      "D:Z": "dragging",
+      "_Y:F": "hueOffset"
+    },
+    "methods": {}
+  },
+  "qd": {
+    "fields": {
+      "kj:Z": "previewActive",
+      "kV:Z": "dragging",
+      "W:D": "dragMouseStartX",
+      "kE:D": "dragMouseStartY",
+      "kw:D": "dragWidgetStartX",
+      "kL:D": "dragWidgetStartY",
+      "kp:D": "lastBarWidth",
+      "kd:D": "lagBarWidth",
+      "D:F": "fluxBarWidth",
+      "m:F": "remixBarWidth"
+    },
+    "methods": {
+      "k(FFFFFFFFFF)V": "drawTexturedQuad",
+      "S(DDDDDII)V": "drawRoundedRect",
+      "h(DDDDI)V": "drawRect",
+      "N(Lnet/minecraft/entity/player/s;II)V": "renderHelmet",
+      "G(Lnet/minecraft/entity/player/s;II)V": "renderChestplate",
+      "T(Lnet/minecraft/entity/player/s;II)V": "renderLeggings",
+      "D(Lnet/minecraft/entity/player/s;II)V": "renderBoots",
+      "T(IF)I": "applyAlpha",
+      "y(IIIFFLnet/minecraft/entity/z;)V": "renderEntityModel",
+      "G(Lnet/minecraft/entity/z;FFIIZ)V": "renderPlayerFace"
+    }
+  },
+  "qr": {
+    "fields": {
+      "D:Z": "caught",
+      "m:Ljava/lang/String;": "voidKey",
+      "W:Ljava/lang/String;": "distKey"
+    },
+    "methods": {
+      "t()Z": "isCaught",
+      "m()Z": "hasGroundBelow"
+    }
+  },
+  "qM": {
+    "fields": {
+      "v:Ljava/util/List;": "trailPositions",
+      "D:I": "packetCounter"
+    },
+    "methods": {
+      "H()V": "flushPackets",
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "G()V": "resetState"
+    }
+  },
+  "qz": {
+    "fields": {
+      "tj:Ljava/lang/String;": "speedKey",
+      "tU:Ljava/lang/String;": "modeKey",
+      "t1:Ljava/lang/String;": "blorpKey",
+      "E:Ljava/lang/String;": "timerKey",
+      "tM:D": "groundY",
+      "t9:D": "startY",
+      "tX:D": "traveledDistance",
+      "t_:Z": "usedExploit",
+      "D:Z": "previousAllowFlying",
+      "tp:Z": "grimBlinkActive",
+      "t5:Z": "grimLagActive",
+      "v:I": "lagState",
+      "tD:I": "lagTicks",
+      "ts:I": "blorpTicks",
+      "W:I": "timerBoostTicks",
+      "tE:I": "fastPhase",
+      "tK:I": "grimTicks",
+      "tN:D": "fastSpeed",
+      "th:D": "currentSpeed",
+      "tB:Z": "sentinelHeldItemChange",
+      "tc:Z": "sentinelUseEntity",
+      "tk:Z": "sentinelAnimation",
+      "t0:Z": "sentinelBlockPlace",
+      "m:Z": "sentinelInventoryClick",
+      "td:Z": "sentinelDigging"
+    },
+    "methods": {
+      "e()V": "computeGroundY",
+      "D()V": "flushPackets",
+      "R()Z": "isTargetStrafeActive",
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "f()V": "clearQueues",
+      "a()V": "sendGroundScanPackets",
+      "V()D": "getBaseMoveSpeed",
+      "S()V": "sendBlorpPackets",
+      "S()D": "getHorizontalSpeed",
+      "l()Z": "isMovingInput",
+      "M(LH4;D)V": "applyMoveSpeed"
+    }
+  },
+  "WV": {
+    "fields": {
+      "D:Ljava/util/List;": "pathPositions",
+      "E:I": "state",
+      "W:I": "countdownTicks"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable"
+    }
+  },
+  "Wm": {
+    "fields": {
+      "xE:Lql;": "jumpMode",
+      "v:I": "jumpTicks",
+      "W:Z": "awaitingLanding",
+      "D:I": "previousSlot"
+    },
+    "methods": {
+      "R()Z": "isActive",
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "N()Z": "isFastMovementActive",
+      "C()I": "findFireballSlot",
+      "M()I": "getForwardInput",
+      "x()I": "getStrafeInput",
+      "s(FFF)F": "getMovementYaw"
+    }
+  },
+  "WE": {
+    "fields": {
+      "D:I": "packetCounter",
+      "m:Ljava/lang/String;": "phaseModeKey"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "R()Z": "isCollidingWithBlock"
+    }
+  },
+  "Wy": {
+    "fields": {
+      "sj:Ljava/lang/String;": "modeKey",
+      "W:Z": "pendingDisable",
+      "sJ:D": "moveSpeed",
+      "sB:D": "lastSpeed",
+      "s9:D": "velocityBonus",
+      "E:I": "speedState",
+      "s1:I": "strafeFixTicks",
+      "sc:I": "firstJumpFlag",
+      "so:Z": "slowPenalty",
+      "s6:F": "smoothYaw",
+      "sk:Z": "timerBoostActive",
+      "s4:I": "timerPhase",
+      "m:I": "stepTicks",
+      "hb:J": "MILLIS_PER_SECOND"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "f()D": "getBaseMoveSpeed",
+      "Y(LH4;D)V": "applyStrafeMovement"
+    }
+  },
+  "W7": {
+    "fields": {
+      "E:I": "slowTicks"
+    },
+    "methods": {
+      "M()V": "onDisable"
+    }
+  },
+  "Wc": {
+    "fields": {
+      "W:Z": "reverseDirection",
+      "db:J": "STUCK_TIMEOUT_MS"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "L(FD)F": "getStrafeYaw",
+      "N(Lnet/minecraft/entity/z;DD)F": "getAngleToTarget",
+      "x()Z": "isAdaptivePath",
+      "L()Z": "isFastMovementActive"
+    }
+  },
+  "WA": {
+    "fields": {},
+    "methods": {
+      "b()Ljava/lang/String;": "getModeName",
+      "t()V": "toggle"
+    }
+  },
+  "Wf": {
+    "fields": {
+      "E:Ljava/util/List;": "vanishedPlayers",
+      "W:I": "vanishTimer",
+      "D:Ljava/lang/String;": "resolvedName"
+    },
+    "methods": {}
+  },
+  "Wk": {
+    "fields": {
+      "W:J": "COOLDOWN_MS"
+    },
+    "methods": {
+      "I()V": "resetCooldown"
+    }
+  },
+  "Wg": {
+    "fields": {
+      "cb:J": "COOLDOWN_MS"
+    },
+    "methods": {}
+  },
+  "W_": {
+    "fields": {
+      "E:J": "COOLDOWN_MS"
+    },
+    "methods": {}
+  },
+  "Ww": {
+    "fields": {},
+    "methods": {
+      "p()V": "resetCooldown"
+    }
+  },
+  "WI": {
+    "fields": {
+      "v:Ljava/lang/String;": "messageKey",
+      "m:Ljava/lang/String;": "delayKey"
+    },
+    "methods": {}
+  },
+  "_F": {
+    "fields": {
+      "G:Z": "running",
+      "I:J": "lastTotal"
+    },
+    "methods": {
+      "d()V": "shutdown"
+    }
+  },
+  "WU": {
+    "fields": {
+      "D:Z": "waitingForStart",
+      "v:Z": "walkingBack",
+      "W:J": "walkEndTime"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable"
+    }
+  },
+  "Wp": {
+    "fields": {
+      "W:Ljava/lang/String;": "prefixKey"
+    },
+    "methods": {}
+  },
+  "We": {
+    "fields": {
+      "ea:LyO;": "modeOption",
+      "eN:Z": "missRoll",
+      "eA:Z": "chestProcessed",
+      "m:Z": "chestAuraActive",
+      "eE:Ljava/util/List;": "chestSlots",
+      "D:Z": "ASSERTIONS_ENABLED"
+    },
+    "methods": {
+      "E()Z": "isInstantMode",
+      "d(Ljava/util/List;Ljava/util/Set;Ltm;)V": "addBetterGearSlots",
+      "z(Ljava/util/List;Ljava/util/Set;IFI)V": "addBetterToolSlot",
+      "Q(Lnet/minecraft/client/gui/inventory/t;I)V": "shiftClickSlot",
+      "S()Z": "isInventoryFull",
+      "h()V": "closeChest",
+      "A()F": "getBestSwordDamage"
+    }
+  },
+  "WJ": {
+    "fields": {
+      "m:Ljava/lang/String;": "distKey",
+      "W:Ljava/lang/String;": "clipKey",
+      "E:Ljava/lang/String;": "messageKey",
+      "D:Z": "clipped",
+      "v:I": "clipCounter"
+    },
+    "methods": {}
+  },
+  "Wb": {
+    "fields": {
+      "vK:Z": "cageBaselineFromStart",
+      "v:Z": "awaitingCageBaseline",
+      "vC:D": "cageBaseY"
+    },
+    "methods": {
+      "T()V": "resetCageTracking"
+    }
+  },
+  "WW": {
+    "fields": {
+      "E:Ljava/util/List;": "insultMessages",
+      "cb:J": "MESSAGE_COOLDOWN_MS"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "u()V": "resetCooldown",
+      "B(Ljava/lang/String;)Ljava/lang/String;": "formatInsultMessage"
+    }
+  },
+  "WX": {
+    "fields": {
+      "W:Ljava/util/List;": "pendingWaypoints"
+    },
+    "methods": {
+      "O()V": "onScheduledTick"
+    }
+  },
+  "WT": {
+    "fields": {
+      "vu:Ljava/util/List;": "equipmentEntries",
+      "vb:I": "vanishCycleTicks",
+      "v3:Ljava/util/List;": "confirmedVanished",
+      "D:Ljava/util/List;": "knownVanished",
+      "vx:Ljava/util/List;": "trackedNames",
+      "vc:Ljava/util/List;": "previousMissing",
+      "v:Ljava/util/List;": "missingNames",
+      "vh:Ljava/util/List;": "scoreboardMembers",
+      "vQ:Z": "playerVisible",
+      "E:I": "scoreboardMemberCount",
+      "W:Z": "vanishCooldownActive",
+      "vD:I": "vanishCooldownTicks",
+      "vn:Z": "includeTabNames"
+    },
+    "methods": {
+      "Q()V": "scanVanishedPlayers",
+      "O()V": "onScheduledTick",
+      "t()V": "toggle"
+    }
+  },
+  "W2": {
+    "fields": {
+      "D:Ljava/lang/String;": "activeMode",
+      "m:I": "activeDelay"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "z()Ljava/util/Set;": "getDelayedDirections",
+      "z()V": "applyPacketGate",
+      "d()V": "releasePacketGate"
+    }
+  },
+  "W4": {
+    "fields": {
+      "m:Ljava/util/List;": "trackedItems",
+      "W:Ljava/util/List;": "droppedItems"
+    },
+    "methods": {}
+  },
+  "Wo": {
+    "fields": {
+      "fY:Ljava/lang/String;": "MODE_KEY",
+      "fS:Ljava/lang/String;": "X_KEY",
+      "fJ:Ljava/lang/String;": "Y_KEY",
+      "fE:I": "loadedArtId",
+      "v:I": "pendingArtId",
+      "fw:Ljava/lang/String;": "currentMediaKey",
+      "fj:I": "fetchedArtId",
+      "f5:I": "artRequestId",
+      "fz:Ljava/lang/String;": "activeService",
+      "fN:Z": "dragging",
+      "fx:D": "dragStartMouseX",
+      "fT:D": "dragStartMouseY",
+      "f6:D": "dragStartWidgetX",
+      "W:D": "dragStartWidgetY"
+    },
+    "methods": {
+      "F()I": "getWidgetWidth",
+      "D(J)Ljava/lang/String;": "formatDuration",
+      "R()I": "getWidgetHeight",
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "p(FFLnet/minecraft/client/gui/Z;)V": "renderPlayer",
+      "i()Z": "isSpotifyMode",
+      "P()Z": "isSmtcMode",
+      "W()Ljava/lang/String;": "getMediaMode",
+      "g()Z": "isSpotifySelected",
+      "n(Ljava/lang/String;)Z": "initMediaService",
+      "b()V": "cleanupMedia",
+      "g()V": "checkModeChange",
+      "v(FFLnet/minecraft/client/gui/Z;II)V": "handleWidgetDrag",
+      "Z(FFLnet/minecraft/client/gui/Z;)V": "renderSpotifyPanel",
+      "A(FFLnet/minecraft/client/gui/Z;)V": "renderSmtcPanel",
+      "d()V": "resetAlbumArt",
+      "L(I)V": "requestAlbumArt",
+      "l()V": "applyLoadedAlbumArt",
+      "j(FFILGN;)V": "renderAlbumCover",
+      "R(Ljava/lang/String;FFILnet/minecraft/client/gui/Z;)V": "updateScrollingTitle",
+      "V(Ljava/lang/String;FFILnet/minecraft/client/gui/Z;)V": "updateScrollingArtist",
+      "K(FFFIIZZJJZ)V": "renderProgressBar",
+      "x(FFIIZD)V": "renderVolumeSlider",
+      "Q(FFIIZLeY;)V": "renderPlaybackControls",
+      "C(DDIIZIIZLyp;)V": "drawButton",
+      "G(DDIIZIIZZLyp;)V": "drawButtonRotated",
+      "u(DDIIZZIILyp;)V": "drawToggleButton",
+      "U(Ljava/lang/String;FFIF)V": "drawScaledString"
+    }
+  },
+  "WF": {
+    "fields": {
+      "m:Ljava/util/List;": "alertedPlayers",
+      "D:J": "ALERT_COOLDOWN_MS"
+    },
+    "methods": {
+      "X()V": "onEnable"
+    }
+  },
+  "WS": {
+    "fields": {
+      "v:Ljava/lang/String;": "protectKey",
+      "D:Ljava/lang/String;": "hideScoreKey",
+      "W:Ljava/lang/String;": "hideTabKey",
+      "E:Ljava/lang/String;": "spoofSkinsKey",
+      "m:Z": "spoofSkins",
+      "g6:Z": "hideScoreboard",
+      "g4:Z": "hideTabList"
+    },
+    "methods": {
+      "c()V": "onToggle"
+    }
+  },
+  "WR": {
+    "fields": {
+      "E:Ljava/util/List;": "blocksToMine"
+    },
+    "methods": {
+      "U(Ljava/util/List;)V": "sortBlocks"
+    }
+  },
+  "WL": {
+    "fields": {
+      "E:Ljava/lang/String;": "gameSpeedKey"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "L()F": "getGameSpeed",
+      "M()Z": "isTimerFrozen"
+    }
+  },
+  "Vj": {
+    "fields": {
+      "UQ:J": "holdStartTime"
+    },
+    "methods": {
+      "M()V": "onDisable",
+      "M()Z": "isBlockBlacklisted",
+      "j()Z": "isActivationKeyDown"
+    }
+  },
+  "Vv": {
+    "fields": {
+      "m:Z": "fastUseActive",
+      "D:Ljava/lang/String;": "modeKey",
+      "E:Ljava/lang/String;": "bowKey",
+      "v:Ljava/lang/String;": "ticksKey"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable"
+    }
+  },
+  "Vm": {
+    "fields": {
+      "m:Ljava/lang/String;": "carryKey"
+    },
+    "methods": {}
+  },
+  "V0": {
+    "fields": {
+      "v:Z": "inventoryOpened",
+      "W:Z": "swapActive",
+      "E:Ljava/util/List;": "metadataItems",
+      "Ih:Ljava/util/List;": "goldIngots",
+      "db:J": "DARK_LEATHER_COLOR"
+    },
+    "methods": {
+      "x(Ljava/lang/String;)Z": "hasLeggingsEnchant",
+      "r(Ljava/lang/String;)I": "findEnchantSlot"
+    }
+  },
+  "VG": {
+    "fields": {
+      "D:I": "lagbackCount",
+      "v:J": "SPEED_DISABLE_TICKS"
+    },
+    "methods": {}
+  },
+  "VA": {
+    "fields": {
+      "m:Z": "hasteActive",
+      "E:Lql;": "mineMode"
+    },
+    "methods": {
+      "M()V": "onDisable"
+    }
+  },
+  "VU": {
+    "fields": {
+      "v:Ljava/lang/String;": "filledKey",
+      "D:Ljava/lang/String;": "teamKey"
+    },
+    "methods": {}
+  },
+  "Vk": {
+    "fields": {},
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable"
+    }
+  }
+}

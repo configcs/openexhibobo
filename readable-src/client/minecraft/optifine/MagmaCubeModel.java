@@ -1,0 +1,58 @@
+package client.minecraft.optifine;
+
+import client.minecraft.ModelTextureBinding;
+import client.minecraft.Reflector;
+import client.misc.CustomEntityModel;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.model.ModelBase;
+import net.minecraft.client.model.ModelMagmaCube;
+import net.minecraft.client.model.ModelRenderer;
+import net.minecraft.client.renderer.entity.RenderMagmaCube;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.entity.monster.EntityMagmaCube;
+import net.minecraft.src.Config;
+
+public class MagmaCubeModel extends CustomEntityModel {
+   public MagmaCubeModel() {
+      super(EntityMagmaCube.class, "magma_cube", 0.5F);
+   }
+
+   public ModelBase getModelBase() {
+      return new ModelMagmaCube();
+   }
+
+   public ModelRenderer computeModelRenderer(ModelBase var1, String var2) {
+      if (!(var1 instanceof ModelMagmaCube var3)) {
+         return null;
+      } else if (var2.equals("core")) {
+         return (ModelRenderer)Reflector.getFieldValue(var3, Reflector.reflectorField_47);
+      } else {
+         String var4 = "segment";
+         if (var2.startsWith(var4)) {
+            ModelRenderer[] var5 = (ModelRenderer[])Reflector.getFieldValue(var3, Reflector.reflectorField_48);
+            if (var5 == null) {
+               return null;
+            } else {
+               String var6 = var2.substring(var4.length());
+               int var7 = Config.parseInt(var6, -1);
+               --var7;
+               return var7 >= 0 && var7 < var5.length ? var5[var7] : null;
+            }
+         } else {
+            return null;
+         }
+      }
+   }
+
+   public String[] getTextArray() {
+      return new String[]{"core", "segment1", "segment2", "segment3", "segment4", "segment5", "segment6", "segment7", "segment8"};
+   }
+
+   public ModelTextureBinding computeModelTextureBinding(ModelBase var1, float var2) {
+      RenderManager var3 = Minecraft.getMinecraft().getRenderManager();
+      RenderMagmaCube var4 = new RenderMagmaCube(var3);
+      var4.mainModel = var1;
+      var4.shadowSize = var2;
+      return var4;
+   }
+}

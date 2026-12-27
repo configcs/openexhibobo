@@ -1,0 +1,661 @@
+{
+ "Up": {
+  "fields": {
+   "O:I": "updateVersion"
+  },
+  "methods": {}
+ },
+ "net/Gu": {
+  "fields": {
+   "O:I": "posX",
+   "d:I": "posY",
+   "q:I": "posZ",
+   "F:I": "cacheDepth",
+   "v:Z": "isDirty"
+  },
+  "methods": {
+   "y(III)V": "setPosition",
+   "s(DDD)V": "setPosition",
+   "r()V": "updateCachedOffsets"
+  }
+ },
+ "net/Vf": {
+  "fields": {
+   "N:Z": "isCached",
+   "a:Ljava/lang/String;": "CACHED_PREFIX"
+  },
+  "methods": {
+   "J()V": "update"
+  }
+ },
+ "net/TA": {
+  "fields": {
+   "G:Z": "isCached",
+   "p:F": "cachedAmount",
+   "a:Ljava/lang/String;": "CACHED_PREFIX"
+  },
+  "methods": {
+   "J()V": "update"
+  }
+ },
+ "net/kb": {
+  "fields": {
+   "n:Z": "capeFound"
+  },
+  "methods": {
+   "y()V": "clearPlayer",
+   "f()Z": "isCapeFound"
+  }
+ },
+ "net/Tw": {
+  "fields": {},
+  "methods": {
+   "x(Lnet/minecraft/client/settings/g;Lnet/minecraft/world/e;)V": "updateClearWater"
+  }
+ },
+ "net/DI": {
+  "fields": {
+   "S:Z": "acting"
+  },
+  "methods": {
+   "j()Z": "isActing"
+  }
+ },
+ "net/Uh": {
+  "fields": {
+   "y:I": "lastCheckId",
+   "q:Z": "isVisible"
+  },
+  "methods": {}
+ },
+ "net/kK": {
+  "fields": {
+   "s:I": "planeCount"
+  },
+  "methods": {
+   "j()V": "updateFrustum",
+   "t([FDDD)D": "dotPlane",
+   "R([F[F)D": "dotVec3",
+   "h([F)V": "normalizePlane",
+   "N([F)V": "normalizeVec3",
+   "O([FFFFF)V": "setPlane",
+   "k([F[F)V": "copyPlane",
+   "O([F[F[F)V": "crossProduct",
+   "F([F)V": "addPlane",
+   "m(FFF)F": "length3",
+   "l(FFFFFF)F": "distance3",
+   "o([F[F[F[F)V": "intersectPlanes"
+  }
+ },
+ "net/Gj": {
+  "fields": {
+   "a:Z": "hasCustomLayers"
+  },
+  "methods": {
+   "B()V": "reloadBlockLayers",
+   "M(Ljava/lang/String;Ljava/util/Properties;Ljava/util/List;)V": "parseLayerProperties",
+   "j(Ljava/lang/String;Lnet/minecraft/util/Qq;Ljava/util/Properties;Ljava/util/List;)V": "applyBlockLayer",
+   "I()Z": "hasCustomLayers"
+  }
+ },
+ "net/T0": {
+  "fields": {
+   "b:J": "LIGHTMAP_ALPHA_MASK"
+  },
+  "methods": {
+   "v([[FFII[[F)V": "interpolateRows",
+   "W(Ljava/lang/String;)V": "logInfo",
+   "t(Ljava/lang/String;)V": "logError"
+  }
+ },
+ "net/ky": {
+  "fields": {
+   "M:Ljava/lang/String;": "playerName"
+  },
+  "methods": {
+   "C(Ljava/lang/String;[BLjava/lang/Throwable;)V": "update"
+  }
+ },
+ "net/D": {
+  "fields": {},
+  "methods": {
+   "F()V": "reloadPanorama",
+   "a([I)I": "selectWeightedIndex"
+  }
+ },
+ "net/Ts": {
+  "fields": {
+   "R:Ljava/lang/String;": "basePath",
+   "Q:I": "weight",
+   "Z:I": "blur1",
+   "b:I": "blur2",
+   "B:I": "blur3",
+   "j:I": "overlay1Top",
+   "v:I": "overlay1Bottom",
+   "x:I": "overlay2Top",
+   "u:I": "overlay2Bottom"
+  },
+  "methods": {
+   "e()I": "getOverlay1Bottom",
+   "v()I": "getOverlay2Top",
+   "l()I": "getWeight",
+   "A()I": "getOverlay1Top",
+   "L()I": "getOverlay2Bottom",
+   "h()I": "getBlur1",
+   "s()I": "getBlur3",
+   "H()I": "getBlur2"
+  }
+ },
+ "net/Uk": {
+  "fields": {
+   "j:Ljava/lang/String;": "name"
+  },
+  "methods": {
+   "O()V": "updateValue",
+   "z()V": "resetUniform",
+   "b(I)V": "setShaderProgram"
+  }
+ },
+ "net/V3": {
+  "fields": {
+   "b:J": "TICKS_PER_DAY"
+  },
+  "methods": {
+   "b()V": "clearSkyLayers",
+   "y()V": "reloadSkyLayers",
+   "i(Lnet/minecraft/world/e;Lnet/minecraft/client/renderer/texture/I;F)V": "renderSky"
+  }
+ },
+ "net/Tl": {
+  "fields": {
+   "c:I": "textureUnit",
+   "G:I": "textureType",
+   "T:I": "TYPE_DEFAULT",
+   "b:I": "TYPE_NORMAL",
+   "F:I": "TYPE_SPECULAR"
+  },
+  "methods": {
+   "f()I": "getGlTextureId",
+   "w()V": "render",
+   "l()I": "getTextureTarget",
+   "c()I": "getTextureUnit"
+  }
+ },
+ "net/Ub": {
+  "fields": {},
+  "methods": {
+   "q()V": "update",
+   "u(Ljava/lang/String;)Z": "isDirectory"
+  }
+ },
+ "net/VG": {
+  "fields": {
+   "f:Ljava/lang/String;": "url"
+  },
+  "methods": {}
+ },
+ "net/kE": {
+  "fields": {},
+  "methods": {
+   "x(Ljava/lang/String;I)I": "getEnchantmentId"
+  }
+ },
+ "net/G0": {
+  "fields": {},
+  "methods": {
+   "x(Ljava/lang/String;I)I": "getEnchantmentId"
+  }
+ },
+ "net/UR": {
+  "fields": {
+   "d:Ljava/util/Map;": "trackerMap",
+   "Q:Ljava/util/List;": "trackerList",
+   "b:Z": "isDirty"
+  },
+  "methods": {
+   "P()Ljava/util/List;": "getTrackers",
+   "N()V": "clear",
+   "o()I": "size",
+   "G()V": "markDirty"
+  }
+ },
+ "net/GD": {
+  "fields": {
+   "F:Ljava/lang/String;": "suffix",
+   "p:Ljava/lang/String;": "suffixPng",
+   "Z:Z": "enabled",
+   "u:Z": "isUpdating",
+   "B:Z": "isEmissiveTextureFound",
+   "T:Z": "isFullBright",
+   "E:F": "savedBrightnessX",
+   "Y:F": "savedBrightnessY",
+   "i:Ljava/lang/String;": "PNG_SUFFIX"
+  },
+  "methods": {
+   "c()Z": "isEnabled",
+   "t()V": "beginEmissivePass",
+   "P()Z": "isEmissiveTextureFound",
+   "M()V": "setFullBright",
+   "j()V": "restoreLightmap",
+   "x()V": "endEmissivePass",
+   "p()V": "reloadProperties",
+   "p(Ljava/lang/String;)V": "logInfo",
+   "V(Ljava/lang/String;)V": "logError",
+   "B(Lnet/minecraft/util/QZ;Lnet/minecraft/client/renderer/texture/a;)V": "applyEmissiveTexture"
+  }
+ },
+ "net/Tr": {
+  "fields": {
+   "V:Ljava/util/Map;": "entityLightLevels",
+   "p:Ljava/util/Map;": "itemLightLevels",
+   "v:J": "lastReloadTime",
+   "f:D": "MAX_LIGHT_DISTANCE",
+   "L:D": "MAX_LIGHT_DISTANCE_SQ",
+   "y:I": "LIGHT_LEVEL_FULL",
+   "l:I": "LIGHT_LEVEL_BURNING",
+   "M:I": "LIGHT_LEVEL_BLAZE",
+   "u:I": "LIGHT_LEVEL_MAGMA_CUBE",
+   "m:I": "LIGHT_LEVEL_MAGMA_CUBE_HOT",
+   "g:I": "LIGHT_LEVEL_ITEM",
+   "W:I": "LIGHT_LEVEL_ITEM_GLOW",
+   "h:Z": "isConfigLoaded",
+   "b:J": "RELOAD_INTERVAL_MS"
+  },
+  "methods": {
+   "I(Lnet/minecraft/entity/t;Lnet/minecraft/client/renderer/sF;)V": "onEntityAdded",
+   "u(Lnet/minecraft/entity/t;Lnet/minecraft/client/renderer/sF;)V": "onEntityRemoved",
+   "u()V": "reloadProperties",
+   "R(Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;)V": "loadProperties",
+   "H(Ljava/lang/String;Ljava/util/Map;Lnet/t;Lnet/h;Ljava/lang/String;Ljava/lang/String;)V": "parseEntries",
+   "f(Lnet/minecraft/util/h;I)I": "combineBlockLight",
+   "K(Lnet/minecraft/entity/t;I)I": "combineEntityLight",
+   "K(DI)I": "combineLightValue",
+   "n()V": "clearLightMap",
+   "s()I": "getLightCount"
+  }
+ },
+ "net/M": {
+  "fields": {
+   "K:Z": "reloadPending"
+  },
+  "methods": {
+   "d(I)I": "getAliasId",
+   "z()V": "reloadIfPending",
+   "x(Ljava/util/List;)V": "loadDefaultProperties",
+   "x(Ljava/io/InputStream;Ljava/lang/String;Ljava/util/List;)V": "parseProperties",
+   "z(Ljava/util/List;II)V": "setAlias",
+   "b()V": "reset"
+  }
+ },
+ "net/Tj": {
+  "fields": {
+   "a:J": "HASH_MASK"
+  },
+  "methods": {
+   "Q()I": "getRandomSeed",
+   "l()I": "getMaxHealth",
+   "s()I": "getHealth",
+   "S()Ljava/lang/String;": "getName"
+  }
+ },
+ "net/G8": {
+  "fields": {
+   "d:Ljava/util/Map;": "classToId",
+   "o:Ljava/util/Map;": "nameToId",
+   "Z:Ljava/util/Map;": "nameToClass"
+  },
+  "methods": {
+   "b(Ljava/lang/String;)I": "getIdForName"
+  }
+ },
+ "net/C": {
+  "fields": {
+   "m:Ljava/lang/String;": "conditionName"
+  },
+  "methods": {
+   "j()Z": "evaluate"
+  }
+ },
+ "eT": {
+  "fields": {
+   "j:J": "lastCheckTime",
+   "L:Z": "visible"
+  },
+  "methods": {}
+ },
+ "net/kG": {
+  "fields": {
+   "Q:Ljava/util/Map;": "expressions"
+  },
+  "methods": {
+   "P(Ljava/lang/String;)Z": "containsExpression",
+   "k(Ljava/lang/String;Lnet/f;)Z": "registerExpression",
+   "A()V": "initBuiltInExpressions",
+   "y(Ljava/util/Map;Lnet/Gz;)V": "addUniformExpressions"
+  }
+ },
+ "net/B": {
+  "fields": {
+   "f:Ljava/lang/String;": "tokenText"
+  },
+  "methods": {}
+ },
+ "yl": {
+  "fields": {
+   "c:F": "DEFAULT_EYE_HEIGHT",
+   "F:F": "SNEAKING_EYE_HEIGHT",
+   "z:F": "currentEyeHeight",
+   "h:F": "previousEyeHeight"
+  },
+  "methods": {
+   "j(Z)V": "updateEyeHeight",
+   "h(F)F": "getInterpolatedEyeHeight",
+   "u()V": "reset"
+  }
+ },
+ "Gy": {
+  "fields": {},
+  "methods": {
+   "F()V": "resetDepthBuffer"
+  }
+ },
+ "net/DS": {
+  "fields": {
+   "b:J": "GL_DEBUG_OUTPUT_SYNCHRONOUS"
+  },
+  "methods": {
+   "u()V": "initDebugOutput",
+   "w(I)Ljava/lang/String;": "getUnknownEnumName"
+  }
+ },
+ "_0": {
+  "fields": {
+   "M:Ljava/util/List;": "trackedCapabilities",
+   "m:Ljava/util/List;": "savedStateStack",
+   "g:Ljava/util/List;": "extraStateList",
+   "d:Ljava/util/List;": "valueStack",
+   "K:D": "currentValue"
+  },
+  "methods": {
+   "h(D)V": "pushValue",
+   "g()V": "popValue",
+   "R()V": "pushGlState",
+   "C()V": "popGlState"
+  }
+ },
+ "net/h": {
+  "fields": {
+   "Z:Ljava/lang/String;": "logPrefix",
+   "b:J": "HEX_INT_MASK",
+   "c:J": "HEX_LONG_MASK"
+  },
+  "methods": {
+   "o(Ljava/lang/String;[Ljava/lang/Object;Lnet/TO;Ljava/lang/String;)Ljava/lang/Object;": "parseObject",
+   "E(Ljava/lang/String;Z)Z": "parseBoolean",
+   "Z(Ljava/lang/String;)Ljava/lang/String;": "getBaseName",
+   "K(Ljava/lang/String;)Ljava/lang/Boolean;": "parseBooleanObject",
+   "b(Ljava/lang/String;)Z": "isNumeric",
+   "i(Ljava/lang/String;)V": "logInfo",
+   "f(Ljava/lang/String;)V": "logError",
+   "M(Ljava/lang/String;)Ljava/lang/String;": "getDirectory",
+   "v(Ljava/lang/String;I)I": "parseInt",
+   "z(Ljava/lang/String;I)I": "parseHexInt",
+   "E(Ljava/lang/String;I)I": "parseHexLong",
+   "n(Ljava/lang/String;)I": "parseProfessionId",
+   "S(ILjava/lang/String;)I": "getCareerId"
+  }
+ },
+ "net/c": {
+  "fields": {
+   "C0:Ljava/lang/String;": "ctmName",
+   "l:Ljava/lang/String;": "basePath",
+   "Cq:I": "method",
+   "t:I": "connect",
+   "F:I": "faces",
+   "L:I": "renderPass",
+   "j:Z": "innerSeams",
+   "Cp:I": "width",
+   "P:I": "height",
+   "i:I": "randomLoops",
+   "J:I": "symmetry",
+   "Y:Z": "linked",
+   "u:I": "weightSum",
+   "r:I": "tintIndex",
+   "CC:I": "METHOD_NONE",
+   "U:I": "METHOD_CTM",
+   "C:I": "METHOD_HORIZONTAL",
+   "N:I": "METHOD_TOP",
+   "M:I": "METHOD_RANDOM",
+   "v:I": "METHOD_REPEAT",
+   "w:I": "METHOD_VERTICAL",
+   "g:I": "METHOD_FIXED",
+   "c:I": "METHOD_HORIZONTAL_VERTICAL",
+   "X:I": "METHOD_VERTICAL_HORIZONTAL",
+   "s:I": "METHOD_CTM_COMPACT",
+   "e:I": "METHOD_OVERLAY",
+   "f:I": "METHOD_OVERLAY_FIXED",
+   "S:I": "METHOD_OVERLAY_RANDOM",
+   "A:I": "METHOD_OVERLAY_REPEAT",
+   "CV:I": "METHOD_OVERLAY_CTM",
+   "CP:I": "CONNECT_DEFAULT",
+   "k:I": "CONNECT_BLOCK",
+   "E:I": "CONNECT_TILE",
+   "Ca:I": "CONNECT_MATERIAL",
+   "Q:I": "CONNECT_INVALID",
+   "R:I": "FACE_BOTTOM",
+   "D:I": "FACE_TOP",
+   "m:I": "FACE_NORTH",
+   "O:I": "FACE_SOUTH",
+   "Z:I": "FACE_WEST",
+   "B:I": "FACE_EAST",
+   "q:I": "FACE_SIDES",
+   "z:I": "FACE_ALL",
+   "CZ:I": "FACE_INVALID",
+   "y:I": "SYMMETRY_NONE",
+   "CT:I": "SYMMETRY_OPPOSITE",
+   "CE:I": "SYMMETRY_ALL",
+   "T:I": "SYMMETRY_INVALID",
+   "b:Ljava/lang/String;": "SKIP_TILE",
+   "Cd:Ljava/lang/String;": "DEFAULT_TILE"
+  },
+  "methods": {
+   "Z(Ljava/lang/String;)Z": "isValid",
+   "q()I": "getMaxMetadata",
+   "S(Ljava/lang/String;)Ljava/lang/String;": "getBaseName",
+   "j(Ljava/lang/String;)Ljava/lang/String;": "getDirectory",
+   "F(Ljava/lang/String;)I": "parseSymmetry",
+   "U(Ljava/lang/String;)I": "parseFaces",
+   "a(Ljava/lang/String;)I": "parseFace",
+   "o(Ljava/lang/String;)I": "parseConnect",
+   "M(Ljava/lang/String;)I": "parseMethod",
+   "p()I": "getDefaultConnect",
+   "R(Ljava/lang/String;)Z": "validateCtm",
+   "f(Ljava/lang/String;)Z": "validateCtmCompact",
+   "y(Ljava/lang/String;)Z": "validateOverlay",
+   "c(Ljava/lang/String;)Z": "validateOverlayFixed",
+   "i(Ljava/lang/String;)Z": "validateOverlayRandom",
+   "q(Ljava/lang/String;)Z": "validateOverlayRepeat",
+   "n(Ljava/lang/String;)Z": "validateOverlayCtm",
+   "u(Ljava/lang/String;)Z": "validateHorizontal",
+   "b(Ljava/lang/String;)Z": "validateVertical",
+   "p(Ljava/lang/String;)Z": "validateHorizontalVertical",
+   "C(Ljava/lang/String;)Z": "validateVerticalHorizontal",
+   "k(Ljava/lang/String;)Z": "validateRandom",
+   "e(Ljava/lang/String;)Z": "validateRepeat",
+   "M(Ljava/lang/String;)Z": "validateFixed",
+   "w(Ljava/lang/String;)Z": "validateTop",
+   "N([II)I": "getMaxValue"
+  }
+ },
+ "net/n": {
+  "fields": {
+   "f:Ljava/lang/String;": "blockName",
+   "s:Ljava/lang/String;": "basePath",
+   "i:I": "format",
+   "G:Ljava/lang/String;": "source",
+   "I:I": "fixedColor",
+   "y:I": "yVariance",
+   "C:I": "yOffset",
+   "t:I": "width",
+   "g:I": "height",
+   "U:I": "FORMAT_INVALID",
+   "N:I": "FORMAT_VANILLA",
+   "Q:I": "FORMAT_GRID",
+   "T:I": "FORMAT_FIXED",
+   "D:Ljava/lang/String;": "COLOR"
+  },
+  "methods": {
+   "z()I": "getRandomColor",
+   "D(I)I": "getColorAtIndex",
+   "Y(II)V": "updateBlock",
+   "v()Z": "isStaticColor",
+   "b(Ljava/lang/String;)Z": "validateBlocks",
+   "j(Lnet/minecraft/world/biome/d;Lnet/minecraft/util/h;)I": "getColorForBiome",
+   "C(Ljava/lang/String;)Z": "initPalette",
+   "g()I": "getColorCount",
+   "q(II)I": "getColorAt",
+   "d(Lnet/minecraft/world/w;DDDI)I": "getAverageColor",
+   "x()I": "getHeight",
+   "O(Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColorAtPosition",
+   "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColor",
+   "i()I": "getWidth",
+   "b(Ljava/lang/String;)I": "parseFormat",
+   "r()V": "loadPalette",
+   "f(Ljava/lang/String;)V": "logInfo",
+   "e(Ljava/lang/String;)V": "logError",
+   "W(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "resolveSourcePath",
+   "H(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "normalizeSourcePath",
+   "J(Lnet/minecraft/world/biome/d;Lnet/minecraft/util/h;)I": "getVanillaColor",
+   "m(Lnet/minecraft/world/biome/d;Lnet/minecraft/util/h;)I": "getGridColor"
+  }
+ },
+ "net/GL": {
+  "fields": {
+   "R:Ljava/lang/String;": "paletteFormat",
+   "y:I": "minLightmapDimension",
+   "l:I": "xpOrbTime",
+   "v:Z": "useDefaultColors",
+   "g:I": "waterParticleColor",
+   "e:I": "portalParticleColor",
+   "w:I": "lilyPadColor",
+   "X:I": "xpBarTextColor",
+   "t:I": "bossTextColor",
+   "H:I": "signTextColor"
+  },
+  "methods": {
+   "i()V": "reloadColors",
+   "A(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "getPropertyValue",
+   "u(Ljava/lang/String;I)I": "getImageHeight",
+   "a(Ljava/lang/String;)V": "loadColorProperties",
+   "n(Lnet/n;Ljava/util/List;)V": "addColormapToMatrix",
+   "U(Lnet/n;Ljava/util/List;I)V": "addColormapAtIndex",
+   "x(Ljava/util/Properties;[Ljava/lang/String;)I": "getFirstColor",
+   "z(Ljava/util/Properties;Ljava/lang/String;)I": "getColor",
+   "x(Ljava/lang/String;)I": "parseColor",
+   "B()V": "updateColorBlending",
+   "T(Lnet/minecraft/client/renderer/block/model/m;Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;Lnet/U7;)I": "getQuadColor",
+   "i(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;Lnet/k6;Lnet/Gu;)I": "getAverageColor",
+   "x(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/U7;)I": "getBlockColor",
+   "J(Lnet/minecraft/client/particle/S;Lnet/minecraft/world/w;DDD)V": "updateRedstoneParticleColor",
+   "o(Lnet/minecraft/block/state/j;I)I": "getRedstonePower",
+   "E(F)F": "scaleXpOrbAngle",
+   "x(F)I": "getXpOrbColor",
+   "L(I)I": "getDurabilityColor",
+   "u(Lnet/minecraft/client/particle/S;Lnet/minecraft/world/w;DDDLnet/U7;)V": "updateWaterParticleColor",
+   "o(Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getLilyPadColor",
+   "h(Lnet/minecraft/block/x;Lnet/minecraft/world/w;Lnet/minecraft/util/h;Lnet/U7;)I": "getStemColor",
+   "J(Lnet/minecraft/item/a7;Lnet/minecraft/item/aM;II)I": "getSpawnEggColor",
+   "E(Lnet/minecraft/item/aM;II)I": "getSpawnEggColorForItem",
+   "t(II)I": "getTextColor",
+   "E(Ljava/lang/String;)I": "getPotionId",
+   "R(II)I": "getPotionColor",
+   "n(Ljava/lang/String;)I": "getMapColorIndex",
+   "m([I)V": "updateMapColors",
+   "b(Ljava/lang/String;)V": "logInfo",
+   "C(Ljava/lang/String;)V": "logError",
+   "b(I)I": "getXpBarTextColor",
+   "s(I)I": "getBossTextColor",
+   "M(I)I": "getSignTextColor"
+  }
+ },
+ "net/VZ": {
+  "fields": {
+   "M:Ljava/lang/String;": "guiName",
+   "I:Ljava/lang/String;": "basePath",
+   "h:Ljava/util/Map;": "textureMap"
+  },
+  "methods": {
+   "I(Ljava/lang/String;)Z": "isValid",
+   "d(Ljava/util/Properties;Ljava/lang/String;Lnet/VS;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Map;": "parseTextureMap",
+   "t(Ljava/lang/String;)V": "logError"
+  }
+ },
+ "net/kR": {
+  "fields": {
+   "E:Ljava/util/Map;": "potionDamageValues",
+   "I:Z": "useGlint",
+   "f:Z": "DEBUG",
+   "g:I": "DAMAGE_SPLASH_BIT",
+   "X:I": "DAMAGE_EFFECT_MASK",
+   "m:I": "DAMAGE_WATER_BIT",
+   "L:Ljava/lang/String;": "TEXTURE_POTION_OVERLAY",
+   "d:Ljava/lang/String;": "TEXTURE_POTION_BOTTLE_SPLASH",
+   "o:Ljava/lang/String;": "TEXTURE_POTION_BOTTLE_DRINKABLE",
+   "R:Ljava/lang/String;": "ITEM_POTION_OVERLAY",
+   "Y:Ljava/lang/String;": "ITEM_POTION_BOTTLE_SPLASH",
+   "B:Ljava/lang/String;": "ITEM_POTION_BOTTLE_DRINKABLE"
+  },
+  "methods": {
+   "Z()V": "reloadCustomItems",
+   "R(Ljava/lang/String;)V": "loadGlobalProperties",
+   "C()V": "updatePotionModels",
+   "M()Ljava/util/List;": "getAllModels",
+   "l([[Lnet/TY;Ljava/util/List;)V": "collectModels",
+   "k(Lnet/minecraft/client/resources/J;Ljava/lang/String;I)Ljava/util/Map;": "parsePotionModels",
+   "J()Ljava/util/Map;": "getPotionDamageMap",
+   "i(Ljava/lang/String;)I": "getPotionId",
+   "p([[Lnet/TY;)Ljava/util/List;": "toModelList",
+   "M(Lnet/TY;Ljava/util/List;)V": "addModelForItemIds",
+   "p(Lnet/TY;Ljava/util/List;)V": "addModelForDamages",
+   "n(Lnet/TY;Ljava/util/List;I)V": "addModelAtIndex",
+   "O()Z": "isUseGlint"
+  }
+ },
+ "net/Gq": {
+  "fields": {
+   "F:Ljava/lang/String;": "source",
+   "u:I": "startFadeIn",
+   "h:I": "endFadeIn",
+   "i:I": "startFadeOut",
+   "E:I": "endFadeOut",
+   "R:I": "blendMode",
+   "Q:Z": "rotate",
+   "G:F": "speed",
+   "n:I": "daysLoop",
+   "q:Z": "weatherClear",
+   "e:Z": "weatherRain",
+   "y:Z": "weatherThunder",
+   "J:F": "transition",
+   "m:I": "glTextureId",
+   "b:J": "DEFAULT_DAYS_LOOP"
+  },
+  "methods": {
+   "Y(Ljava/lang/String;)Z": "normalizeAndValidate",
+   "v(Lnet/minecraft/world/e;IFFF)V": "renderLayer",
+   "C(Ljava/lang/String;)Ljava/util/List;": "parseWeatherList",
+   "j(Ljava/lang/String;)I": "parseTime",
+   "N(Ljava/lang/String;Z)Z": "parseBoolean",
+   "y(Ljava/lang/String;F)F": "parseFloat",
+   "s(I)I": "wrapDayTime",
+   "O(FF)F": "getWeatherBrightness",
+   "S(I)F": "getFadeAlpha",
+   "z(Lnet/minecraft/client/renderer/sp;I)V": "renderQuad"
+  }
+ },
+ "net/TU": {
+  "fields": {
+   "l:Ljava/lang/String;": "variableName"
+  },
+  "methods": {}
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "i": {
+  "mapped": "client/network/ViaLoadingBasePlatform",
+  "generic_fields": {},
+  "generic_methods": {
+   "u()Ljava/util/List;": "getList"
+  }
+ },
+ "qE": {
+  "mapped": "client/network/ViaPacketDecoder",
+  "generic_fields": {
+   "q:I": "value"
+  },
+  "generic_methods": {}
+ },
+ "r6": {
+  "mapped": "client/network/ViaPacketDirection",
+  "generic_fields": {},
+  "generic_methods": {
+   "m(I)V": "update"
+  }
+ },
+ "rU": {
+  "mapped": "client/network/ViaPacketHelper",
+  "generic_fields": {},
+  "generic_methods": {
+   "I(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "update",
+   "b(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "update_2",
+   "t(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "update_3",
+   "E(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "update_4",
+   "e(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "update_5",
+   "s(Lcom/viaversion/viaversion/api/protocol/packet/PacketWrapper;Lnet/minecraft/network/play/client/W;)V": "update_6"
+  }
+ },
+ "UA": {
+  "mapped": "client/network/ViaPacketTranslator",
+  "generic_fields": {
+   "c:Z": "FLAG"
+  },
+  "generic_methods": {}
+ },
+ "net/Tu": {
+  "mapped": "client/network/ViaPlatformLoadCallback",
+  "generic_fields": {
+   "u:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "q(Lnet/TM;Lnet/DU;)V": "update",
+   "g(Lnet/TM;Ljava/lang/Exception;)V": "update"
+  }
+ },
+ "net/Du": {
+  "mapped": "client/network/ViaPlatformLoadListener",
+  "generic_fields": {},
+  "generic_methods": {
+   "q(Lnet/TM;Lnet/DU;)V": "update",
+   "g(Lnet/TM;Ljava/lang/Exception;)V": "update"
+  }
+ },
+ "tM": {
+  "mapped": "client/network/ViaPlatformLoaderTask",
+  "generic_fields": {
+   "k:I": "value",
+   "I:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "j()V": "update"
+  }
+ },
+ "U8": {
+  "mapped": "client/network/ViaRewindPlatformImpl",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "net/UM": {
+  "mapped": "client/network/via/EnumNameConverter",
+  "generic_fields": {},
+  "generic_methods": {
+   "g(Ljava/lang/Object;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "net/DZ": {
+  "mapped": "client/network/via/InternalResourceProvider",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "q()V": "update",
+   "u(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "net/Dm": {
+  "mapped": "client/network/via/ItemAttributeConverter",
+  "generic_fields": {},
+  "generic_methods": {
+   "g(Ljava/lang/Object;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "Go": {
+  "mapped": "client/network/via/ViaBackwardsPlatformImpl",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "er": {
+  "mapped": "client/network/via/ViaVersionConfigImpl",
+  "generic_fields": {
+   "f:Ljava/util/List;": "list"
+  },
+  "generic_methods": {}
+ },
+ "rB": {
+  "mapped": "client/security/AuthResponse",
+  "generic_fields": {
+   "Q:Ljava/lang/String;": "text",
+   "l:Ljava/lang/String;": "text_2",
+   "N:J": "time"
+  },
+  "generic_methods": {
+   "z()Z": "checkFlag",
+   "C()Z": "checkFlag_2",
+   "x()Z": "checkFlag_3",
+   "L()Z": "checkFlag_4",
+   "b()Z": "checkFlag_5",
+   "O()Z": "checkFlag_6"
+  }
+ },
+ "GT": {
+  "mapped": "client/security/AuthenticationUtil",
+  "generic_fields": {
+   "i:I": "value",
+   "e:Ljava/lang/Object;": "obj",
+   "D:Ljava/lang/Object;": "obj_2",
+   "f:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "G()I": "getInt",
+   "h(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "v(LHm;LGz;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;": "computeObject",
+   "b([B)Ljava/lang/String;": "computeString",
+   "p(Ljava/lang/Object;Z)Ljava/lang/Object;": "computeObject"
+  }
+ },
+ "em": {
+  "mapped": "client/security/ClassLoaderStub",
+  "generic_fields": {},
+  "generic_methods": {
+   "z(Ljava/lang/String;[B)Z": "isString"
+  }
+ },
+ "Uh": {
+  "mapped": "client/security/CloudflareCertificate",
+  "generic_fields": {},
+  "generic_methods": {
+   "v()Ljava/lang/String;": "getString"
+  }
+ },
+ "rX": {
+  "mapped": "client/security/ComputerSystemIdentifier",
+  "generic_fields": {
+   "C:Ljava/lang/String;": "text",
+   "V:Ljava/lang/String;": "text_2",
+   "I:Ljava/lang/String;": "text_3",
+   "e:I": "value"
+  },
+  "generic_methods": {
+   "m()I": "getValue"
+  }
+ },
+ "z": {
+  "mapped": "client/security/DisplayIdentifiers",
+  "generic_fields": {},
+  "generic_methods": {
+   "t([B)Ljava/lang/String;": "computeString",
+   "U([B)Ljava/lang/String;": "computeString_2"
+  }
+ },
+ "t9": {
+  "mapped": "client/security/GpuIdentifier",
+  "generic_fields": {
+   "F:Ljava/lang/String;": "text",
+   "n:Ljava/lang/String;": "text_2",
+   "D:Ljava/lang/String;": "text_3",
+   "j:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {}
+ },
+ "UF": {
+  "mapped": "client/security/HardwareIdentifier",
+  "generic_fields": {},
+  "generic_methods": {
+   "O(Ljava/lang/String;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "HI": {
+  "mapped": "client/security/Identifier",
+  "generic_fields": {
+   "X:Ljava/lang/String;": "text",
+   "Y:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "yk": {
+  "mapped": "client/security/MicrosoftAuthenticator",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "E(Ljava/net/URL;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "q(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;": "computeString"
+  }
+ },
+ "ej": {
+  "mapped": "client/security/MicrosoftOAuthConfig",
+  "generic_fields": {
+   "M:Ljava/util/Map;": "map",
+   "s:Ljava/lang/String;": "text",
+   "u:Ljava/lang/String;": "text_2",
+   "d:Ljava/lang/String;": "text_3",
+   "S:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {}
+ },
+ "yg": {
+  "mapped": "client/security/MicrosoftOAuthServer",
+  "generic_fields": {
+   "e:Ljava/lang/String;": "text",
+   "W:Z": "flag"
+  },
+  "generic_methods": {
+   "d()V": "update",
+   "O(Z)V": "update",
+   "Q()Z": "isFlag"
+  }
+ },
+ "rh": {
+  "mapped": "client/security/MineSenseHostnameVerifier",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "eN": {
+  "mapped": "client/security/OAuthCallbackHandler",
+  "generic_fields": {},
+  "generic_methods": {
+   "l(Ljava/lang/String;)Ljava/util/Map;": "computeMap",
+   "C(Lcom/sun/net/httpserver/HttpExchange;Ljava/lang/String;I)V": "update"
+  }
+ },
+ "Uw": {
+  "mapped": "client/security/OperatingSystemInfo",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text",
+   "f:Ljava/lang/String;": "text_2",
+   "G:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {}
+ },
+ "Gm": {
+  "mapped": "client/security/PublicKeyProvider",
+  "generic_fields": {},
+  "generic_methods": {
+   "g()Ljava/lang/String;": "getString"
+  }
+ },
+ "Cl": {
+  "mapped": "client/security/hwid/DiskInfo",
+  "generic_fields": {
+   "j:Ljava/lang/String;": "text",
+   "Y:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "yB": {
+  "mapped": "client/security/hwid/FirmwareInfo",
+  "generic_fields": {
+   "Z:Ljava/lang/String;": "text",
+   "S:Ljava/lang/String;": "text_2",
+   "k:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {}
+ }
+}

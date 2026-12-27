@@ -1,0 +1,51 @@
+# External Dependency & IntelliJ Setup Discovery
+
+- Bytecode classfile major versions in Client.deobf7.jar: {65: 3648} (52 = Java 8, 55 = Java 11, 61 = Java 17)
+- Total unique external (non-JDK, non-JAR) classes referenced: 427
+- ia-release/libs.jar present: True (60,166,689 bytes) at C:\Users\bocchi\AppData\Local\Programs\Exhibobo Launcher\Client\packs\via-release\libs.jar
+- External classes missing from libs.jar: 3 (sample: ['com/github/junrar/Archive', 'com/github/junrar/rarfile/FileHeader', 'dsj/smtc/SmtcLoader'])
+- client.Start in class_map: [('Start', 'client.Start'), ('net/D5', 'client.util.StartEndRange')]
+
+## External package prefixes (count of referenced classes)
+- com/viaversion/viaversion: 62
+- com/google/common: 55
+- com/wrapper/spotify: 37
+- org/lwjgl/opengl: 28
+- io/netty/channel: 26
+- tv/twitch/broadcast: 22
+- org/apache/commons: 20
+- com/google/gson: 19
+- com/viaversion/viabackwards: 17
+- com/mojang/authlib: 16
+- tv/twitch/chat: 13
+- oshi/hardware: 11
+- io/netty/handler: 10
+- imgui: 8
+- com/viaversion/viarewind: 7
+- joptsimple: 6
+- org/lwjgl/util: 6
+- paulscode/sound: 6
+- io/netty/buffer: 5
+- net/java/games: 5
+- tv/twitch: 5
+- io/netty/util: 4
+- it/unimi/dsi: 4
+- club/minnced/discord: 3
+- com/ibm/icu: 3
+- imgui/callback: 3
+- org/apache/logging: 3
+- org/lwjgl: 3
+- cn/hutool/http: 2
+- com/github/junrar: 2
+- imgui/type: 2
+- io/netty/bootstrap: 2
+- org/lwjgl/input: 2
+- oshi/software/os: 2
+- com/mojang/util: 1
+- dsj/smtc: 1
+- org/apache/hc: 1
+- org/json: 1
+- oshi: 1
+- oshi/util: 1
+- paulscode/sound/codecs: 1
+- paulscode/sound/libraries: 1

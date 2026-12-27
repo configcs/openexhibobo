@@ -1,0 +1,463 @@
+{
+  "H3": {
+    "fields": {
+      "R:Z": "offsetApplied",
+      "k:F": "partialTicks",
+      "X:I": "renderOffsetX",
+      "E:I": "renderOffsetY",
+      "P:I": "renderOffsetZ",
+      "M:I": "initialOffsetX",
+      "d:I": "initialOffsetY",
+      "Y:I": "initialOffsetZ"
+    },
+    "methods": {
+      "g(I)V": "applyOffset",
+      "L(I)V": "setRenderOffsetX",
+      "V(FIII)V": "dispatch",
+      "Y()V": "resetOffsets",
+      "p()I": "getRenderOffsetZ",
+      "n(I)V": "setRenderOffsetY",
+      "J(I)V": "setRenderOffsetZ",
+      "P()Z": "isOffsetApplied",
+      "P()I": "getRenderOffsetY",
+      "q()I": "getRenderOffsetX"
+    }
+  },
+  "Hd": {
+    "fields": {
+      "w:Z": "preRender",
+      "s:F": "limbSwing",
+      "q:F": "limbSwingAmount",
+      "L:F": "ageInTicks",
+      "y:F": "netHeadYaw",
+      "R:F": "headPitch",
+      "g:F": "renderYawOffset",
+      "M:F": "scale"
+    },
+    "methods": {
+      "J(Lnet/minecraft/entity/z;Z)V": "dispatch",
+      "y()Z": "isPostRender",
+      "n()Z": "isPreRender",
+      "f(Lnet/minecraft/entity/z;ZFFFFFFF)V": "dispatch"
+    }
+  },
+  "HX": {
+    "fields": {},
+    "methods": {
+      "N()V": "dispatch"
+    }
+  },
+  "H5": {
+    "fields": {
+      "g:F": "motionY",
+      "Q:F": "rotationYaw"
+    },
+    "methods": {
+      "w(FF)V": "dispatch"
+    }
+  },
+  "Cc": {
+    "fields": {
+      "u:I": "windowId",
+      "K:I": "slotId",
+      "V:I": "mouseButton",
+      "W:I": "clickType"
+    },
+    "methods": {
+      "H(I)V": "setSlotId",
+      "P(I)V": "setClickType",
+      "I()I": "getWindowId",
+      "H()I": "getClickType",
+      "X(I)V": "setMouseButton",
+      "p(I)V": "setWindowId",
+      "Z(IIII)V": "dispatch",
+      "l()I": "getSlotId",
+      "P()I": "getMouseButton"
+    }
+  },
+  "C0": {
+    "fields": {
+      "K:F": "strafe",
+      "D:F": "forward",
+      "U:F": "friction",
+      "x:F": "rotationYaw"
+    },
+    "methods": {
+      "W(FFFF)V": "dispatch"
+    }
+  },
+  "C1": {
+    "fields": {},
+    "methods": {
+      "N()V": "dispatch"
+    }
+  },
+  "Ho": {
+    "fields": {},
+    "methods": {
+      "N()V": "dispatch"
+    }
+  },
+  "CB": {
+    "fields": {
+      "H:D": "motionX",
+      "q:D": "motionY",
+      "e:D": "motionZ"
+    },
+    "methods": {
+      "S(DDD)V": "dispatch"
+    }
+  },
+  "Hx": {
+    "fields": {},
+    "methods": {
+      "N()V": "dispatch"
+    }
+  },
+  "yR": {
+    "fields": {
+      "h:I": "TIMEOUT_MS",
+      "a:Ljava/lang/String;": "USER_AGENT",
+      "D:Ljava/lang/String;": "CHANGELOG_URL",
+      "v:Ljava/lang/String;": "ANNOUNCEMENTS_URL"
+    },
+    "methods": {
+      "c(Ljava/lang/String;)Ljava/lang/String;": "fetchContent"
+    }
+  },
+  "_5": {
+    "fields": {},
+    "methods": {
+      "n(Lnet/minecraft/network/play/Z;)V": "processPacket"
+    }
+  },
+  "net/UT": {
+    "fields": {
+      "I:Ljava/lang/String;": "host",
+      "z:I": "port",
+      "t:Ljava/util/List;": "inFlightRequests",
+      "X:Ljava/util/List;": "sendQueue",
+      "c:I": "requestCount",
+      "w:Z": "responseReceived",
+      "H:J": "keepAliveTimeoutMs",
+      "C:I": "maxRequests",
+      "h:J": "lastActivityTime",
+      "J:Z": "closed",
+      "B:Ljava/lang/String;": "NEWLINE",
+      "l:I": "DEFAULT_TIMEOUT_MS",
+      "n:I": "DEFAULT_IDLE_TIMEOUT_MS"
+    },
+    "methods": {
+      "v()I": "getPort",
+      "A()Z": "hasPendingRequests",
+      "U(Lnet/V8;Ljava/lang/Exception;)V": "handleSendException",
+      "y()I": "getRequestCount",
+      "y()Z": "isUnavailable",
+      "H(Lnet/V8;Lnet/DU;)V": "handleResponse",
+      "R(Lnet/V8;Ljava/lang/Exception;)V": "handleReceiveException",
+      "K(Lnet/V8;Ljava/util/List;)V": "enqueueTask",
+      "f()V": "checkTimeout",
+      "G()V": "updateLastActivity",
+      "E(Ljava/lang/String;Lnet/TM;)Ljava/lang/String;": "resolveRedirectUrl"
+    }
+  },
+  "net/D8": {
+    "fields": {},
+    "methods": {
+      "R([BLjava/io/InputStream;)V": "readFully"
+    }
+  },
+  "net/q": {
+    "fields": {
+      "z:Ljava/lang/String;": "CRLF"
+    },
+    "methods": {
+      "M(Lnet/TM;Ljava/io/OutputStream;)V": "writeRequest",
+      "C(Ljava/io/OutputStream;Ljava/lang/String;)V": "writeString"
+    }
+  },
+  "GE": {
+    "fields": {
+      "I:Ljava/lang/String;": "path",
+      "n:Ljava/lang/String;": "query"
+    },
+    "methods": {
+      "G(Ljava/lang/String;)V": "sendResponse"
+    }
+  },
+  "net/V8": {
+    "fields": {
+      "H:Z": "completed"
+    },
+    "methods": {
+      "R()Z": "isCompleted",
+      "L(Z)V": "setCompleted"
+    }
+  },
+  "net/kW": {
+    "fields": {
+      "f:Ljava/lang/String;": "url",
+      "D:Ljava/util/Map;": "headers"
+    },
+    "methods": {}
+  },
+  "net/TH": {
+    "fields": {
+      "h:Ljava/util/Map;": "PIPELINE_CACHE"
+    },
+    "methods": {
+      "Y(Ljava/lang/String;Lnet/Du;)V": "sendRequest",
+      "L(Ljava/lang/String;Lnet/Du;Ljava/net/Proxy;)V": "sendRequest",
+      "H(Ljava/lang/String;ILjava/net/Proxy;Lnet/UT;)V": "removePipeline",
+      "i(Ljava/lang/String;ILjava/net/Proxy;)Ljava/lang/String;": "buildPipelineKey",
+      "m()Z": "hasPendingRequests"
+    }
+  },
+  "net/DU": {
+    "fields": {
+      "F:I": "statusCode",
+      "S:Ljava/lang/String;": "statusLine",
+      "N:Ljava/util/Map;": "headers"
+    },
+    "methods": {
+      "v(Ljava/lang/String;)Ljava/lang/String;": "getHeader",
+      "O()I": "getStatusCode",
+      "r()Ljava/util/Map;": "getHeaders"
+    }
+  },
+  "net/Ua": {
+    "fields": {},
+    "methods": {
+      "o(Ljava/lang/String;[BLjava/lang/Throwable;)V": "onResponse"
+    }
+  },
+  "Uo": {
+    "fields": {
+      "y:Z": "forced"
+    },
+    "methods": {
+      "J()Z": "isConditionMet",
+      "R()V": "force",
+      "d()Z": "testCondition"
+    }
+  },
+  "ys": {
+    "fields": {
+      "a:Ljava/lang/String;": "THREAD_NAME"
+    },
+    "methods": {}
+  },
+  "_a": {
+    "fields": {},
+    "methods": {
+      "R(Ljava/lang/String;)V": "onDisconnect"
+    }
+  },
+  "yy": {
+    "fields": {},
+    "methods": {
+      "b(Ljava/lang/String;)V": "onError",
+      "K()V": "onSuccess",
+      "D(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V": "onMessage"
+    }
+  },
+  "_9": {
+    "fields": {
+      "C:Ljava/lang/String;": "HOST",
+      "b:I": "PORT",
+      "s:I": "CONNECT_TIMEOUT_MS",
+      "o:J": "KEEPALIVE_INTERVAL_MS",
+      "F:I": "OPCODE_CONTINUATION",
+      "m:I": "OPCODE_TEXT",
+      "O:I": "OPCODE_CLOSE",
+      "v:I": "OPCODE_PING",
+      "D:I": "OPCODE_PONG",
+      "T:Z": "connected",
+      "X:Ljava/lang/Object;": "lock"
+    },
+    "methods": {
+      "H(Ljava/lang/String;Ljava/lang/String;)Z": "authenticate",
+      "A()V": "disconnect",
+      "L()Z": "isConnected",
+      "b()Z": "connect",
+      "I(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z": "sendIrcMessage",
+      "T()V": "runCallback",
+      "k()Z": "performHandshake",
+      "L()V": "startKeepalive",
+      "G()V": "sendPing",
+      "i(Ljava/lang/String;)Z": "sendTextFrame",
+      "o()Ljava/lang/String;": "readFrame",
+      "C(Ljava/lang/String;)V": "notifyDisconnected",
+      "v(Ljava/lang/String;)V": "handleMessage"
+    }
+  },
+  "net/TM": {
+    "fields": {
+      "H:Ljava/lang/String;": "host",
+      "J:I": "port",
+      "v:Ljava/lang/String;": "method",
+      "y:Ljava/lang/String;": "path",
+      "j:Ljava/lang/String;": "protocolVersion",
+      "P:Ljava/util/Map;": "headers",
+      "a:I": "redirectCount",
+      "G:Ljava/lang/String;": "HTTP_1_0",
+      "Q:Ljava/lang/String;": "HTTP_1_1"
+    },
+    "methods": {
+      "r()I": "getRedirectCount",
+      "A()I": "getPort",
+      "Y()Ljava/util/Map;": "getHeaders",
+      "Q(I)V": "setRedirectCount"
+    }
+  },
+  "UC": {
+    "fields": {
+      "C:Z": "moduleDisabled"
+    },
+    "methods": {
+      "d()Z": "testCondition"
+    }
+  },
+  "eR": {
+    "fields": {
+      "A:I": "delayTicks",
+      "s:Z": "flushing"
+    },
+    "methods": {
+      "r(I)V": "setDelayTicks",
+      "D()Z": "isFlushing",
+      "m()V": "flushQueuedPacket",
+      "l()V": "incrementQueuedDelays"
+    }
+  },
+  "re": {
+    "fields": {},
+    "methods": {
+      "S(L_b;J)V": "releaseDelayedPackets",
+      "I()V": "clearQueues"
+    }
+  },
+  "_b": {
+    "fields": {},
+    "methods": {
+      "m()I": "getMagicValue"
+    }
+  },
+  "ek": {
+    "fields": {
+      "U:Z": "forced"
+    },
+    "methods": {
+      "E()Z": "testCondition",
+      "O()V": "force",
+      "v()Z": "isConditionMet"
+    }
+  },
+  "V3": {
+    "fields": {
+      "z:Ljava/util/Set;": "bypassPackets"
+    },
+    "methods": {
+      "l(L_b;J)V": "releaseDelayedPackets",
+      "C()V": "resetPosition"
+    }
+  },
+  "_o": {
+    "fields": {},
+    "methods": {
+      "g(Lnet/minecraft/network/play/Z;)V": "processPacket"
+    }
+  },
+  "H9": {
+    "fields": {
+      "l:Ljava/util/List;": "tasks"
+    },
+    "methods": {
+      "l(J)V": "releaseExpired",
+      "r()V": "clear"
+    }
+  },
+  "rM": {
+    "fields": {
+      "g:Ljava/util/Set;": "directions"
+    },
+    "methods": {
+      "h()Ljava/util/Set;": "getDirections"
+    }
+  },
+  "yf": {
+    "fields": {
+      "y:Z": "active"
+    },
+    "methods": {
+      "W()J": "getMovementPacketCount",
+      "H()Z": "isActive"
+    }
+  },
+  "eH": {
+    "fields": {
+      "d:Z": "running",
+      "w:Z": "processing"
+    },
+    "methods": {
+      "I()V": "stop",
+      "J()V": "clearProcessing",
+      "r()Z": "isRunning",
+      "H(J)V": "sleepMillis",
+      "N(D)V": "throttle"
+    }
+  },
+  "HE": {
+    "fields": {
+      "v:J": "timestamp"
+    },
+    "methods": {}
+  },
+  "HZ": {
+    "fields": {},
+    "methods": {
+      "H(Lcom/viaversion/viabackwards/protocol/v1_20_3to1_20_2/Protocol1_20_3To1_20_2;)V": "registerFix",
+      "U()Z": "isUnavailable"
+    }
+  },
+  "yn": {
+    "fields": {
+      "d:Ljava/util/List;": "VERSIONS",
+      "w:Ljava/lang/String;": "releaseName",
+      "f:Ljava/lang/String;": "releaseDate"
+    },
+    "methods": {}
+  },
+  "Hj": {
+    "fields": {
+      "v:I": "delayTicks"
+    },
+    "methods": {}
+  },
+  "rr": {
+    "fields": {
+      "h:J": "timestamp"
+    },
+    "methods": {}
+  },
+  "_W": {
+    "fields": {
+      "d:I": "entityId",
+      "N:I": "data"
+    },
+    "methods": {
+      "L()I": "getData",
+      "M(I)V": "setEntityId",
+      "y(Lnet/minecraft/network/play/Z;)V": "processPacket",
+      "O()I": "getEntityId",
+      "m(I)V": "setData",
+      "X(Ljava/lang/Object;)Z": "canEqual"
+    }
+  },
+  "ri": {
+    "fields": {},
+    "methods": {
+      "d(Lnet/minecraft/entity/player/s;Lnet/minecraft/entity/t;)V": "attackEntity"
+    }
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "GY": {
+    "fields": {
+      "Z:D": "TEXT_PADDING",
+      "x:D": "TRACK_INSET",
+      "U:Z": "isDragging"
+    },
+    "methods": {
+      "o(III)V": "mouseClickMove",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "tL": {
+    "fields": {
+      "r:F": "x",
+      "q:F": "y",
+      "P:Ljava/lang/String;": "label",
+      "d:Z": "isDragging",
+      "R:D": "sliderOffset",
+      "V:D": "dragMouseX"
+    },
+    "methods": {
+      "s(FF)V": "render",
+      "W(III)V": "mouseClicked",
+      "Y(III)V": "mouseReleased"
+    }
+  },
+  "rp": {
+    "fields": {
+      "M:Ljava/lang/String;": "inputText",
+      "V:F": "x",
+      "P:F": "y",
+      "p:Z": "isFocused",
+      "t:Z": "isTyping",
+      "m:Z": "pulseDecreasing",
+      "h:I": "cursorPosition",
+      "b:F": "scrollOffset"
+    },
+    "methods": {
+      "I(III)V": "mouseClicked",
+      "t(FF)V": "render",
+      "Q(I)V": "keyTyped"
+    }
+  },
+  "_C": {
+    "fields": {
+      "v:F": "defaultScale",
+      "M:I": "defaultAlpha",
+      "f:Ljava/lang/String;": "styleName",
+      "Q:Ljava/lang/String;": "suffixMode",
+      "E:Z": "outlineEnabled",
+      "n:Z": "backgroundEnabled",
+      "W:Z": "shadowEnabled",
+      "c:Z": "splitEnabled",
+      "p:Ljava/util/Map;": "moduleStates",
+      "u:F": "REMOVE_THRESHOLD",
+      "d:J": "ALPHA_CONSTANT"
+    },
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render",
+      "J(LUJ;III)I": "getThemeColor",
+      "u(LqU;LUJ;)Ljava/lang/String;": "getModuleDisplayName",
+      "R(LqS;LUJ;LeC;)Ljava/util/List;": "collectModules",
+      "X(LqS;LUJ;Ljava/util/List;LeC;)V": "updateModuleAnimations",
+      "P()V": "purgeInactiveModules",
+      "X(Lnet/minecraft/client/i;LUJ;Ljava/util/List;LeC;)V": "drawModuleBars",
+      "k(LHH;LUJ;Ljava/util/List;LeC;)V": "drawModuleNames",
+      "l(Lnet/minecraft/client/i;LUJ;)V": "renderArmorAndHeldItem",
+      "j(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "renderArmorDurability",
+      "a(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "renderPotionEffects",
+      "b(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "renderClientInfo",
+      "o(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "renderCoordinates",
+      "y(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "renderSpeed",
+      "h(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "renderFps",
+      "K(LHH;LeC;LUJ;Ljava/lang/String;)V": "renderClientName",
+      "k(LHH;LeC;LUJ;Ljava/lang/String;)V": "renderClientTime"
+    }
+  },
+  "Uv": {
+    "fields": {
+      "a:J": "CURSOR_COLOR"
+    },
+    "methods": {}
+  },
+  "GH": {
+    "fields": {},
+    "methods": {
+      "o(III)V": "mouseClickMove",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "yN": {
+    "fields": {
+      "z:F": "x",
+      "M:F": "y",
+      "D:Ljava/lang/String;": "label",
+      "h:Z": "isSelected"
+    },
+    "methods": {
+      "M(III)V": "handleMouseClick",
+      "n(III)V": "selectCategory",
+      "Y(FF)V": "render"
+    }
+  },
+  "Gq": {
+    "fields": {
+      "G:F": "BUTTON_SPACING",
+      "s:D": "PANEL_PADDING",
+      "h:D": "HEADER_HEIGHT"
+    },
+    "methods": {
+      "o(III)V": "mouseClickMove",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "_m": {
+    "fields": {
+      "r:F": "x",
+      "O:F": "y",
+      "U:Ljava/lang/String;": "label",
+      "W:Z": "isEnabled",
+      "P:Z": "isBinding"
+    },
+    "methods": {
+      "I(FF)V": "render",
+      "r(III)V": "mouseClicked",
+      "q(I)V": "keyTyped"
+    }
+  },
+  "Gk": {
+    "fields": {
+      "C:Ljava/lang/Object;": "payload",
+      "t:D": "x",
+      "E:D": "y",
+      "P:D": "width",
+      "r:D": "height"
+    },
+    "methods": {
+      "o(III)V": "mouseClickMove",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "P()Ljava/lang/Object;": "getObj",
+      "w(Ljava/lang/Object;)V": "setObj",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "ez": {
+    "fields": {
+      "f:Ljava/lang/String;": "inputText",
+      "A:F": "x",
+      "c:F": "y",
+      "z:Z": "isFocused",
+      "Q:Z": "isTyping",
+      "e:Z": "pulseDecreasing",
+      "I:I": "cursorPosition",
+      "L:F": "scrollOffset",
+      "a:Ljava/lang/String;": "PLACEHOLDER_TEXT"
+    },
+    "methods": {
+      "S(III)V": "mouseClicked",
+      "y(I)V": "keyTyped",
+      "E(FF)V": "render"
+    }
+  },
+  "yJ": {
+    "fields": {
+      "v:Ljava/lang/String;": "label"
+    },
+    "methods": {}
+  },
+  "Gx": {
+    "fields": {
+      "Z:I": "xPosition",
+      "n:I": "yPosition",
+      "q:I": "width",
+      "M:I": "height",
+      "D:Ljava/lang/String;": "text",
+      "R:I": "maxStringLength",
+      "K:I": "cursorCounter",
+      "P:Z": "backgroundEnabled",
+      "t:Z": "canLoseFocus",
+      "k:Z": "isFocused",
+      "T:Z": "isEnabled",
+      "h:I": "lineScrollOffset",
+      "X:I": "cursorPosition",
+      "b:I": "selectionEnd",
+      "N:I": "enabledColor",
+      "a:I": "disabledColor",
+      "C:Z": "visible",
+      "c:Ljava/lang/String;": "MASK_PATTERN"
+    },
+    "methods": {
+      "G(Z)V": "setBackgroundEnabled",
+      "D(I)V": "setSelectionPos",
+      "I()Z": "isFocused",
+      "T()Z": "isBackgroundEnabled",
+      "V()V": "drawTextBox",
+      "s(I)V": "setMaxStringLength",
+      "H()Ljava/lang/String;": "getSelectedText",
+      "c(IIII)V": "drawSelectionBox",
+      "J()I": "getCursorPosition",
+      "Z()I": "getInnerWidth",
+      "g(Ljava/lang/String;)V": "writeText",
+      "T(Z)V": "setCanLoseFocus",
+      "b()Ljava/lang/String;": "getTextWithoutSpaces",
+      "J(I)V": "setCursorPosition",
+      "r(Ljava/lang/String;)V": "setText",
+      "W(II)I": "getNthWordFromPos",
+      "L()V": "moveCursorToEnd",
+      "W()I": "getMaxStringLength",
+      "H(III)V": "mouseClicked",
+      "x()I": "getSelectionEnd",
+      "S(I)V": "deleteWords",
+      "H(Z)V": "setFocused",
+      "o(I)V": "moveCursorBy",
+      "I(I)I": "getNthWordFromCursor",
+      "H()V": "moveCursorToStart",
+      "F(I)V": "deleteFromCursor",
+      "o()V": "updateCursorCounter",
+      "C()Z": "isVisible",
+      "N(Z)V": "setVisible",
+      "Q(IIZ)I": "getNthWordFromPos",
+      "C(I)V": "setEnabledColor"
+    }
+  },
+  "_z": {
+    "fields": {
+      "C:F": "x",
+      "O:F": "y",
+      "u:Ljava/util/List;": "options",
+      "r:Z": "isExpanded"
+    },
+    "methods": {
+      "N(FF)V": "render",
+      "m(III)V": "mouseClicked"
+    }
+  },
+  "tr": {
+    "fields": {
+      "e:Ljava/lang/String;": "label",
+      "Y:F": "x",
+      "u:F": "y"
+    },
+    "methods": {
+      "y(FF)V": "render",
+      "q(III)V": "mouseClicked"
+    }
+  },
+  "net/TC": {
+    "fields": {
+      "G:Z": "isActive",
+      "W:I": "sampleIndex",
+      "U:J": "lastSampleTime",
+      "a:J": "lastRenderTime"
+    },
+    "methods": {
+      "K()V": "update",
+      "n(Lnet/minecraft/client/gui/Z;)V": "render",
+      "O(IJIIIFLnet/minecraft/client/renderer/se;)J": "drawVerticalBar",
+      "r(IIJIIIFLnet/minecraft/client/renderer/se;)J": "drawHorizontalBar",
+      "a()Z": "isActive"
+    }
+  },
+  "rI": {
+    "fields": {
+      "m:F": "x",
+      "M:F": "y",
+      "D:F": "width",
+      "c:F": "height",
+      "P:Ljava/lang/String;": "label",
+      "n:Z": "showLabel"
+    },
+    "methods": {
+      "N(FF)V": "render",
+      "Y(III)V": "mouseClicked",
+      "w(III)V": "mouseReleased"
+    }
+  },
+  "GJ": {
+    "fields": {
+      "Y:F": "HANDLE_PADDING",
+      "I:D": "BORDER_RADIUS",
+      "O:D": "TEXT_SCALE",
+      "V:I": "GRADIENT_START_COLOR",
+      "A:I": "GRADIENT_END_COLOR",
+      "z:Ljava/lang/String;": "title"
+    },
+    "methods": {
+      "w(IIZ)V": "renderHandle",
+      "o(III)V": "mouseClickMove",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "v": {
+    "fields": {},
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "tF": {
+    "fields": {},
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "net/D9": {
+    "fields": {
+      "b:Ljava/lang/String;": "ICON_TEXTURE"
+    },
+    "methods": {}
+  },
+  "_P": {
+    "fields": {
+      "X:Ljava/util/Map;": "categoryModules"
+    },
+    "methods": {
+      "n()V": "render",
+      "e(LyO;F)V": "renderSetting"
+    }
+  },
+  "Gs": {
+    "fields": {},
+    "methods": {
+      "o(III)V": "mouseClickMove",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render",
+      "p(DD[D)V": "moveBy"
+    }
+  },
+  "net/Df": {
+    "fields": {},
+    "methods": {
+      "X()Z": "isClickable",
+      "p()V": "refresh"
+    }
+  },
+  "Gw": {
+    "fields": {
+      "d:Ljava/util/List;": "children"
+    },
+    "methods": {
+      "Y(II[D)V": "drag",
+      "l()Ljava/util/List;": "getChildren",
+      "P()Ljava/lang/Object;": "getObj"
+    }
+  },
+  "b": {
+    "fields": {
+      "u:Ljava/lang/String;": "title",
+      "b:F": "x",
+      "Z:F": "y",
+      "v:Ljava/util/List;": "options",
+      "L:Z": "isExpanded"
+    },
+    "methods": {
+      "c(FF)V": "render",
+      "X(III)V": "mouseClicked"
+    }
+  },
+  "net/Db": {
+    "fields": {
+      "t:F": "sliderRatio",
+      "G:Z": "isDragging"
+    },
+    "methods": {
+      "X()Z": "isClickable",
+      "p()V": "refresh"
+    }
+  },
+  "GV": {
+    "fields": {
+      "l:Z": "isOpen",
+      "L:F": "x",
+      "d:F": "y",
+      "C:Ljava/lang/String;": "title",
+      "a:F": "offsetX",
+      "W:F": "offsetY",
+      "i:F": "dragOffsetX",
+      "g:F": "dragOffsetY",
+      "s:Z": "isDragging",
+      "D:Z": "isPinned"
+    },
+    "methods": {
+      "O(III)V": "mouseClicked",
+      "V(Z)V": "setPinned",
+      "W(I)V": "keyTyped",
+      "f()Z": "isPinned",
+      "B(II)V": "render",
+      "I()V": "handleMouseInput",
+      "f(III)V": "mouseReleased"
+    }
+  },
+  "rK": {
+    "fields": {
+      "M:F": "x",
+      "s:F": "y",
+      "A:Z": "isDraggingAlpha",
+      "N:Z": "isDraggingSaturation",
+      "f:Z": "isDraggingHue",
+      "U:F": "hue",
+      "V:F": "saturation",
+      "w:F": "brightness",
+      "D:F": "alpha"
+    },
+    "methods": {
+      "c(III)V": "mouseReleased",
+      "e(III)V": "mouseClicked",
+      "c(FF)V": "render"
+    }
+  },
+  "Uj": {
+    "fields": {
+      "a:Ljava/lang/String;": "MASK_REGEX"
+    },
+    "methods": {}
+  },
+  "ei": {
+    "fields": {
+      "P:D": "velocityX",
+      "L:D": "velocityY",
+      "v:D": "radius",
+      "g:I": "baseColor",
+      "N:I": "spawnState",
+      "u:D": "scaleFactor",
+      "o:F": "lifetime"
+    },
+    "methods": {
+      "h()D": "getX",
+      "q(D)V": "setX",
+      "Y(D)V": "setY",
+      "S()V": "reset",
+      "j()D": "getY",
+      "D(DDDD)V": "update",
+      "V()I": "getColor"
+    }
+  },
+  "G6": {
+    "fields": {
+      "i:J": "CURSOR_COLOR"
+    },
+    "methods": {
+      "V()V": "drawTextBox"
+    }
+  },
+  "US": {
+    "fields": {
+      "c:D": "x",
+      "B:D": "y",
+      "e:D": "width",
+      "Y:D": "height",
+      "t:D": "progress"
+    },
+    "methods": {
+      "S(DD)V": "setPosition",
+      "Q()V": "render"
+    }
+  },
+  "G2": {
+    "fields": {
+      "W:F": "initialRatio",
+      "g:Ljava/util/List;": "protocols",
+      "P:F": "sliderRatio",
+      "s:Z": "isDragging"
+    },
+    "methods": {
+      "l(I)V": "setProtocolVersion"
+    }
+  },
+  "_c": {
+    "fields": {
+      "F:Ljava/lang/String;": "displayText",
+      "i:F": "contentWidth",
+      "D:I": "viewportWidth",
+      "B:I": "fontSize",
+      "l:I": "gradientStartColor",
+      "y:I": "gradientEndColor",
+      "t:I": "fadeColor",
+      "T:F": "uiScale",
+      "m:J": "lastUpdateTime",
+      "U:J": "scrollStartTime",
+      "b:F": "scrollOffset"
+    },
+    "methods": {
+      "r(FF)V": "render",
+      "l(Ljava/lang/String;FFIF)V": "drawScaledText"
+    }
+  },
+  "net/Vg": {
+    "fields": {},
+    "methods": {
+      "u(Lnet/Vj;Lnet/Vj;)I": "compare"
+    }
+  },
+  "td": {
+    "fields": {
+      "B:Z": "isEnabled",
+      "R:F": "x",
+      "t:F": "y",
+      "s:Ljava/lang/String;": "label"
+    },
+    "methods": {
+      "O(FF)V": "render",
+      "L(III)V": "mouseClicked"
+    }
+  },
+  "ru": {
+    "fields": {
+      "M:Ljava/lang/String;": "label",
+      "z:F": "x",
+      "J:F": "y"
+    },
+    "methods": {
+      "f(III)V": "mouseClicked",
+      "n(FF)V": "render"
+    }
+  },
+  "rJ": {
+    "fields": {
+      "K:F": "x",
+      "H:F": "y",
+      "Z:Z": "isHovered",
+      "e:F": "scrollOffset",
+      "W:I": "hoveredIndex",
+      "F:Ljava/util/List;": "buttons"
+    },
+    "methods": {
+      "u(FF)V": "render",
+      "b(III)V": "mouseClicked",
+      "Q()V": "handleMouseScroll"
+    }
+  },
+  "tu": {
+    "fields": {
+      "n:Ljava/util/List;": "logs",
+      "a:Ljava/lang/String;": "INVALID_INPUT_ERROR"
+    },
+    "methods": {
+      "s(Ljava/lang/String;)Ljava/lang/String;": "getInvalidInputError",
+      "G()Ljava/util/List;": "getLogs",
+      "w(Ljava/lang/String;)V": "addLog",
+      "x()V": "clearLogs"
+    }
+  },
+  "rR": {
+    "fields": {},
+    "methods": {
+      "e(Ljava/lang/String;)V": "onLoginError",
+      "q(Ljava/lang/String;)V": "openLoginUrl"
+    }
+  },
+  "UU": {
+    "fields": {},
+    "methods": {
+      "e(Ljava/lang/String;)V": "onLoginError",
+      "q(Ljava/lang/String;)V": "openLoginUrl"
+    }
+  },
+  "ey": {
+    "fields": {
+      "T:D": "x",
+      "q:D": "y",
+      "X:D": "width",
+      "K:D": "height",
+      "J:Ljava/util/List;": "particles",
+      "e:D": "lastMouseX",
+      "O:D": "lastMouseY"
+    },
+    "methods": {
+      "q(DDDD)V": "render"
+    }
+  },
+  "eW": {
+    "fields": {
+      "M:Ljava/lang/String;": "status"
+    },
+    "methods": {}
+  },
+  "U0": {
+    "fields": {
+      "c:J": "EXPIRED_TIME"
+    },
+    "methods": {
+      "q()V": "save"
+    }
+  }
+}

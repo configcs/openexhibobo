@@ -1,0 +1,188 @@
+{
+  "Vg": {
+    "fields": {},
+    "methods": {
+      "h()Z": "isOutlineEnabled",
+      "J()Z": "isHandRenderEnabled",
+      "k()V": "applyColor"
+    }
+  },
+  "Vw": {
+    "fields": {
+      "D:Ljava/lang/String;": "gapKey",
+      "m:Ljava/lang/String;": "widthKey",
+      "v:Ljava/lang/String;": "sizeKey",
+      "E:Ljava/lang/String;": "dynamicKey"
+    },
+    "methods": {
+      "J()Z": "isDynamicActive"
+    }
+  },
+  "VI": {
+    "fields": {
+      "D:Ljava/lang/String;": "teamKey",
+      "O2:Ljava/lang/String;": "invisiblesKey",
+      "W:Ljava/lang/String;": "healthKey",
+      "Or:Ljava/lang/String;": "armorKey",
+      "m:Ljava/lang/String;": "boxKey",
+      "O_:Ljava/lang/String;": "nameKey",
+      "Og:Ljava/lang/String;": "itemsKey",
+      "v:Ljava/lang/String;": "iconsKey",
+      "Oa:Ljava/lang/String;": "simsKey",
+      "E:Ljava/lang/String;": "botsKey",
+      "OF:Ljava/lang/String;": "pingKey",
+      "Op:Ljava/util/Map;": "projections"
+    },
+    "methods": {
+      "T(Lnet/minecraft/item/aM;Lnet/minecraft/client/resources/model/l;DDI)V": "renderItemModel",
+      "p(DDDDI)V": "renderBox",
+      "U(Lnet/minecraft/entity/t;Lnet/minecraft/client/gui/Z;DDDD)V": "renderEquipmentInfo",
+      "M(I)Ljava/lang/String;": "getEnchantmentColor",
+      "x()V": "updateProjections",
+      "Y()V": "renderSimsEsp"
+    }
+  },
+  "VZ": {
+    "fields": {
+      "D:Ljava/lang/String;": "speedKey",
+      "m:I": "positionUpdateTicks",
+      "v:F": "lastSentYaw",
+      "W:F": "lastSentPitch",
+      "JF:D": "lastSentX",
+      "JJ:D": "lastSentY",
+      "JT:D": "lastSentZ"
+    },
+    "methods": {
+      "v(LHS;Lnet/minecraft/entity/player/s;)V": "updateMovementPacket",
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "V(Lnet/minecraft/entity/player/s;FF)V": "simulateMovement",
+      "N()D": "getFreecamSpeed"
+    }
+  },
+  "Va": {
+    "fields": {
+      "D:Ljava/lang/String;": "chestKey",
+      "v:Ljava/lang/String;": "signKey",
+      "m:Ljava/lang/String;": "spawnerKey",
+      "E:Ljava/lang/String;": "playerKey"
+    },
+    "methods": {}
+  },
+  "Vq": {
+    "fields": {},
+    "methods": {
+      "j()I": "getCritMultiplier",
+      "P()I": "getEnchantmentMultiplier"
+    }
+  },
+  "VN": {
+    "fields": {
+      "Iy:Ljava/util/List;": "trackedPlayers",
+      "Ic:Ljava/util/Map;": "renderPoints",
+      "D:Ljava/lang/String;": "invisiblesKey",
+      "If:Ljava/lang/String;": "opacityKey",
+      "Iw:Ljava/lang/String;": "botsKey",
+      "W:Ljava/lang/String;": "modeKey",
+      "Im:Lql;": "renderMode"
+    },
+    "methods": {
+      "Y(I)Ljava/lang/String;": "getEnchantmentColor",
+      "k(Ljava/lang/String;II)V": "renderEnchantmentText",
+      "o()V": "applyZoomScale",
+      "m()V": "update2DProjections",
+      "D()V": "render3DNametags",
+      "O(Lnet/minecraft/entity/player/s;DDD)V": "render3DNametag",
+      "h(Lnet/minecraft/item/aM;II)V": "renderEquipmentItem",
+      "i(Lnet/minecraft/item/aM;II)V": "renderItemEnchantments"
+    }
+  },
+  "V5": {
+    "fields": {
+      "m:LyO;": "width",
+      "v:Z": "isActive",
+      "W:I": "outlineColor"
+    },
+    "methods": {}
+  },
+  "VT": {
+    "fields": {
+      "v:F": "prevSilentYaw",
+      "E:F": "silentYaw",
+      "m:F": "prevSilentPitch",
+      "D:F": "silentPitch",
+      "W:Z": "isSilentRotating",
+      "E0:F": "lastSilentYaw",
+      "E7:F": "lastSilentPitch"
+    },
+    "methods": {
+      "W()Z": "isGhostActive",
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "P(F)F": "interpolateSilentPitch",
+      "h(F)F": "interpolateSilentYaw",
+      "O()Z": "isSilentRotationActive"
+    }
+  },
+  "Vx": {
+    "fields": {
+      "m:Ljava/util/Map;": "JOINT_ANGLES"
+    },
+    "methods": {
+      "c()V": "onToggle",
+      "C(Lnet/minecraft/entity/player/s;Lnet/minecraft/client/model/L;)V": "recordJointAngles"
+    }
+  },
+  "V6": {
+    "fields": {},
+    "methods": {
+      "w(Lnet/minecraft/entity/player/s;DDD)V": "renderTag",
+      "V(Lnet/minecraft/item/aM;II)V": "renderItem",
+      "k(Lnet/minecraft/item/aM;II)V": "renderEnchantments"
+    }
+  },
+  "V4": {
+    "fields": {
+      "m:Ljava/lang/String;": "ERROR_MESSAGE"
+    },
+    "methods": {
+      "X()V": "onEnable"
+    }
+  },
+  "VF": {
+    "fields": {
+      "m:D": "fovScale",
+      "W:Ljava/util/Map;": "projectedWaypoints",
+      "OJ:Ljava/lang/String;": "arrowsKey",
+      "E:Ljava/lang/String;": "radiusKey",
+      "D:Z": "isExpanding"
+    },
+    "methods": {
+      "d()V": "applyFovScale",
+      "T()V": "updateProjections",
+      "H(DDDLd;)V": "projectWaypoint",
+      "o(DDDD)F": "computeWaypointAngle"
+    }
+  },
+  "VS": {
+    "fields": {
+      "v:Ljava/lang/String;": "timeKey"
+    },
+    "methods": {}
+  },
+  "VR": {
+    "fields": {
+      "D:Ljava/lang/String;": "opacityKey",
+      "E:Ljava/lang/String;": "caveKey",
+      "v:Ljava/lang/String;": "blockListKey",
+      "Ma:I": "opacity",
+      "W:Ljava/util/List;": "defaultBlockIds",
+      "db:J": "DEFAULT_OPACITY"
+    },
+    "methods": {
+      "X()V": "onEnable",
+      "M()V": "onDisable",
+      "P()I": "getOpacity"
+    }
+  }
+}

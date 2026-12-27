@@ -1,0 +1,471 @@
+{
+ "tD": {
+  "mapped": "exhibition/management/command/impl/Target",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "to": {
+  "mapped": "exhibition/management/command/impl/Teleport",
+  "generic_fields": {
+   "o:Z": "flag",
+   "u:Z": "flag_2",
+   "B:Z": "flag_3",
+   "h:D": "val",
+   "D:D": "val_2",
+   "Y:D": "val_3",
+   "R:I": "value",
+   "m:I": "value_2"
+  },
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tT": {
+  "mapped": "exhibition/management/command/impl/Toggle",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tC": {
+  "mapped": "exhibition/management/command/impl/VClip",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "GX": {
+  "mapped": "exhibition/management/config/ConfigManager",
+  "generic_fields": {},
+  "generic_methods": {
+   "T(Ljava/lang/String;)V": "processString",
+   "w()Ljava/util/List;": "getList",
+   "w(Ljava/lang/String;)V": "processString_2",
+   "h(Ljava/lang/String;)V": "processString_3",
+   "n(Ljava/lang/String;)V": "processString_4",
+   "n()Ljava/util/List;": "getList_2",
+   "N()Ljava/util/List;": "getList_3",
+   "D()Ljava/util/List;": "getList_4",
+   "i(Ljava/util/List;)V": "processList",
+   "J(Ljava/util/List;)V": "processList_2",
+   "X(Ljava/util/List;)V": "processList_3"
+  }
+ },
+ "eJ": {
+  "mapped": "exhibition/management/font/TTFFontRenderer",
+  "generic_fields": {
+   "T:Z": "flag",
+   "Q:I": "VALUE",
+   "A:I": "value",
+   "r:Z": "flag_2"
+  },
+  "generic_methods": {
+   "p(Ljava/lang/String;)F": "computeFloat",
+   "B(Ljava/lang/String;FZ)Ljava/lang/String;": "computeString",
+   "e(Ljava/lang/String;DDI)V": "update",
+   "b(Ljava/lang/String;DDI)V": "render",
+   "P(Ljava/lang/String;DDI)V": "update_2",
+   "N(Ljava/lang/String;)F": "computeFloat_2",
+   "v(Ljava/lang/String;DDII)V": "update",
+   "f(ILjava/awt/image/BufferedImage;)V": "render",
+   "R(Ljava/lang/String;DDIZ)V": "render",
+   "P(C[LO;DD)V": "render",
+   "H(Lorg/lwjgl/util/vector/Vector2f;Lorg/lwjgl/util/vector/Vector2f;F)V": "render",
+   "n()V": "update"
+  }
+ },
+ "GG": {
+  "mapped": "exhibition/management/keybinding/KeyHandler",
+  "generic_fields": {
+   "M:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "K(Z)V": "update",
+   "W(Z)V": "update_2",
+   "S(IZ)V": "update",
+   "v(LUe;LUx;LUx;)V": "update",
+   "a(LUe;LUx;)V": "update"
+  }
+ },
+ "_e": {
+  "mapped": "exhibition/management/notifications/usernotification/NotificationRenderer",
+  "generic_fields": {},
+  "generic_methods": {
+   "T(Ljava/util/List;)V": "render"
+  }
+ },
+ "GN": {
+  "mapped": "exhibition/management/spotify/Base64Renderer",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text",
+   "t:Z": "flag",
+   "T:I": "value",
+   "g:I": "value_2",
+   "O:I": "value_3",
+   "m:I": "value_4",
+   "f:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "b(IIIIFFFF)V": "update",
+   "T()I": "getValue_4",
+   "s(I)V": "update",
+   "m(IIII)V": "update",
+   "N()V": "update",
+   "R(Ljava/lang/Object;)V": "update",
+   "Y(Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+   "H(Ljava/lang/Object;Ljava/awt/image/BufferedImage;)V": "update",
+   "s(Ljava/lang/String;Lnet/minecraft/util/QZ;)V": "update",
+   "V(I)V": "setValue_3",
+   "A()I": "getValue_2",
+   "F()I": "getValue_3",
+   "r()I": "getValue",
+   "g()Z": "isFlag",
+   "I(I)V": "setValue_4",
+   "T(Ljava/lang/Object;)V": "update_2",
+   "T(I)V": "setValue",
+   "W(Ljava/lang/String;Ljava/lang/String;)V": "update",
+   "r(Z)V": "setFlag",
+   "Z(I)V": "setValue_2",
+   "c()V": "update_2",
+   "f(Ljava/lang/Object;II)Ljava/lang/Object;": "computeObject",
+   "m(IIIILnet/minecraft/util/QZ;FFFF)V": "render",
+   "L()V": "update_3",
+   "w(Ljava/awt/image/BufferedImage;Ljava/lang/String;)V": "update"
+  }
+ },
+ "_2": {
+  "mapped": "exhibition/management/spotify/SpotifyManager",
+  "generic_fields": {
+   "k:Ljava/lang/String;": "text",
+   "D:Z": "flag",
+   "w:Z": "flag_2",
+   "U:Z": "flag_3",
+   "l:J": "time",
+   "W:I": "value",
+   "c:Ljava/lang/String;": "text_2",
+   "R:Z": "flag_4",
+   "G:Z": "flag_5",
+   "a:Z": "flag_6",
+   "E:Z": "flag_7",
+   "s:J": "time_2",
+   "t:J": "time_3",
+   "e:J": "time_4"
+  },
+  "generic_methods": {
+   "a()V": "update",
+   "V()V": "update_2",
+   "q()V": "update_3",
+   "b()Z": "isFlag",
+   "L()V": "update_4",
+   "A()Z": "checkFlag",
+   "I(J)V": "update",
+   "s()V": "update_5",
+   "R()V": "update_6",
+   "j()V": "update_7",
+   "z(I)V": "update",
+   "z()V": "update_8",
+   "d(Z)V": "setFlag",
+   "e()V": "update_9",
+   "O()V": "update_10",
+   "n(Z)V": "update",
+   "J()I": "getValue",
+   "H()V": "update_11",
+   "p()V": "update_12",
+   "X()V": "update_13"
+  }
+ },
+ "_1": {
+  "mapped": "exhibition/management/spotify/SpotifyTrack",
+  "generic_fields": {
+   "l:I": "value",
+   "V:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "s()Z": "checkFlag",
+   "y()I": "getValue"
+  }
+ },
+ "_L": {
+  "mapped": "exhibition/management/waypoints/WaypointManager",
+  "generic_fields": {
+   "T:Ljava/util/List;": "list",
+   "o:Z": "FLAG"
+  },
+  "generic_methods": {
+   "c()V": "update",
+   "k()V": "update_2",
+   "J(Ljava/lang/String;)Z": "isString",
+   "b()Ljava/util/List;": "getList"
+  }
+ },
+ "_Y": {
+  "mapped": "exhibition/util/HypixelUtil",
+  "generic_fields": {
+   "L:Z": "flag",
+   "m:Z": "flag_2",
+   "q:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "r()Z": "checkFlag",
+   "K(Z)V": "setFlag_2",
+   "k()Z": "checkFlag_2",
+   "o(Ljava/lang/String;)Z": "isString",
+   "y()Z": "checkFlag_3",
+   "t()Z": "checkFlag_4",
+   "J(Ljava/lang/String;)Z": "isString_2"
+  }
+ },
+ "t0": {
+  "mapped": "exhibition/util/IPUtil",
+  "generic_fields": {
+   "y:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "V()Ljava/lang/String;": "getString",
+   "f()V": "update",
+   "o()V": "update_2"
+  }
+ },
+ "eQ": {
+  "mapped": "exhibition/util/Timer",
+  "generic_fields": {
+   "k:J": "time",
+   "a:J": "TIME"
+  },
+  "generic_methods": {
+   "T()V": "update",
+   "d(J)V": "update",
+   "x()J": "getLong",
+   "M()J": "getLong_2",
+   "Q()J": "getLong_3"
+  }
+ },
+ "tR": {
+  "mapped": "exhibition/util/security/AESCipher",
+  "generic_fields": {
+   "l:I": "VALUE",
+   "R:Ljava/lang/String;": "text",
+   "V:Ljava/lang/String;": "text_2",
+   "d:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "y()Z": "checkFlag",
+   "s(Ljava/lang/String;)Z": "isString",
+   "M([B)Ljava/lang/String;": "computeString"
+  }
+ },
+ "_J": {
+  "mapped": "exhibition/util/security/AsymmetricalEncryptionUtils",
+  "generic_fields": {
+   "A:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "g([BLjava/security/PublicKey;)Ljava/lang/String;": "computeString",
+   "Z([B)Ljava/lang/String;": "computeString",
+   "G(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "e3": {
+  "mapped": "exhibition/util/security/BCrypt",
+  "generic_fields": {
+   "W:I": "VALUE",
+   "q:I": "VALUE_2",
+   "n:I": "VALUE_3"
+  },
+  "generic_methods": {
+   "Z([BI)Ljava/lang/String;": "computeString",
+   "L([II)V": "update",
+   "Y([B[I)I": "computeInt",
+   "r()V": "update",
+   "E([B)V": "update",
+   "A([B[B)V": "update",
+   "n(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "r": {
+  "mapped": "exhibition/util/security/BruhClass",
+  "generic_fields": {},
+  "generic_methods": {
+   "y()Ljava/lang/String;": "getString",
+   "Q()Ljava/lang/String;": "getString_2",
+   "b()Ljava/lang/String;": "getString_3",
+   "M()Ljava/lang/String;": "getString_4",
+   "P()Ljava/lang/String;": "getString_5",
+   "H()Ljava/lang/String;": "getString_6",
+   "u()Ljava/lang/String;": "getString_7"
+  }
+ },
+ "_x": {
+  "mapped": "exhibition/util/security/BruhKeyPartA",
+  "generic_fields": {},
+  "generic_methods": {
+   "Y()Ljava/lang/String;": "getString",
+   "k()Ljava/lang/String;": "getString_2",
+   "L()Ljava/lang/String;": "getString_3",
+   "U()Ljava/lang/String;": "getString_4",
+   "q()Ljava/lang/String;": "getString_5"
+  }
+ },
+ "Hy": {
+  "mapped": "exhibition/util/security/BruhKeyPartB",
+  "generic_fields": {},
+  "generic_methods": {
+   "I()Ljava/lang/String;": "getString",
+   "g()Ljava/lang/String;": "getString_2",
+   "c()Ljava/lang/String;": "getString_3",
+   "y()Ljava/lang/String;": "getString_4",
+   "J()Ljava/lang/String;": "getString_5",
+   "X()Ljava/lang/String;": "getString_6"
+  }
+ },
+ "rF": {
+  "mapped": "exhibition/util/security/Connection",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text",
+   "i:Ljava/lang/String;": "text_2",
+   "X:Ljava/lang/String;": "text_3",
+   "u:Ljava/util/Map;": "map",
+   "W:Ljava/util/Map;": "map_2"
+  },
+  "generic_methods": {
+   "H()Ljava/util/Map;": "getMap_2",
+   "a()Ljava/lang/String;": "getString",
+   "V()Ljava/util/Map;": "getMap"
+  }
+ },
+ "_B": {
+  "mapped": "exhibition/util/security/Connector",
+  "generic_fields": {
+   "M:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "O(Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;": "computeString",
+   "T(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "rl": {
+  "mapped": "exhibition/util/security/Crypto",
+  "generic_fields": {},
+  "generic_methods": {
+   "z(Ljava/security/Key;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "R(Ljava/security/Key;Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "K(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "o(Ljava/lang/String;)Ljava/lang/String;": "computeString_2"
+  }
+ },
+ "ty": {
+  "mapped": "exhibition/util/security/HWIDCheck",
+  "generic_fields": {
+   "S:Ljava/lang/Object;": "obj"
+  },
+  "generic_methods": {
+   "Y([Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+   "I()Ljava/lang/String;": "getString",
+   "U()Ljava/lang/String;": "getString_2",
+   "l()Ljava/lang/String;": "getString_3",
+   "g()Ljava/lang/String;": "getString_4",
+   "L()Ljava/lang/String;": "getString_5",
+   "B()Ljava/lang/String;": "getString_6",
+   "d()Ljava/lang/String;": "getString_7",
+   "H()Ljava/lang/String;": "getString_8"
+  }
+ },
+ "q1": {
+  "mapped": "exhibition/util/security/InstrumentationCheck",
+  "generic_fields": {},
+  "generic_methods": {
+   "k()Ljava/lang/Object;": "getObject"
+  }
+ },
+ "ro": {
+  "mapped": "exhibition/util/security/LegacyHardwareID",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "U:Ljava/lang/String;": "text_2",
+   "x:Ljava/lang/String;": "text_3",
+   "q:Ljava/lang/String;": "text_4",
+   "n:Ljava/lang/String;": "text_5",
+   "l:Ljava/lang/String;": "text_6",
+   "P:Ljava/lang/String;": "text_7",
+   "i:Ljava/lang/String;": "text_8",
+   "R:Ljava/lang/String;": "text_9"
+  },
+  "generic_methods": {}
+ },
+ "K": {
+  "mapped": "exhibition/util/security/LibraryIntegrityChecker",
+  "generic_fields": {
+   "d:Ljava/lang/Object;": "obj"
+  },
+  "generic_methods": {
+   "F()Ljava/lang/Object;": "getObject"
+  }
+ },
+ "UZ": {
+  "mapped": "exhibition/util/security/ReflectionUtil",
+  "generic_fields": {},
+  "generic_methods": {
+   "g(Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+   "t(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+   "T(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;": "computeObject"
+  }
+ },
+ "UL": {
+  "mapped": "exhibition/util/security/RuntimeVerification",
+  "generic_fields": {},
+  "generic_methods": {
+   "Z()Ljava/util/List;": "getList",
+   "a(Ljava/lang/String;)Ljava/lang/Object;": "computeObject"
+  }
+ },
+ "UQ": {
+  "mapped": "exhibition/util/security/SSLConnector",
+  "generic_fields": {
+   "v:I": "value",
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "w(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+   "d(LrF;LHg;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "_U": {
+  "mapped": "exhibition/util/security/SilentSnitch",
+  "generic_fields": {
+   "y:Ljava/lang/String;": "text",
+   "L:Ljava/lang/String;": "text_2",
+   "k:Ljava/lang/String;": "text_3",
+   "w:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {}
+ },
+ "Ua": {
+  "mapped": "exhibition/util/security/SystemUtil",
+  "generic_fields": {},
+  "generic_methods": {
+   "u()Ljava/lang/String;": "getString",
+   "O()Ljava/lang/String;": "getString_2"
+  }
+ },
+ "rj": {
+  "mapped": "exhibition/util/security/hwid/HardwareIdentification",
+  "generic_fields": {
+   "N:Ljava/lang/String;": "text",
+   "d:J": "TIME"
+  },
+  "generic_methods": {
+   "D()Ljava/lang/String;": "getString",
+   "S()Ljava/lang/String;": "getString_2"
+  }
+ },
+ "y3": {
+  "mapped": "exhibition/util/security/mtls/CFKeyManagerFactory",
+  "generic_fields": {},
+  "generic_methods": {
+   "k()Ljava/lang/Object;": "getObject"
+  }
+ }
+}

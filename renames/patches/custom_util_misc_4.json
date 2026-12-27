@@ -1,0 +1,540 @@
+{
+ "Q": {
+  "fields": {},
+  "methods": {
+   "R(I)V": "onKeyTyped",
+   "T(FFI)V": "onMouseClicked",
+   "j(FF)V": "render",
+   "r(FFI)V": "onMouseReleased"
+  }
+ },
+ "net/Gt": {
+  "fields": {
+   "I:I": "count"
+  },
+  "methods": {
+   "T()Z": "isEmpty",
+   "u()I": "size",
+   "c(Lnet/G5;Lnet/G5;)V": "insertAfter",
+   "p(Lnet/G5;Lnet/G5;)V": "moveAfter"
+  }
+ },
+ "net/TO": {
+  "fields": {},
+  "methods": {
+   "g(Ljava/lang/Object;)Ljava/lang/String;": "format"
+  }
+ },
+ "net/G6": {
+  "fields": {
+   "R:Ljava/lang/String;": "message",
+   "a:Ljava/lang/String;": "PREFIX"
+  },
+  "methods": {
+   "o()V": "initialize"
+  }
+ },
+ "net/TT": {
+  "fields": {
+   "g:Z": "LOG_DETAIL"
+  },
+  "methods": {
+   "l(Ljava/lang/String;)V": "detail",
+   "x(Ljava/lang/String;)V": "info",
+   "m(Ljava/lang/String;)V": "warn",
+   "t(Ljava/lang/String;Ljava/lang/Throwable;)V": "warnWithThrowable",
+   "X(Ljava/lang/String;)V": "error",
+   "r(Ljava/lang/String;Ljava/lang/Throwable;)V": "errorWithThrowable",
+   "e(Ljava/lang/String;)V": "logInfo"
+  }
+ },
+ "e4": {
+  "fields": {
+   "T:Z": "usedEntity",
+   "t:Z": "diggingBlock",
+   "k:Z": "placedBlock",
+   "H:Z": "changedHeldItem",
+   "a:Z": "swungArm",
+   "o:Z": "inventoryAction"
+  },
+  "methods": {
+   "i()Z": "hasAnyAction"
+  }
+ },
+ "_s": {
+  "fields": {
+   "d:Z": "walkable",
+   "Y:Z": "closed",
+   "I:Z": "open",
+   "V:I": "posHash",
+   "t:D": "totalCost",
+   "m:D": "pathCost",
+   "G:D": "heuristicCost",
+   "u:D": "STRAIGHT_COST",
+   "p:D": "DIAGONAL_COST",
+   "g:D": "TRIPLE_DIAGONAL_COST"
+  },
+  "methods": {
+   "Q(Z)V": "setOpen",
+   "R()Z": "isOpen",
+   "v()Z": "isClosed",
+   "H(Z)V": "setClosed",
+   "I()Z": "isWalkable",
+   "c(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)D": "distance"
+  }
+ },
+ "UP": {
+  "fields": {
+   "I:Z": "hasPath"
+  },
+  "methods": {}
+ },
+ "Ck": {
+  "fields": {
+   "R:Z": "unusedFlag",
+   "I:D": "unusedDouble1",
+   "g:D": "unusedDouble2",
+   "B:D": "unusedDouble3",
+   "v:D": "unusedDouble4",
+   "n:D": "unusedDouble5",
+   "q:D": "unusedDouble6",
+   "P:D": "unusedDouble7",
+   "L:D": "unusedDouble8",
+   "d:D": "unusedDouble9"
+  },
+  "methods": {
+   "b(Lnet/minecraft/entity/t;Lnet/minecraft/entity/t;)F": "distanceBetweenEntities",
+   "V(Lnet/minecraft/util/T;Lnet/minecraft/util/T;D)V": "sendTeleportPackets",
+   "m(Ljava/lang/Object;)Z": "isLivingEntity",
+   "y(DDD)F": "distanceToCoords",
+   "x(FFF)F": "distanceToBlockCenter",
+   "M(FFF)F": "clampDelta",
+   "R(D)D": "normalizeYaw",
+   "M(F)F": "normalizeAngle",
+   "W(I)I": "findHotbarSlot",
+   "C()V": "updateGroundPosition",
+   "A(Lnet/minecraft/util/T;Lnet/minecraft/util/T;)D": "horizontalDistance",
+   "k()Z": "isInLiquid"
+  }
+ },
+ "eA": {
+  "fields": {
+   "N:Z": "wasDamaged",
+   "L:I": "serverHurtTick",
+   "t:I": "lastAttackTick",
+   "y:I": "lastHitTick",
+   "G:I": "hitWindowEndTick",
+   "o:I": "previousHurtTime",
+   "z:I": "windowStartTick",
+   "x:I": "lastWindowMask"
+  },
+  "methods": {}
+ },
+ "_3": {
+  "fields": {},
+  "methods": {
+   "O()V": "updateState"
+  }
+ },
+ "eb": {
+  "fields": {},
+  "methods": {
+   "j(LyV;LyV;)I": "compareByNameLength"
+  }
+ },
+ "_d": {
+  "fields": {
+   "i:F": "unusedAmount",
+   "d:F": "targetYaw",
+   "C:F": "targetPitch"
+  },
+  "methods": {
+   "a()V": "updatePath",
+   "l(FF)F": "angleDifference"
+  }
+ },
+ "rm": {
+  "fields": {
+   "N:D": "x",
+   "L:D": "y",
+   "S:D": "z",
+   "y:F": "yaw",
+   "O:J": "timestamp",
+   "T:D": "distanceDelta",
+   "G:D": "yawDelta",
+   "p:J": "elapsedTime",
+   "k:Z": "uuidChanged"
+  },
+  "methods": {}
+ },
+ "U4": {
+  "fields": {
+   "a:Ljava/lang/String;": "UTILITY_CLASS_ERROR"
+  },
+  "methods": {
+   "N()Z": "isSprintingInWater",
+   "v()Z": "isSwimming",
+   "F()Z": "isBoundingBoxInWater",
+   "s()Z": "isHeadBlocked",
+   "C()Z": "isHeadInWater"
+  }
+ },
+ "y0": {
+  "fields": {
+   "a:Ljava/lang/String;": "THREAD_NAME_PREFIX"
+  },
+  "methods": {}
+ },
+ "net/D4": {
+  "fields": {
+   "L:J": "lastUpdateTime"
+  },
+  "methods": {}
+ },
+ "Uf": {
+  "fields": {
+   "f:D": "x",
+   "T:D": "y",
+   "n:D": "z",
+   "y:F": "yaw",
+   "H:F": "pitch"
+  },
+  "methods": {}
+ },
+ "GW": {
+  "fields": {
+   "z:I": "lastSampleTick"
+  },
+  "methods": {
+   "v(DDI)V": "addSample"
+  }
+ },
+ "V8": {
+  "fields": {},
+  "methods": {
+   "h()Z": "isPostProcessEnabled",
+   "f()Z": "isMacOS",
+   "d(Ljava/lang/Runnable;FF)V": "withBlur",
+   "T(Ljava/lang/Runnable;II)V": "withGlow",
+   "G(III)V": "renderBlur",
+   "B(III)V": "renderGlow"
+  }
+ },
+ "UR": {
+  "fields": {
+   "n:D": "distance"
+  },
+  "methods": {}
+ },
+ "rs": {
+  "fields": {},
+  "methods": {
+   "O()Z": "isSingleplayer",
+   "X()Z": "isProtocolAbove47",
+   "w()Z": "isNewerThan1_8",
+   "l()Z": "isOlderThan1_9",
+   "U()Z": "isAtMost1_8",
+   "n()Z": "isAtLeast1_9",
+   "B()Z": "isAtLeast1_11",
+   "S()Z": "isAtLeast1_12",
+   "C()Z": "isAtMost1_12_2",
+   "Z()Z": "isOlderThan1_13",
+   "F()Z": "isAtLeast1_13",
+   "M()Z": "isNewerThan1_13_2",
+   "P()Z": "isAtMost1_13_2",
+   "G()Z": "isOlderThan1_14",
+   "K()Z": "isAtLeast1_14",
+   "Y()Z": "isAtLeast1_15",
+   "E()Z": "isAtMost1_15_2",
+   "b()Z": "isAtLeast1_16",
+   "T()Z": "isAtLeast1_16_4",
+   "e()Z": "isAtLeast1_17",
+   "J()Z": "isAtLeast1_18",
+   "z()Z": "isAtLeast1_19",
+   "d()Z": "isOlderThan1_19",
+   "y()Z": "isAtLeast1_19_4",
+   "t()Z": "isOlderThan1_20",
+   "x()Z": "isOlderThan1_20_2",
+   "c()Z": "isAtLeast1_20",
+   "u()Z": "isAtMost1_20_2",
+   "H()Z": "isAtLeast1_20_2",
+   "k()Z": "isAtLeast1_20_3",
+   "N()Z": "isAtMost1_20_5",
+   "W()Z": "isAtLeast1_21",
+   "q()Z": "isOlderThan1_21_2",
+   "v()Z": "isAtLeast1_21_2",
+   "f()Z": "isAtLeast1_21_5"
+  }
+ },
+ "net/T4": {
+  "fields": {
+   "L:Ljava/lang/String;": "path",
+   "N:I": "variant",
+   "c:Z": "healthPercent",
+   "A:I": "weightsSum"
+  },
+  "methods": {
+   "K(Ljava/lang/String;)Z": "isValid"
+  }
+ },
+ "W": {
+  "fields": {},
+  "methods": {
+   "v(JJ)J": "randomLong",
+   "O(FF)F": "randomFloat",
+   "g(DD)D": "randomDouble"
+  }
+ },
+ "net/N": {
+  "fields": {
+   "F:Ljava/util/Map;": "lastUseTimes"
+  },
+  "methods": {
+   "K(Ljava/lang/String;J)Z": "tryAcquire"
+  }
+ },
+ "Hc": {
+  "fields": {
+   "q:Z": "running",
+   "T:I": "OBFUSCATED_CONSTANT_1",
+   "C:I": "OBFUSCATED_CONSTANT_2",
+   "S:I": "OBFUSCATED_CONSTANT_3",
+   "z:I": "OBFUSCATED_CONSTANT_4"
+  },
+  "methods": {
+   "b()V": "init",
+   "F()V": "resetCounters",
+   "G()V": "resetMouse",
+   "R()V": "scanForMouse",
+   "a()V": "pollMouse",
+   "m(I)V": "sleepMillis"
+  }
+ },
+ "net/Tn": {
+  "fields": {},
+  "methods": {
+   "x(Ljava/lang/Object;)Ljava/lang/String;": "format",
+   "E(Ljava/lang/Object;)Z": "isInstance",
+   "l()Ljava/lang/String;": "getTypeName"
+  }
+ },
+ "net/VE": {
+  "fields": {
+   "A:Ljava/util/List;": "REFLECTORS",
+   "H:Z": "isResolved"
+  },
+  "methods": {
+   "K()V": "initializeAll"
+  }
+ },
+ "net/T2": {
+  "fields": {
+   "m:I": "unusedValue"
+  },
+  "methods": {
+   "h()I": "getUnusedValue"
+  }
+ },
+ "net/kB": {
+  "fields": {
+   "O:Ljava/lang/String;": "fieldName",
+   "a:Ljava/lang/String;": "FIELD_NOT_PRESENT_MESSAGE"
+  },
+  "methods": {}
+ },
+ "net/Ug": {
+  "fields": {},
+  "methods": {
+   "a(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/Object;": "getFieldValue",
+   "q(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;I)Ljava/lang/Object;": "getFieldValueAt",
+   "g(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)Z": "setFieldValue",
+   "u(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;ILjava/lang/Object;)Z": "setFieldValueAt"
+  }
+ },
+ "net/Ti": {
+  "fields": {
+   "Y:Z": "resolved"
+  },
+  "methods": {
+   "o()V": "initialize",
+   "N()V": "invalidate",
+   "p([Ljava/lang/Object;)Ljava/lang/Object;": "newInstance",
+   "M()Z": "exists"
+  }
+ },
+ "net/Di": {
+  "fields": {
+   "G:Z": "resolved",
+   "M:Ljava/lang/reflect/Field;": "resolvedField"
+  },
+  "methods": {
+   "o()V": "initialize",
+   "R(Ljava/lang/Object;Ljava/lang/Object;)V": "setValue",
+   "g()Ljava/lang/Object;": "getStaticValue",
+   "H(Ljava/lang/Object;)V": "setStaticValue",
+   "W()Z": "exists"
+  }
+ },
+ "net/Uy": {
+  "fields": {
+   "L:Ljava/lang/reflect/Field;": "locatedField"
+  },
+  "methods": {}
+ },
+ "net/VU": {
+  "fields": {
+   "Q:I": "fieldIndex"
+  },
+  "methods": {}
+ },
+ "net/VF": {
+  "fields": {
+   "W:Z": "failed",
+   "G:Ljava/lang/Object;": "targetObject",
+   "a:Ljava/lang/String;": "MESSAGE_SEPARATOR"
+  },
+  "methods": {
+   "S()J": "getValue"
+  }
+ },
+ "net/VK": {
+  "fields": {
+   "O:Ljava/lang/String;": "methodName",
+   "s:Z": "resolved"
+  },
+  "methods": {
+   "o()V": "initialize",
+   "d([Ljava/lang/Object;)Ljava/lang/String;": "invokeString",
+   "Q(Ljava/lang/Object;)Ljava/lang/Object;": "invokeObjectOn",
+   "X()V": "invalidate",
+   "M([Ljava/lang/Object;)F": "invokeFloat",
+   "s([Ljava/lang/Object;)V": "invokeVoid",
+   "o(Ljava/lang/Object;)F": "invokeFloatOn",
+   "z([Ljava/lang/Object;)D": "invokeDouble",
+   "f(Ljava/lang/Object;)Ljava/lang/String;": "invokeStringOn",
+   "Q()Z": "exists",
+   "y([Ljava/lang/Object;)I": "invokeInt",
+   "V(Ljava/lang/Object;)D": "invokeDoubleOn",
+   "s(Ljava/lang/Object;)Z": "invokeBooleanOn",
+   "G([Ljava/lang/Object;)Ljava/lang/Object;": "invokeObject",
+   "P(Ljava/lang/Object;)I": "invokeIntOn"
+  }
+ },
+ "VM": {
+  "fields": {
+   "s:Z": "drawing",
+   "E:I": "boundTextureId",
+   "Y:F": "red",
+   "e:F": "green",
+   "b:F": "blue",
+   "H:F": "alpha"
+  },
+  "methods": {
+   "U(DDFFFFFF)V": "drawTexturedRect",
+   "b(FFFF)V": "setColor",
+   "S(DDDD)V": "drawLine",
+   "p()V": "flush",
+   "x(IZ)V": "bindTexture",
+   "r()V": "flushBatch"
+  }
+ },
+ "Vu": {
+  "fields": {},
+  "methods": {
+   "U(DDFFFFFF)V": "drawTexturedRect",
+   "b(FFFF)V": "setColor",
+   "S(DDDD)V": "drawLine",
+   "p()V": "flush",
+   "x(IZ)V": "bindTexture"
+  }
+ },
+ "yI": {
+  "fields": {},
+  "methods": {
+   "C()V": "begin2D",
+   "h()V": "end2D",
+   "J(I)V": "setColor",
+   "f(FFFFI)V": "drawRect",
+   "t(FFFFFIFI)V": "drawRoundedRect"
+  }
+ },
+ "yp": {
+  "fields": {},
+  "methods": {
+   "Z()V": "onClick"
+  }
+ },
+ "net/DD": {
+  "fields": {
+   "a:Ljava/lang/String;": "NOT_IMPLEMENTED_MESSAGE"
+  },
+  "methods": {}
+ },
+ "L": {
+  "fields": {
+   "v:Z": "hadLightingEnabled"
+  },
+  "methods": {
+   "j(IF)I": "applyAlpha",
+   "k(DDDLVL;)V": "projectToRenderPoint",
+   "B(DDDFLnet/minecraft/util/Qm;LeF;)V": "projectRotatedBounds",
+   "j(DDDLnet/minecraft/util/Qm;LeF;)V": "projectBoundingBox",
+   "u(Ljava/lang/String;FFI)V": "drawOutlinedText",
+   "T(Z)V": "setDepthState",
+   "Q(DDDDI)V": "drawTracer",
+   "P(DDDDII)V": "drawVerticalGradient",
+   "n(DDDDII)V": "drawHorizontalGradient",
+   "R(DDDDI)V": "drawCornerGradientRect",
+   "i(DDDDI)V": "drawRectImmediate",
+   "d(DDFFDDFF)V": "drawTextureRect",
+   "H(DDDDDII)V": "drawBorderedRect",
+   "t(Lnet/minecraft/util/Qm;IZ)V": "drawBoundingBoxStub",
+   "R(Lnet/minecraft/util/Qm;)V": "drawBoundingBoxOutline",
+   "C(Lnet/minecraft/util/Qm;)V": "drawBoundingBoxDiagonals",
+   "b(Lnet/minecraft/util/Qm;)V": "drawFilledBox",
+   "D(DDDDDDI)V": "drawLine3D",
+   "l(DDDI)V": "drawLineFromPlayer",
+   "O()V": "begin3D",
+   "N()V": "end3D",
+   "m(FIII)V": "setColorRGBA",
+   "p(FFFF)V": "drawQuad",
+   "Q(I)V": "applyColor",
+   "S(FFFFI)V": "drawFilledRect",
+   "n(FFFI)V": "drawHorizontalLine",
+   "u(FFFIFI)V": "drawLine2D",
+   "X()V": "begin2D",
+   "U()V": "end2D",
+   "j()V": "beginOverlay",
+   "h()V": "endOverlay",
+   "x(FFFII)V": "drawCircleOutline",
+   "x(IIDDII)V": "drawCircleWithShadow",
+   "M(FFFI)V": "drawRoundedRectNoOp",
+   "S(IIDI)V": "drawFilledCircle",
+   "j(DDDDDDDDI)V": "drawRoundedOutline",
+   "p(DDDDDI)V": "drawRoundedOutlineUniform",
+   "r(FFFFFIFI)V": "drawRoundedRect",
+   "D(FFFFI)V": "drawRectTessellator",
+   "s(I)V": "setColor",
+   "j(DDD)D": "lerp",
+   "m(Lnet/minecraft/util/Qm;IIII)V": "drawColoredBoundingBox"
+  }
+ },
+ "r5": {
+  "fields": {},
+  "methods": {
+   "s(IF)I": "applyAlpha",
+   "C(FFFFI)V": "drawRect",
+   "Q(DDDDFII)V": "drawBorderedRect",
+   "z(I)V": "setColor",
+   "X(DDDD)V": "setColorNormalized"
+  }
+ },
+ "net/k3": {
+  "fields": {
+   "y:I": "elementIndex",
+   "Y:I": "elementCount",
+   "m:I": "byteOffset"
+  },
+  "methods": {}
+ }
+}

@@ -1,0 +1,566 @@
+{
+  "_G": {
+    "fields": {
+      "G:F": "current",
+      "K:F": "startValue",
+      "C:F": "targetValue",
+      "x:F": "speed",
+      "z:J": "startTime"
+    },
+    "methods": {
+      "f(F)V": "setTarget",
+      "V(F)V": "setValue",
+      "L()V": "animate",
+      "m(F)V": "setSpeed"
+    }
+  },
+  "Vz": {
+    "fields": {
+      "t:F": "currentAngle",
+      "a:D": "speed"
+    },
+    "methods": {
+      "Q(FFF)F": "approach",
+      "t(FFFF)F": "smoothApproach",
+      "W()F": "advanceAngle",
+      "t(DDJD)D": "approachDouble",
+      "P(FFJF)F": "interpolate",
+      "A(DDJD)D": "interpolateDouble",
+      "C(F)F": "easeOutCubic"
+    }
+  },
+  "eG": {
+    "fields": {},
+    "methods": {
+      "p(Ljava/lang/String;)Z": "isTextFile"
+    }
+  },
+  "net/T7": {
+    "fields": {
+      "W:I": "maxPoolSize",
+      "a:Ljava/lang/String;": "WRONG_TYPE_MESSAGE"
+    },
+    "methods": {
+      "Z(I)Ljava/lang/Object;": "acquire",
+      "Z(Ljava/lang/Object;)V": "release"
+    }
+  },
+  "net/Vr": {
+    "fields": {},
+    "methods": {
+      "h([ZLjava/lang/String;)Ljava/lang/String;": "joinBooleans",
+      "r([F)Ljava/lang/String;": "joinFloats",
+      "y([FLjava/lang/String;)Ljava/lang/String;": "joinFloats",
+      "i([FLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "formatFloats",
+      "m([I)Ljava/lang/String;": "joinInts",
+      "n([ILjava/lang/String;)Ljava/lang/String;": "joinInts",
+      "J([ILjava/lang/String;)Ljava/lang/String;": "joinHexInts",
+      "D([Ljava/lang/Object;)Ljava/lang/String;": "joinObjects",
+      "u([Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;": "joinObjects",
+      "L(Ljava/lang/Object;[Ljava/lang/Object;)Z": "containsEqual",
+      "g(Ljava/lang/Object;Ljava/lang/Object;)Z": "areEqual",
+      "h(Ljava/lang/Object;[Ljava/lang/Object;)Z": "containsReference"
+    }
+  },
+  "net/kc": {
+    "fields": {
+      "d:Z": "enabled",
+      "U:I": "srcFactor",
+      "P:I": "dstFactor",
+      "F:I": "srcFactorAlpha",
+      "Y:I": "dstFactorAlpha"
+    },
+    "methods": {
+      "W()I": "getDstFactorAlpha",
+      "p(IIII)V": "setFactors",
+      "V()Z": "hasSeparateAlpha",
+      "f()Z": "isEnabled",
+      "u()I": "getSrcFactor",
+      "w(Z)V": "setEnabled",
+      "S(ZIIII)V": "setState",
+      "T(II)V": "setFactors",
+      "t()V": "enable",
+      "H()I": "getSrcFactorAlpha",
+      "M()I": "getDstFactor",
+      "X()V": "disable"
+    }
+  },
+  "net/U6": {
+    "fields": {
+      "p:I": "ALPHA",
+      "H:I": "ADD",
+      "n:I": "SUBTRACT",
+      "h:I": "MULTIPLY",
+      "U:I": "DODGE",
+      "X:I": "BURN",
+      "l:I": "SCREEN",
+      "Z:I": "OVERLAY",
+      "O:I": "REPLACE",
+      "Q:I": "DEFAULT_BLEND"
+    },
+    "methods": {
+      "Z(Ljava/lang/String;)I": "parseBlendMode",
+      "k(IF)V": "applyBlend",
+      "z(F)V": "applyBlend"
+    }
+  },
+  "net/DN": {
+    "fields": {},
+    "methods": {
+      "v()Z": "isDefault",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColor"
+    }
+  },
+  "net/VR": {
+    "fields": {
+      "c:I": "sizeX",
+      "x:I": "sizeY",
+      "b:I": "sizeZ",
+      "V:I": "originX",
+      "F:I": "originY",
+      "U:I": "originZ",
+      "C:I": "currentIndex"
+    },
+    "methods": {
+      "E()V": "reset",
+      "h(III)V": "setOrigin",
+      "Y(III)I": "getValue",
+      "h(I)V": "setCurrentValue"
+    }
+  },
+  "UW": {
+    "fields": {
+      "S:Ljava/util/List;": "blocks"
+    },
+    "methods": {
+      "A(Ljava/lang/String;)Z": "removeBlock",
+      "K([I)V": "setFromIds",
+      "r(I)V": "addBlockById"
+    }
+  },
+  "net/zzzzGkCustomizer": {
+    "fields": {
+      "y:Ljava/util/List;": "EMPTY_LIST"
+    },
+    "methods": {
+      "O(Ljava/util/List;Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/Qq;JLnet/U7;)Ljava/util/List;": "getBakedQuadList"
+    }
+  },
+  "net/Q": {
+    "fields": {
+      "q:I": "originX",
+      "O:I": "originY",
+      "p:I": "originZ",
+      "y:I": "sizeX",
+      "G:I": "sizeY",
+      "t:I": "sizeZ",
+      "R:I": "layerSize",
+      "f:I": "totalSize",
+      "Z:Z": "useDynamicLights"
+    },
+    "methods": {
+      "R()V": "resetCache",
+      "j()V": "releaseCache",
+      "o(Lnet/minecraft/util/h;I)I": "calculateCombinedLight"
+    }
+  },
+  "net/VQ": {
+    "fields": {
+      "I:I": "dominantAxis",
+      "g:I": "stepX",
+      "L:I": "stepY",
+      "c:I": "stepZ",
+      "r:I": "AXIS_X",
+      "J:I": "AXIS_Y",
+      "X:I": "AXIS_Z",
+      "a:Ljava/lang/String;": "UNSUPPORTED_MESSAGE"
+    },
+    "methods": {}
+  },
+  "net/V_": {
+    "fields": {
+      "E:I": "centerChunkX",
+      "c:I": "centerChunkZ",
+      "m:D": "targetAngle",
+      "p:D": "angleWeight"
+    },
+    "methods": {
+      "K(Lnet/minecraft/world/K;Lnet/minecraft/world/K;)I": "compareChunks",
+      "M(Lnet/minecraft/world/K;)I": "computeScore"
+    }
+  },
+  "ea": {
+    "fields": {},
+    "methods": {
+      "T()Z": "isInLiquid",
+      "Q()Z": "isOnLiquid"
+    }
+  },
+  "_g": {
+    "fields": {},
+    "methods": {
+      "L()V": "beginStencil",
+      "y(FF)V": "renderBlur",
+      "j(FFF)V": "configureShader"
+    }
+  },
+  "net/Tc": {
+    "fields": {},
+    "methods": {
+      "j()Z": "evaluate"
+    }
+  },
+  "net/Gx": {
+    "fields": {},
+    "methods": {
+      "m()Z": "isDefault",
+      "g()Z": "isFalse",
+      "t()Z": "isTrue",
+      "x()Ljava/lang/String;": "getDisplayValue"
+    }
+  },
+  "net/w": {
+    "fields": {
+      "l:I": "sizeX",
+      "b:I": "sizeY",
+      "o:I": "sizeZ",
+      "q:I": "originX",
+      "Y:I": "originY",
+      "I:I": "originZ",
+      "D:I": "currentIndex"
+    },
+    "methods": {
+      "a(B)V": "setCurrentValue",
+      "k()V": "reset",
+      "X(III)V": "setOrigin"
+    }
+  },
+  "_8": {
+    "fields": {
+      "J:Ljava/lang/String;": "GRAY_COLOR"
+    },
+    "methods": {
+      "k(Ljava/lang/String;)Ljava/lang/String;": "getRankColorCode",
+      "D(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "insertRankTag",
+      "g(Lnet/minecraft/util/n;LyV;)V": "appendRankTag",
+      "z(Ljava/lang/String;[LyV;)Ljava/lang/String;": "formatUsernames",
+      "K(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "replaceUsernameOccurrences",
+      "e(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "buildRankSuffix",
+      "f(Ljava/lang/String;I)Ljava/lang/String;": "getColorCodeAt",
+      "X(Ljava/lang/String;I)Ljava/lang/String;": "getPreviousColorCode"
+    }
+  },
+  "eS": {
+    "fields": {},
+    "methods": {
+      "W(Ljava/lang/String;)V": "sendClientMessage",
+      "F(Ljava/lang/String;)V": "logMessage",
+      "p(Ljava/lang/String;)V": "sendChatPacket",
+      "l(Ljava/lang/String;)V": "sendChatMessage"
+    }
+  },
+  "net/J": {
+    "fields": {},
+    "methods": {
+      "n(Lnet/minecraft/world/chunk/l;Lnet/minecraft/util/h;)I": "getHeightAt"
+    }
+  },
+  "yo": {
+    "fields": {
+      "H:D": "DEFAULT_EXPANSION"
+    },
+    "methods": {
+      "S(Lnet/minecraft/util/T;DLnet/minecraft/util/T;DDDDDD)D": "calculateDistance",
+      "K(DDDDDDDDDDDD)D": "calculateDistance"
+    }
+  },
+  "HB": {
+    "fields": {
+      "G:I": "red",
+      "o:I": "green",
+      "P:I": "blue",
+      "D:I": "alpha"
+    },
+    "methods": {
+      "v(I)V": "setGreen",
+      "s()I": "getBlue",
+      "i(I)V": "setBlue",
+      "Y()I": "getGreen",
+      "o()I": "getAlpha",
+      "y(I)V": "setRed",
+      "w()I": "getRed",
+      "z(I)V": "setAlpha",
+      "U()I": "toArgb",
+      "W(IIII)V": "set"
+    }
+  },
+  "yG": {
+    "fields": {},
+    "methods": {
+      "o(Ljava/awt/Color;I)I": "toArgb",
+      "y(I)I": "grayscale",
+      "J(II)I": "grayscale",
+      "Z(III)I": "toArgb",
+      "Q(IIII)I": "toArgb",
+      "S(II)I": "withAlpha"
+    }
+  },
+  "ed": {
+    "fields": {},
+    "methods": {
+      "Y()Z": "isUseKeyPressed",
+      "H()Z": "isSneakKeyPressed",
+      "U()Z": "isFeetInLiquid",
+      "A()Z": "isAttackKeyPressed",
+      "t()Z": "hasBlockBelow",
+      "p()Z": "hasBlockAbove",
+      "D()Z": "isStandingInLiquid",
+      "Z()Z": "isMoving"
+    }
+  },
+  "net/kC": {
+    "fields": {
+      "M:Ljava/util/Map;": "lastUseTimes"
+    },
+    "methods": {
+      "o(Ljava/lang/String;I)Z": "tryUse"
+    }
+  },
+  "net/Vp": {
+    "fields": {
+      "u:Z": "hasCustomModels",
+      "T:Ljava/util/Map;": "originalEntityRenderers",
+      "x:Ljava/util/Map;": "originalTileEntityRenderers"
+    },
+    "methods": {
+      "W()V": "reload",
+      "k()Ljava/util/Map;": "getEntityRenderMap",
+      "N()Ljava/util/Map;": "getTileEntityRenderMap",
+      "S(Ljava/lang/Object;Ljava/lang/String;)V": "requireNonNull",
+      "t()Z": "isEnabled"
+    }
+  },
+  "eV": {
+    "fields": {
+      "B:F": "fontHeight",
+      "o:F": "characterSpacing"
+    },
+    "methods": {
+      "W(Ljava/lang/String;)F": "getStringWidth",
+      "n(Ljava/lang/String;)F": "getStringHeight",
+      "r(Ljava/lang/String;FFIF)I": "drawStringWithAlpha",
+      "X(Ljava/lang/String;FFI)I": "drawString",
+      "k()V": "clearCache",
+      "U()V": "enableAlpha",
+      "Q(Ljava/lang/String;FFIZ)I": "drawStringWithShadow",
+      "p()V": "resetRenderState",
+      "K(Ljava/lang/String;)Ljava/lang/String;": "sanitizeString"
+    }
+  },
+  "net/TY": {
+    "fields": {
+      "s:Ljava/lang/String;": "name",
+      "w:Ljava/lang/String;": "basePath",
+      "k:I": "type",
+      "A:Ljava/lang/String;": "texture",
+      "D:Ljava/util/Map;": "textures",
+      "O:Ljava/lang/String;": "model",
+      "L:Ljava/util/Map;": "models",
+      "x:Z": "isDamagePercent",
+      "X:I": "damageMask",
+      "t:I": "hand",
+      "f:I": "blend",
+      "P:F": "speed",
+      "F:F": "rotation",
+      "Q:I": "layer",
+      "o:F": "duration",
+      "V:I": "weight",
+      "q:Ljava/util/Map;": "textureLocations",
+      "E:Ljava/util/Map;": "textureSprites",
+      "c:Ljava/util/Map;": "generatedModels",
+      "l:Ljava/util/Map;": "customModels",
+      "B:I": "textureWidth",
+      "a:I": "textureHeight",
+      "b:I": "TYPE_NONE",
+      "S:I": "TYPE_ITEM",
+      "M:I": "TYPE_ENCHANTMENT",
+      "v:I": "TYPE_ARMOR",
+      "G:I": "HAND_ANY",
+      "p:I": "HAND_MAIN",
+      "K:I": "HAND_OFF"
+    },
+    "methods": {
+      "a(Lnet/minecraft/client/renderer/texture/R;Lnet/minecraft/client/renderer/block/model/z;)V": "buildModels",
+      "x()V": "loadModels",
+      "I(Ljava/lang/String;)Z": "isValid",
+      "N(Ljava/lang/String;)Ljava/lang/String;": "extractName",
+      "x(Ljava/lang/String;)Ljava/lang/String;": "extractBasePath",
+      "e(Ljava/lang/String;)I": "parseType",
+      "I(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/Map;Z)Ljava/lang/String;": "resolveTexture",
+      "P(Ljava/util/Properties;Ljava/lang/String;)Ljava/util/Map;": "parseTextureMap",
+      "C(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "resolveTexturePath",
+      "o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/Map;)Ljava/lang/String;": "resolveModel",
+      "d(Ljava/util/Properties;Ljava/lang/String;)Ljava/util/Map;": "parseModelMap",
+      "V(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "resolveModelPath",
+      "V(Ljava/lang/String;I)I": "parseInt",
+      "k(Ljava/lang/String;F)F": "parseFloat",
+      "w(Ljava/util/Properties;Ljava/lang/String;)Ljava/util/Map;": "getPropertiesWithPrefix",
+      "U(Ljava/lang/String;)I": "parseHand",
+      "l()Z": "isTintEnabled",
+      "e(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "getOrDefault",
+      "M(Lnet/minecraft/client/resources/model/Y;Ljava/lang/String;)V": "registerModel",
+      "n(Ljava/lang/Object;Ljava/lang/String;)V": "checkNotNull"
+    }
+  },
+  "net/Dy": {
+    "fields": {},
+    "methods": {
+      "k()J": "getUsedDirectMemory",
+      "j()J": "getMaxDirectMemory"
+    }
+  },
+  "net/TJ": {
+    "fields": {
+      "I:Z": "hasDisplayList",
+      "j:Z": "fancy",
+      "R:I": "cloudTickCounter",
+      "B:F": "partialTicks",
+      "p:Z": "lastFancy",
+      "F:I": "lastCloudTickCounter",
+      "Z:D": "lastEntityX",
+      "E:D": "lastEntityY",
+      "M:D": "lastEntityZ",
+      "J:I": "displayList"
+    },
+    "methods": {
+      "a()Z": "needsRebuild",
+      "y()V": "endCompile",
+      "B(ZIFLnet/minecraft/util/T;)V": "setState",
+      "z()V": "draw",
+      "u()V": "beginCompile",
+      "j()V": "invalidate"
+    }
+  },
+  "T": {
+    "fields": {},
+    "methods": {
+      "n(Lnet/minecraft/entity/t;Lnet/minecraft/entity/t;)I": "compareByDistance"
+    }
+  },
+  "U7": {
+    "fields": {},
+    "methods": {
+      "r(Lnet/minecraft/entity/z;Lnet/minecraft/entity/z;)I": "compareByDistance"
+    }
+  },
+  "net/kt": {
+    "fields": {
+      "x:I": "FACING_MASK",
+      "j:I": "scanStep",
+      "r:I": "pendingMaxSection",
+      "y:I": "lastMaxSection",
+      "F:I": "lastChunkX",
+      "V:I": "lastChunkZ"
+    },
+    "methods": {
+      "s(Lnet/minecraft/world/e;Lnet/minecraft/entity/t;I)I": "getMaxOccupiedHeight",
+      "z()Z": "isCycleStart",
+      "N()V": "reset"
+    }
+  },
+  "net/UC": {
+    "fields": {
+      "O:D": "eyeHeight",
+      "P:D": "lightX",
+      "z:D": "lightY",
+      "Z:D": "lightZ",
+      "c:I": "lightLevel",
+      "k:Z": "inWater",
+      "y:J": "lastUpdateTime",
+      "I:Ljava/util/Set;": "chunkPositions",
+      "b:J": "UPDATE_INTERVAL_MS"
+    },
+    "methods": {
+      "M()Z": "isInWater",
+      "J()I": "getLightLevel",
+      "T(Lnet/minecraft/client/renderer/chunk/O;Ljava/util/Set;Ljava/util/Set;)V": "refreshChunk"
+    }
+  },
+  "yY": {
+    "fields": {
+      "W:D": "x",
+      "M:D": "y",
+      "F:D": "z",
+      "K:F": "yaw",
+      "u:F": "pitch"
+    },
+    "methods": {}
+  },
+  "el": {
+    "fields": {
+      "c:D": "x",
+      "Y:D": "y",
+      "y:D": "z"
+    },
+    "methods": {}
+  },
+  "net/V5": {
+    "fields": {
+      "o:Ljava/lang/String;": "predicateName"
+    },
+    "methods": {
+      "j()Z": "evaluate"
+    }
+  },
+  "VO": {
+    "fields": {
+      "I:Ljava/util/Map;": "visibilityCache"
+    },
+    "methods": {
+      "s()V": "clearCache"
+    }
+  },
+  "net/TN": {
+    "fields": {},
+    "methods": {
+      "j(Ljava/util/List;Ljava/util/List;I)V": "reduceOperators",
+      "C(Ljava/lang/Object;Ljava/lang/String;)V": "checkNotNull"
+    }
+  },
+  "net/Vn": {
+    "fields": {
+      "C:Ljava/lang/String;": "startChars",
+      "U:Ljava/lang/String;": "continueChars"
+    },
+    "methods": {}
+  },
+  "Gl": {
+    "fields": {
+      "Y:Ljava/lang/String;": "className"
+    },
+    "methods": {
+      "a(Ljava/lang/String;Ljava/lang/Object;)V": "setStaticField"
+    }
+  },
+  "rq": {
+    "fields": {
+      "M:Ljava/lang/String;": "displayName"
+    },
+    "methods": {}
+  },
+  "eu": {
+    "fields": {
+      "D:F": "current",
+      "H:F": "startValue",
+      "a:F": "targetValue",
+      "Z:F": "duration",
+      "E:J": "startTime"
+    },
+    "methods": {
+      "R(F)V": "setTarget",
+      "i()V": "animate",
+      "a(F)V": "setValue",
+      "V(F)V": "setDuration"
+    }
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "count": 126,
+  "note": "private static final Integer[]/String[]/long[] with 1-char name and 0 constant-pool fieldrefs across entire Client.deobf7.jar",
+  "stubs": [
+    {
+      "orig_owner": "GC",
+      "mapped_owner": "client/util/render/BlurRenderer",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "GH",
+      "mapped_owner": "client/gui/component/BooleanOptionButton",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "GL",
+      "mapped_owner": "exhibition/gui/screen/GuiView",
+      "field": "r",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "GT",
+      "mapped_owner": "client/security/AuthenticationUtil",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "GY",
+      "mapped_owner": "client/gui/click/component/NumberSettingWidget",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "GZ",
+      "mapped_owner": "client/gui/click/component/ModeSettingWidget",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "Gb",
+      "mapped_owner": "client/gui/click/ModulePanel",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "Gd",
+      "mapped_owner": "exhibition/gui/altmanager/GuiAltManager",
+      "field": "o",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "Gp",
+      "mapped_owner": "client/gui/click/GroupBox",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "Gq",
+      "mapped_owner": "client/gui/component/CategoryPanel",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "Gs",
+      "mapped_owner": "client/gui/component/ModuleButton",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "Gy",
+      "mapped_owner": "client/minecraft/FramebufferHelper",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "L",
+      "mapped_owner": "client/util/RenderUtil",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "UB",
+      "mapped_owner": "client/minecraft/ViaBackwards1171Fix",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "UX",
+      "mapped_owner": "client/util/StencilUtil",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "_0",
+      "mapped_owner": "client/minecraft/GlState",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "_2",
+      "mapped_owner": "exhibition/management/spotify/SpotifyManager",
+      "field": "g",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "_i",
+      "mapped_owner": "client/util/FramebufferRenderer",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "a",
+      "mapped_owner": "client/util/StencilBufferUtil",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "e8",
+      "mapped_owner": "client/util/render/GlowShader",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "e_",
+      "mapped_owner": "client/util/GlyphFontRenderer",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/G2",
+      "mapped_owner": "client/misc/ShaderUniformConstraints",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/TC",
+      "mapped_owner": "client/gui/component/FrameTimeGraph",
+      "field": "l",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/Tf",
+      "mapped_owner": "client/util/MathUtils",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/Tt",
+      "mapped_owner": "client/util/ShaderPackParser",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/U4",
+      "mapped_owner": "client/minecraft/SVertexBuilder",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/VR",
+      "mapped_owner": "client/util/BlockGridCache",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/Vl",
+      "mapped_owner": "client/minecraft/ShadersRender",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/Vx",
+      "mapped_owner": "client/minecraft/LightmapBlender",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/l",
+      "mapped_owner": "client/minecraft/RawTexture",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/block/C",
+      "mapped_owner": "net/minecraft/block/BlockLilyPad",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/block/material/e",
+      "mapped_owner": "net/minecraft/block/material/MapColor",
+      "field": "j",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/audio/Y",
+      "mapped_owner": "net/minecraft/client/audio/MusicTicker",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/F",
+      "mapped_owner": "net/minecraft/client/gui/GuiButton",
+      "field": "x",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/N",
+      "mapped_owner": "net/minecraft/client/gui/GuiScreenCustomizePresets$ListPreset",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/achievement/Z",
+      "mapped_owner": "net/minecraft/client/gui/achievement/GuiStats$StatsGeneral",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/achievement/t",
+      "mapped_owner": "net/minecraft/client/gui/achievement/GuiAchievements",
+      "field": "l",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/d",
+      "mapped_owner": "net/minecraft/client/gui/GuiSnooper$List",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/n",
+      "mapped_owner": "net/minecraft/client/gui/GuiSlot",
+      "field": "l",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/o9",
+      "mapped_owner": "net/minecraft/client/gui/GuiOptions",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oA",
+      "mapped_owner": "net/minecraft/client/gui/GuiSpectator",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oC",
+      "mapped_owner": "net/minecraft/client/gui/GuiMultiplayer",
+      "field": "l",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oE",
+      "mapped_owner": "net/minecraft/client/gui/GuiScreenCustomizePresets",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oL",
+      "mapped_owner": "net/minecraft/client/gui/GuiScreenDemo",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oS",
+      "mapped_owner": "net/minecraft/client/gui/GuiFlatPresets",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oU",
+      "mapped_owner": "net/minecraft/client/gui/GuiVideoSettings",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oY",
+      "mapped_owner": "net/minecraft/client/gui/ServerListEntryNormal",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oc",
+      "mapped_owner": "net/minecraft/client/gui/GuiTextField",
+      "field": "g",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oi",
+      "mapped_owner": "net/minecraft/client/gui/GuiScreenResourcePacks",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/ol",
+      "mapped_owner": "net/minecraft/client/gui/GuiScreenBook",
+      "field": "s",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/om",
+      "mapped_owner": "net/minecraft/client/gui/GuiPlayerTabOverlay",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oo",
+      "mapped_owner": "net/minecraft/client/gui/GuiLabel",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/oq",
+      "mapped_owner": "net/minecraft/client/gui/GuiWinGame",
+      "field": "g",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/or",
+      "mapped_owner": "net/minecraft/client/gui/GuiIngame",
+      "field": "i",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/ou",
+      "mapped_owner": "net/minecraft/client/gui/GuiCommandBlock",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/ox",
+      "mapped_owner": "net/minecraft/client/gui/GuiNewChat",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/stream/L",
+      "mapped_owner": "net/minecraft/client/gui/stream/GuiStreamUnavailable",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/stream/U",
+      "mapped_owner": "net/minecraft/client/gui/stream/GuiStreamOptions",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/stream/m",
+      "mapped_owner": "net/minecraft/client/gui/stream/GuiTwitchUserMode",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/gui/z",
+      "mapped_owner": "net/minecraft/client/gui/FontRenderer",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/h",
+      "mapped_owner": "net/minecraft/client/LoadingScreenRenderer",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/model/Q",
+      "mapped_owner": "net/minecraft/client/model/ModelHorse",
+      "field": "u",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/model/V",
+      "mapped_owner": "net/minecraft/client/model/ModelWither",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/model/W",
+      "mapped_owner": "net/minecraft/client/model/ModelBanner",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/model/k",
+      "mapped_owner": "net/minecraft/client/model/ModelGuardian",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/model/y",
+      "mapped_owner": "net/minecraft/client/model/ModelBat",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/multiplayer/O",
+      "mapped_owner": "net/minecraft/client/multiplayer/GuiConnecting",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/multiplayer/T",
+      "mapped_owner": "net/minecraft/client/multiplayer/PlayerControllerMP",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/network/a",
+      "mapped_owner": "net/minecraft/client/network/NetHandlerPlayClient",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/D",
+      "mapped_owner": "net/minecraft/client/renderer/WorldVertexBufferUploader",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/S",
+      "mapped_owner": "net/minecraft/client/renderer/GlStateManager$StencilState",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/d",
+      "mapped_owner": "net/minecraft/client/renderer/ImageBufferDownload",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/e",
+      "mapped_owner": "net/minecraft/client/renderer/RegionRenderCacheBuilder",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/K",
+      "mapped_owner": "net/minecraft/client/renderer/entity/RenderXPOrb",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/k",
+      "mapped_owner": "net/minecraft/client/renderer/entity/RenderItem",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/l",
+      "mapped_owner": "net/minecraft/client/renderer/entity/RenderPainting",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/layers/I",
+      "mapped_owner": "net/minecraft/client/renderer/entity/layers/LayerIronGolemFlower",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/layers/S",
+      "mapped_owner": "net/minecraft/client/renderer/entity/layers/LayerEndermanEyes",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/layers/l",
+      "mapped_owner": "net/minecraft/client/renderer/entity/layers/LayerSpiderEyes",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/layers/n",
+      "mapped_owner": "net/minecraft/client/renderer/entity/layers/LayerHeldBlock",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/entity/layers/w",
+      "mapped_owner": "net/minecraft/client/renderer/entity/layers/LayerEnderDragonEyes",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/r",
+      "mapped_owner": "net/minecraft/client/renderer/GlStateManager",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/sK",
+      "mapped_owner": "net/minecraft/client/renderer/GlStateManager$ColorMaterialState",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/texture/B",
+      "mapped_owner": "net/minecraft/client/renderer/texture/LayeredColorMaskTexture",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/texture/G",
+      "mapped_owner": "net/minecraft/client/renderer/texture/TextureUtil",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/tileentity/y",
+      "mapped_owner": "net/minecraft/client/renderer/tileentity/TileEntityRendererDispatcher",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/x",
+      "mapped_owner": "net/minecraft/client/renderer/VboRenderList",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/renderer/y",
+      "mapped_owner": "net/minecraft/client/renderer/RenderList",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/resources/X",
+      "mapped_owner": "net/minecraft/client/resources/ResourcePackListEntry",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/shader/w",
+      "mapped_owner": "net/minecraft/client/shader/Framebuffer",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/stream/K",
+      "mapped_owner": "net/minecraft/client/stream/ChatController",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/stream/U",
+      "mapped_owner": "net/minecraft/client/stream/BroadcastController",
+      "field": "i",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/client/stream/s",
+      "mapped_owner": "net/minecraft/client/stream/TwitchStream",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/entity/i",
+      "mapped_owner": "net/minecraft/entity/EntityTracker",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/entity/monster/I",
+      "mapped_owner": "net/minecraft/entity/monster/EntityBlaze$AIFireballAttack",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/item/f",
+      "mapped_owner": "net/minecraft/item/Item",
+      "field": "j",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/item/y",
+      "mapped_owner": "net/minecraft/item/ItemArmor",
+      "field": "i",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/network/e",
+      "mapped_owner": "net/minecraft/network/PacketThreadUtil",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/network/play/client/W",
+      "mapped_owner": "net/minecraft/network/play/client/C08PacketPlayerBlockPlacement",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/network/play/server/EY",
+      "mapped_owner": "net/minecraft/network/play/server/S26PacketMapChunkBulk",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/profiler/D",
+      "mapped_owner": "net/minecraft/profiler/Profiler$Result",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/server/management/h",
+      "mapped_owner": "net/minecraft/server/management/ServerConfigurationManager",
+      "field": "i",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/src/O",
+      "mapped_owner": "net/minecraft/src/Config",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/util/N",
+      "mapped_owner": "net/minecraft/util/ScreenShotHelper",
+      "field": "f",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/util/Qf",
+      "mapped_owner": "net/minecraft/util/LongHashMap",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/util/V",
+      "mapped_owner": "net/minecraft/util/IntHashMap",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/village/I",
+      "mapped_owner": "net/minecraft/village/VillageSiege",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/G",
+      "mapped_owner": "net/minecraft/world/ColorizerFoliage",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/L",
+      "mapped_owner": "net/minecraft/world/ColorizerGrass",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/biome/I",
+      "mapped_owner": "net/minecraft/world/biome/BiomeColorHelper",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/border/j",
+      "mapped_owner": "net/minecraft/world/border/WorldBorder",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/chunk/S",
+      "mapped_owner": "net/minecraft/world/chunk/EmptyChunk",
+      "field": "h",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/chunk/l",
+      "mapped_owner": "net/minecraft/world/chunk/Chunk",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/gen/feature/j",
+      "mapped_owner": "net/minecraft/world/gen/feature/WorldGenBigTree",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/gen/structure/ED",
+      "mapped_owner": "net/minecraft/world/gen/structure/MapGenVillage",
+      "field": "i",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/gen/structure/EF",
+      "mapped_owner": "net/minecraft/world/gen/structure/StructureOceanMonument",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/gen/structure/Ek",
+      "mapped_owner": "net/minecraft/world/gen/structure/MapGenScatteredFeature",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/o",
+      "mapped_owner": "net/minecraft/world/SpawnerAnimals",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/storage/D",
+      "mapped_owner": "net/minecraft/world/storage/MapData$MapInfo",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/minecraft/world/storage/T",
+      "mapped_owner": "net/minecraft/world/storage/WorldInfo",
+      "field": "w",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "net/w",
+      "mapped_owner": "client/util/ByteGrid3D",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "q9",
+      "mapped_owner": "client/util/render/BlurShader",
+      "field": "c",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "rA",
+      "mapped_owner": "client/util/StencilLayerUtil",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "to",
+      "mapped_owner": "exhibition/management/command/impl/Teleport",
+      "field": "e",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "y7",
+      "mapped_owner": "client/util/GlowEffect",
+      "field": "d",
+      "desc": "[Ljava/lang/Integer;"
+    },
+    {
+      "orig_owner": "yI",
+      "mapped_owner": "client/util/Render2DUtil",
+      "field": "b",
+      "desc": "[Ljava/lang/Integer;"
+    }
+  ]
+}

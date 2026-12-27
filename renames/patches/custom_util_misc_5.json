@@ -1,0 +1,649 @@
+{
+ "net/V6": {
+  "fields": {},
+  "methods": {
+   "a(Ljava/util/List;)V": "reset"
+  }
+ },
+ "net/DL": {
+  "fields": {},
+  "methods": {
+   "P(Ljava/lang/String;)Z": "isLowerCase"
+  }
+ },
+ "net/kg": {
+  "fields": {},
+  "methods": {
+   "U()Ljava/lang/Object;": "getRegisteredObject"
+  }
+ },
+ "net/Ut": {
+  "fields": {
+   "k:Ljava/util/List;": "elements",
+   "C:I": "index",
+   "Q:Z": "hasNextElement"
+  },
+  "methods": {
+   "a(Ljava/util/List;)V": "reset"
+  }
+ },
+ "_k": {
+  "fields": {},
+  "methods": {
+   "S(I)V": "setRed",
+   "f(I)V": "setGreen",
+   "S()I": "getAlpha",
+   "U()I": "getBlue",
+   "O(I)V": "setBlue",
+   "w()I": "getGreen",
+   "g(I)V": "setAlpha",
+   "A()I": "toRgbaInt",
+   "G()I": "getRed",
+   "L(IIII)V": "setColor"
+  }
+ },
+ "_I": {
+  "fields": {},
+  "methods": {
+   "L(FF)V": "setRotation",
+   "J([F)V": "setRotation",
+   "C()Z": "isSilentRotationActive",
+   "y(DD)F": "getYawTo",
+   "b(FF)F": "wrapRelativeTo",
+   "R(FF)F": "alignToReference",
+   "j(DDDD)F": "getProjectilePitch",
+   "u(FFFF)F": "solveProjectilePitch",
+   "U(DD)F": "getYawDeltaTo",
+   "r(DDF)F": "getYawDeltaTo",
+   "d(Lnet/minecraft/entity/t;D)F": "getPitchDeltaTo",
+   "A(Lnet/minecraft/entity/t;D)F": "getAdjustedPitchDeltaTo",
+   "I(FF)F": "getAngleDifference",
+   "t(Lnet/minecraft/util/Qm;Lnet/minecraft/util/T;)D": "getDistanceToBox",
+   "F(Lnet/minecraft/entity/t;Lnet/minecraft/util/T;)D": "getDistanceToEntityBox",
+   "n(FF)F": "clampAngle",
+   "G(FF)F": "applyAimNoise",
+   "m(F)F": "quantizeToMouseStep",
+   "D()D": "getMouseSensitivityFactor",
+   "H(F)F": "clampPitch",
+   "d(FFF)F": "approachAngle",
+   "P(FZ)F": "alignYawToSilent",
+   "E(F)F": "alignYawToSilent"
+  }
+ },
+ "Hp": {
+  "fields": {
+   "s:Ljava/util/List;": "depthFuncStack"
+  },
+  "methods": {
+   "Y()V": "clearDepthIfEmpty",
+   "P()V": "beginScissor",
+   "q()V": "applyEqualDepth",
+   "v(I)V": "applyDepthFunc",
+   "M()V": "endScissor"
+  }
+ },
+ "tE": {
+  "fields": {},
+  "methods": {
+   "Z()V": "renderFullscreenQuad",
+   "G(I)V": "bindTexture",
+   "Q(F)V": "enableAlphaTest",
+   "u()V": "enableBlend",
+   "f()V": "resetColor"
+  }
+ },
+ "u": {
+  "fields": {
+   "k:Ljava/lang/String;": "username",
+   "s:Ljava/lang/String;": "token",
+   "Q:Ljava/lang/String;": "uuid",
+   "d:Ljava/lang/String;": "type"
+  },
+  "methods": {}
+ },
+ "yO": {
+  "fields": {
+   "T:Ljava/lang/String;": "name",
+   "b:Ljava/lang/String;": "description",
+   "w:Ljava/lang/reflect/Type;": "valueType",
+   "Z:D": "step",
+   "l:D": "min",
+   "r:D": "max",
+   "a:Ljava/lang/Object;": "value"
+  },
+  "methods": {
+   "W()Ljava/lang/Object;": "getValue",
+   "a(Ljava/lang/Object;)V": "setValue",
+   "k()Ljava/lang/String;": "getDisplayName"
+  }
+ },
+ "net/UD": {
+  "fields": {
+   "g:Ljava/lang/String;": "name",
+   "M:Ljava/lang/String;": "value",
+   "a:Ljava/lang/String;": "DEFINE_PREFIX"
+  },
+  "methods": {
+   "A()Ljava/lang/String;": "buildDefinition"
+  }
+ },
+ "net/VA": {
+  "fields": {},
+  "methods": {
+   "L()Z": "usesIfdef",
+   "k(Ljava/lang/String;)Z": "matchesSourceLine",
+   "M()Ljava/lang/String;": "getSourceLine"
+  }
+ },
+ "net/Tt": {
+  "fields": {
+   "r:Ljava/util/Set;": "validOptionNames",
+   "e:Ljava/util/Map;": "compareFuncs",
+   "u:Ljava/util/Map;": "blendFuncs"
+  },
+  "methods": {
+   "X(Lnet/TF;Ljava/lang/String;[Ljava/lang/String;Ljava/util/Map;)V": "loadShaderOptions",
+   "m(Lnet/TF;Ljava/lang/String;Ljava/util/Map;)V": "loadShaderOptions",
+   "y()Ljava/util/Set;": "buildValidOptionNames",
+   "e(Ljava/util/Properties;[Lnet/Vj;)Ljava/util/Map;": "parseProgramConditions",
+   "o(Ljava/util/Properties;[Lnet/Vj;)Ljava/util/Set;": "parseSliders",
+   "j(Ljava/util/Properties;[Lnet/Vm;[Lnet/Vj;)Ljava/util/Map;": "parseScreens",
+   "D(Ljava/lang/String;Ljava/util/Properties;Ljava/util/Map;[Lnet/Vm;[Lnet/Vj;)Z": "parseScreen",
+   "O(Ljava/lang/String;Lnet/TF;ILjava/util/List;I)Ljava/lang/String;": "readSourceWithIncludes",
+   "U()Ljava/util/Map;": "buildComparisonFuncMap",
+   "n()Ljava/util/Map;": "buildBlendFuncMap"
+  }
+ },
+ "net/kx": {
+  "fields": {},
+  "methods": {
+   "k(Ljava/lang/String;Ljava/lang/String;II)I": "parseIndex",
+   "K(Ljava/lang/String;)I": "parseShadowTextureIndex",
+   "e(Ljava/lang/String;)I": "parseShadowColorIndex",
+   "t(Ljava/lang/String;)I": "parseDepthTextureIndex",
+   "A(Ljava/lang/String;)I": "parseGauxOrColortexIndex",
+   "Z(Ljava/lang/String;)Z": "isDeferredProgram",
+   "f(Ljava/lang/String;)Z": "isCompositeProgram",
+   "v(Ljava/lang/String;)Z": "isFinalProgram",
+   "C(Ljava/lang/String;)Z": "isValidDrawBuffers"
+  }
+ },
+ "net/kH": {
+  "fields": {
+   "b:Ljava/lang/String;": "name",
+   "B:I": "columns"
+  },
+  "methods": {
+   "e()I": "getColumns"
+  }
+ },
+ "net/TF": {
+  "fields": {},
+  "methods": {
+   "q()V": "close",
+   "u(Ljava/lang/String;)Z": "hasResource"
+  }
+ },
+ "net/K": {
+  "fields": {
+   "m:Ljava/lang/String;": "rootPrefix"
+  },
+  "methods": {
+   "q()V": "close",
+   "u(Ljava/lang/String;)Z": "hasResource",
+   "E(Ljava/lang/String;)Ljava/lang/String;": "normalizePath"
+  }
+ },
+ "net/Tx": {
+  "fields": {},
+  "methods": {
+   "S(Ljava/lang/String;)Ljava/lang/String;": "preprocess",
+   "f(Ljava/lang/String;)Ljava/lang/String;": "buildMacroHeader",
+   "T()Ljava/util/List;": "getDirectiveOptions"
+  }
+ },
+ "yH": {
+  "fields": {
+   "j:Ljava/lang/String;": "source",
+   "N:I": "programId",
+   "R:Ljava/lang/Object;": "lock",
+   "a:J": "FRAGMENT_SHADER"
+  },
+  "methods": {
+   "C()V": "use",
+   "f(Ljava/lang/String;[F)V": "setUniform",
+   "f(Ljava/lang/String;)I": "getUniformLocation",
+   "a(Ljava/lang/String;[I)V": "setUniform",
+   "g()V": "unbind",
+   "T()I": "getProgramId"
+  }
+ },
+ "net/kl": {
+  "fields": {
+   "Y:Ljava/lang/String;": "prefix"
+  },
+  "methods": {}
+ },
+ "net/Dp": {
+  "fields": {
+   "x:I": "EMPTY_VALUE"
+  },
+  "methods": {
+   "X(I)V": "ensureCacheCapacity",
+   "q(II)V": "setValue",
+   "Y()V": "resetCache"
+  }
+ },
+ "net/D7": {
+  "fields": {
+   "q:Z": "transpose"
+  },
+  "methods": {
+   "F(ZLjava/nio/FloatBuffer;)V": "setValue",
+   "X(I)V": "ensureCacheCapacity",
+   "Y()V": "resetCache",
+   "K(II)F": "getMatrixElement"
+  }
+ },
+ "net/DM": {
+  "fields": {
+   "o:F": "EMPTY_VALUE"
+  },
+  "methods": {
+   "R(FFF)V": "setValue",
+   "X(I)V": "ensureCacheCapacity",
+   "Y()V": "resetCache"
+  }
+ },
+ "net/TE": {
+  "fields": {
+   "K:I": "programId",
+   "vj:I": "textureLocation",
+   "u:I": "lightmapLocation",
+   "L:I": "normalsLocation",
+   "t:I": "specularLocation",
+   "a:I": "shadowLocation",
+   "Z:I": "watershadowLocation",
+   "J:I": "shadowtex0Location",
+   "R:I": "shadowtex1Location",
+   "vQ:I": "depthtex0Location",
+   "f:I": "depthtex1Location",
+   "M:I": "shadowcolorLocation",
+   "v2:I": "shadowcolor0Location",
+   "q:I": "shadowcolor1Location",
+   "B:I": "noisetexLocation",
+   "Q:I": "gcolorLocation",
+   "I:I": "gdepthLocation",
+   "b:I": "gnormalLocation",
+   "vX:I": "compositeLocation",
+   "D:I": "gaux1Location",
+   "vg:I": "gaux2Location",
+   "o:I": "gaux3Location",
+   "w:I": "gaux4Location",
+   "vV:I": "colortex0Location",
+   "O:I": "colortex1Location",
+   "x:I": "colortex2Location",
+   "g:I": "colortex3Location",
+   "vn:I": "colortex4Location",
+   "N:I": "colortex5Location",
+   "Y:I": "colortex6Location",
+   "r:I": "colortex7Location",
+   "A:I": "gdepthtexLocation",
+   "k:I": "depthtex2Location",
+   "h:I": "texLocation",
+   "vk:I": "heldItemIdLocation",
+   "vx:I": "heldBlockLightValueLocation",
+   "S:I": "fogModeLocation",
+   "z:I": "fogColorLocation",
+   "X:I": "skyColorLocation",
+   "V:I": "worldTimeLocation",
+   "va:I": "moonPhaseLocation",
+   "v7:I": "frameTimeCounterLocation",
+   "v:I": "sunAngleLocation",
+   "P:I": "shadowAngleLocation",
+   "s:I": "rainStrengthLocation",
+   "C:I": "aspectRatioLocation",
+   "i:I": "viewWidthLocation",
+   "l:I": "viewHeightLocation",
+   "n:I": "nearLocation",
+   "p:I": "farLocation",
+   "T:I": "sunPositionLocation",
+   "vO:I": "moonPositionLocation",
+   "vf:I": "upPositionLocation",
+   "c:I": "previousCameraPositionLocation",
+   "F:I": "cameraPositionLocation",
+   "j:I": "gbufferModelViewLocation",
+   "vs:I": "gbufferModelViewInverseLocation",
+   "vD:I": "gbufferPreviousProjectionLocation",
+   "y:I": "gbufferProjectionLocation",
+   "e:I": "gbufferProjectionInverseLocation",
+   "H:I": "gbufferPreviousModelViewLocation",
+   "G:I": "shadowProjectionLocation",
+   "vm:I": "shadowProjectionInverseLocation",
+   "vw:I": "shadowModelViewLocation",
+   "m:I": "shadowModelViewInverseLocation",
+   "W:I": "wetnessLocation",
+   "v4:I": "eyeAltitudeLocation",
+   "E:I": "eyeBrightnessLocation",
+   "v9:I": "eyeBrightnessSmoothLocation",
+   "d:I": "terrainTextureSizeLocation",
+   "v0:I": "terrainIconSizeLocation",
+   "vr:I": "isEyeInWaterLocation",
+   "U:I": "hideGUILocation",
+   "vy:I": "centerDepthSmoothLocation",
+   "ve:I": "atlasSizeLocation"
+  },
+  "methods": {}
+ },
+ "_E": {
+  "fields": {},
+  "methods": {
+   "Q(DDDDDDDIIF)V": "drawShape",
+   "U(DDDDDDDI)V": "drawShape",
+   "D(DDDDI)V": "drawShape",
+   "i(DDDDDDI)V": "drawArcShape",
+   "Y(DDDI)V": "drawCircle",
+   "m(DDDDDDDIFZ)V": "drawShapeOutline",
+   "k(DDDDDDIFZ)V": "drawArcOutline",
+   "Y(DDDDIF)V": "drawShapeOutline",
+   "r(DDDIF)V": "drawArcOutline"
+  }
+ },
+ "yU": {
+  "fields": {},
+  "methods": {
+   "A(DDDDI)V": "drawRect",
+   "i(DDDDDII)V": "drawBorderedRect",
+   "J(DDDD[I)V": "drawGradientRect",
+   "i(DDDD[ID)V": "drawGradientBorder",
+   "j(DDDD[I[ID)V": "drawGradientRectWithBorder",
+   "o(IIF)I": "interpolateColor",
+   "l(IF)I": "applyAlpha"
+  }
+ },
+ "eP": {
+  "fields": {
+   "a:J": "SHUTDOWN_DELAY_MS"
+  },
+  "methods": {}
+ },
+ "net/Gs": {
+  "fields": {
+   "H:Ljava/util/List;": "acaciaQuads",
+   "h:Ljava/util/List;": "birchQuads",
+   "J:Ljava/util/List;": "darkOakQuads",
+   "n:Ljava/util/List;": "jungleQuads",
+   "Q:Ljava/util/List;": "oakQuads",
+   "p:Ljava/util/List;": "spruceQuads"
+  },
+  "methods": {
+   "E()V": "updateModels"
+  }
+ },
+ "Ug": {
+  "fields": {
+   "e:F": "startX",
+   "C:F": "startY",
+   "p:F": "currentX",
+   "v:F": "currentY",
+   "R:J": "lastUpdateTime"
+  },
+  "methods": {
+   "P(FFI)V": "update"
+  }
+ },
+ "net/DW": {
+  "fields": {
+   "t:F": "value",
+   "K:F": "upSpeed",
+   "P:F": "downSpeed",
+   "E:J": "lastUpdateTime"
+  },
+  "methods": {
+   "A(FFF)F": "update",
+   "g(F)F": "update",
+   "V(FFFF)F": "interpolate"
+  }
+ },
+ "rn": {
+  "fields": {
+   "N:F": "value",
+   "V:J": "lastUpdateTime",
+   "j:Z": "isTransitioning",
+   "M:F": "startValue",
+   "v:F": "targetValue",
+   "E:F": "durationMs",
+   "x:J": "transitionStartTime"
+  },
+  "methods": {
+   "b(FI)V": "update",
+   "d()F": "getNormalizedValue",
+   "R()F": "getIntValue",
+   "E(FF)V": "transitionTo",
+   "H(F)V": "update"
+  }
+ },
+ "Hk": {
+  "fields": {
+   "t:D": "primaryValue",
+   "D:D": "secondaryValue",
+   "s:J": "lastUpdateTime",
+   "E:Z": "isTransitioning",
+   "d:D": "startPrimary",
+   "b:D": "startSecondary",
+   "C:D": "targetPrimary",
+   "G:D": "targetSecondary",
+   "A:D": "durationMs",
+   "J:J": "transitionStartTime"
+  },
+  "methods": {
+   "m()F": "getSecondaryValue",
+   "e(DDD)V": "smoothTo",
+   "G()F": "getPrimaryValue",
+   "O(DDD)V": "updateWithSpeed",
+   "w(DDF)V": "transitionTo"
+  }
+ },
+ "rt": {
+  "fields": {
+   "E:F": "currentX",
+   "Q:F": "currentY",
+   "m:F": "initialX",
+   "B:F": "initialY",
+   "P:J": "lastUpdateTime"
+  },
+  "methods": {
+   "l(FFI)V": "update"
+  }
+ },
+ "net/x": {
+  "fields": {
+   "f:Ljava/util/Map;": "cache"
+  },
+  "methods": {
+   "u(IFFF)F": "getSmoothedValue",
+   "c()I": "getVersion",
+   "p()V": "clearCache"
+  }
+ },
+ "_A": {
+  "fields": {
+   "a:Ljava/lang/String;": "PLAYING_PREFIX"
+  },
+  "methods": {
+   "J(Ljava/lang/String;)V": "playSound",
+   "h(Lnet/minecraft/util/QZ;F)V": "playSound",
+   "q(Ljava/io/File;F)V": "playSound"
+  }
+ },
+ "net/UQ": {
+  "fields": {
+   "G:I": "initialCapacity",
+   "t:F": "loadFactor",
+   "d:I": "nonNullCount"
+  },
+  "methods": {
+   "o()V": "clear",
+   "B(Ljava/lang/Object;)Z": "contains",
+   "u()V": "compact",
+   "X(ILjava/lang/Object;)V": "add",
+   "w(I)Ljava/lang/Object;": "remove",
+   "I(I)Ljava/lang/Object;": "get",
+   "D()Z": "isEmpty",
+   "n(Ljava/lang/Object;)Z": "add",
+   "R()I": "getNonNullCount",
+   "b(ILjava/lang/Object;)Ljava/lang/Object;": "set",
+   "y()I": "size"
+  }
+ },
+ "net/D5": {
+  "fields": {
+   "T:I": "start",
+   "m:I": "length"
+  },
+  "methods": {
+   "J()I": "getStart",
+   "Y(I)V": "setLength",
+   "t()I": "getEnd",
+   "H()I": "getLength",
+   "n(I)V": "setStart"
+  }
+ },
+ "a": {
+  "fields": {},
+  "methods": {
+   "W()V": "beginStencil",
+   "R(I)V": "useStencilLayer",
+   "V()V": "endStencil"
+  }
+ },
+ "_6": {
+  "fields": {
+   "f:I": "stencilFunc",
+   "R:I": "ref",
+   "L:I": "mask",
+   "x:I": "sfail",
+   "Z:I": "dpfail",
+   "G:I": "dppass"
+  },
+  "methods": {
+   "p()V": "apply"
+  }
+ },
+ "rA": {
+  "fields": {
+   "W:I": "currentLayer",
+   "h:Z": "alwaysPass"
+  },
+  "methods": {
+   "W()V": "pushLayer",
+   "y(DDD)V": "drawCircle",
+   "L(L_6;)V": "applyState",
+   "q()V": "applyEqualStencil",
+   "I()V": "resetLayers",
+   "z(Z)V": "setAlwaysPass",
+   "N()I": "getStencilBits",
+   "o()V": "beginWriteStencil",
+   "d()V": "applyNotEqualStencil",
+   "N(DDDD)V": "drawRect",
+   "S()V": "popLayer",
+   "B()I": "getMaxMask",
+   "c()I": "getCurrentLayer",
+   "O(Z)V": "beginWriteStencil",
+   "V()V": "initStencilBuffer"
+  }
+ },
+ "R": {
+  "fields": {
+   "N:I": "stencilFunc",
+   "X:I": "ref",
+   "W:I": "mask",
+   "Z:I": "sfail",
+   "K:I": "dpfail",
+   "F:I": "dppass"
+  },
+  "methods": {
+   "Q()V": "apply"
+  }
+ },
+ "UX": {
+  "fields": {
+   "O:I": "currentLayer",
+   "h:Z": "alwaysPass"
+  },
+  "methods": {
+   "C()V": "beginWriteStencil",
+   "c()I": "getMaxMask",
+   "x(LR;)V": "applyState",
+   "i()V": "popLayer",
+   "t()V": "pushLayer",
+   "H()V": "resetLayers",
+   "V(Z)V": "beginWriteStencil",
+   "F()V": "applyEqualStencil",
+   "Y(DDDD)V": "drawRect",
+   "a()I": "getStencilBits",
+   "w()I": "getCurrentLayer",
+   "A(DDD)V": "drawCircle",
+   "m()V": "applyNotEqualStencil",
+   "J(Z)V": "setAlwaysPass",
+   "o()V": "initStencilBuffer"
+  }
+ },
+ "q7": {
+  "fields": {
+   "K:J": "lastTimeNanos",
+   "a:J": "UNSTARTED_TIME"
+  },
+  "methods": {
+   "f()D": "getElapsedMillis",
+   "x()V": "reset",
+   "s()D": "getCurrentMillis",
+   "y()J": "getNanoTime"
+  }
+ },
+ "net/y": {
+  "fields": {},
+  "methods": {
+   "D(Ljava/lang/String;Ljava/lang/String;CC)Z": "matchesGlob",
+   "s(Ljava/lang/String;Ljava/lang/String;C)Z": "matchesWildcard",
+   "p(Ljava/lang/String;Ljava/lang/String;IC)I": "indexOfWildcard",
+   "l(Ljava/lang/String;Ljava/lang/String;C)Z": "endsWithWildcard",
+   "C(Ljava/lang/String;Ljava/lang/String;C)Z": "startsWithWildcard",
+   "I(Ljava/lang/String;[Ljava/lang/String;C)Z": "matchesAnyStarPattern",
+   "U(Ljava/lang/String;Ljava/lang/String;C)Z": "matchesStarPattern",
+   "x(Ljava/lang/String;Ljava/lang/String;)Z": "equalsTrimmed",
+   "G(Ljava/lang/String;)Z": "isBlank",
+   "J(Ljava/lang/String;)Ljava/lang/String;": "incrementNumericString",
+   "A(Ljava/lang/String;I)I": "parseIntOrDefault",
+   "o(Ljava/lang/String;)Z": "isNotBlank",
+   "S(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "appendMissingChars",
+   "b(Ljava/lang/String;IC)Ljava/lang/String;": "padLeft",
+   "Z(Ljava/lang/String;IC)Ljava/lang/String;": "padRight",
+   "O(Ljava/lang/Object;Ljava/lang/Object;)Z": "objectsEqual",
+   "S(Ljava/lang/String;[Ljava/lang/String;)Z": "startsWithAny",
+   "N(Ljava/lang/String;[Ljava/lang/String;)Z": "endsWithAny",
+   "F(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "removePrefix",
+   "G(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "removeSuffix",
+   "Q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "replaceSuffix",
+   "B(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "replacePrefix",
+   "O([Ljava/lang/String;Ljava/lang/String;)I": "indexOfStartingWith",
+   "k([Ljava/lang/String;Ljava/lang/String;)I": "indexOfEndingWith",
+   "X(Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;": "removeSuffixes",
+   "j(Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;": "removePrefixes",
+   "f(Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;": "stripPrefixesAndSuffixes",
+   "C(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "stripPrefixAndSuffix",
+   "u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "extractBetween",
+   "n(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "ensureSuffix",
+   "E(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "ensurePrefix",
+   "r(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "trimCharacters",
+   "U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "trimLeading",
+   "h(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "trimTrailing"
+  }
+ },
+ "rZ": {
+  "fields": {},
+  "methods": {
+   "P(Ljava/lang/String;)Z": "matches"
+  }
+ }
+}

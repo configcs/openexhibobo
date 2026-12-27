@@ -1,0 +1,567 @@
+{
+ "tz": {
+  "fields": {
+   "o:I": "id"
+  },
+  "methods": {
+   "z()I": "getId"
+  }
+ },
+ "h": {
+  "methods": {
+   "c()V": "onToggle",
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "t()V": "toggle",
+   "D()Z": "isEnabled"
+  }
+ },
+ "U5": {
+  "fields": {
+   "e:Ljava/lang/String;": "name"
+  }
+ },
+ "qU": {
+  "fields": {
+   "C:Ljava/lang/String;": "suffix",
+   "B:Ljava/lang/String;": "secondaryText",
+   "g:Z": "hidden",
+   "U:Z": "enabled",
+   "w:Z": "holdMode",
+   "L:Z": "unusedFlagA",
+   "M:Z": "unusedFlagB",
+   "u:D": "unusedDoubleA",
+   "R:D": "unusedDoubleB",
+   "H:F": "unusedFloatA",
+   "a:F": "unusedFloatB",
+   "V:I": "unusedIntA",
+   "x:I": "unusedIntB",
+   "h:Z": "resetArrayListPosition",
+   "n:Z": "resetHudPosition"
+  },
+  "methods": {
+   "c()V": "onToggle",
+   "y()Z": "isHoldMode",
+   "Z(Z)V": "setHoldMode",
+   "m(Z)V": "setEnabled",
+   "X()V": "onEnable",
+   "F(Ljava/lang/String;LyO;)Z": "registerNamedSetting",
+   "M()V": "onDisable",
+   "b()Z": "isHidden",
+   "J()V": "onKeyPressed",
+   "P()V": "onKeyReleased",
+   "O()V": "onWorldJoin",
+   "O()Ljava/lang/String;": "getDescription",
+   "f(Z)V": "setHidden",
+   "t()V": "toggle",
+   "b([LyO;)V": "registerSettings",
+   "D()Z": "isEnabled"
+  }
+ },
+ "Um": {
+  "methods": {
+   "Q(LqU;LqU;)I": "compareModules"
+  }
+ },
+ "yt": {
+  "fields": {
+   "d:Ljava/lang/String;": "name",
+   "Z:Ljava/lang/String;": "description",
+   "z:I": "keyCode"
+  },
+  "methods": {
+   "W(I)V": "setKeyCode",
+   "t()I": "getKeyCode"
+  }
+ },
+ "Ue": {
+  "methods": {
+   "J()V": "onKeyPressed",
+   "P()V": "onKeyReleased"
+  }
+ },
+ "qk": {
+  "fields": {
+   "BD:Z": "aimActive",
+   "m:J": "lastUpdateTime"
+  },
+  "methods": {
+   "M()V": "onDisable",
+   "d()Z": "canAim",
+   "W([F)V": "applyAim",
+   "o([F)D": "computeAngleDelta",
+   "r()V": "resetAim"
+  }
+ },
+ "qs": {
+  "fields": {
+   "S8:Ljava/util/Map;": "blockPriorityMap",
+   "Sc:D": "FACE_OFFSET",
+   "E:D": "SAMPLE_STEP",
+   "SG:D": "RANDOM_JITTER",
+   "S9:J": "lastPlaceTime",
+   "Sl:J": "unusedTimer",
+   "S5:I": "previousSlot",
+   "SA:F": "currentYaw",
+   "SE:F": "currentPitch",
+   "Su:F": "targetYaw",
+   "D:F": "targetPitch",
+   "S6:F": "blockInProgress",
+   "db:J": "NO_BLOCK_PRIORITY",
+   "eb:J": "FINISH_NOTIFICATION_DURATION"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "W()I": "getPreviousSlot",
+   "m()V": "renderProgress",
+   "b()I": "findBestBlockSlot",
+   "s()V": "findBestPlacement",
+   "d(Lnet/minecraft/util/T;DLnet/minecraft/util/h;)V": "findPlacementAround",
+   "n(Ljava/util/List;Lnet/minecraft/util/T;D)V": "findPlacementFromList",
+   "B()V": "updateProgress",
+   "y()I": "getProgressColor",
+   "c(Lnet/minecraft/util/T;III)D": "distanceSqToBlock",
+   "N(F)F": "wrapAngle",
+   "I()V": "clearTarget",
+   "F(DDD)D": "clamp",
+   "h()D": "randomJitter"
+  }
+ },
+ "qw": {
+  "fields": {
+   "uC:Z": "leftClickActive",
+   "v:J": "leftClickTimer",
+   "u_:Z": "rightClickActive",
+   "uv:J": "rightClickTimer"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "Q()J": "computeLeftClickDelay",
+   "C()J": "computeRightClickDelay",
+   "E()Z": "isLookingAtBlock",
+   "L()Z": "canAutoClick"
+  }
+ },
+ "qZ": {
+  "fields": {
+   "D:D": "UNUSED_DISTANCE",
+   "E:I": "trackedTicks",
+   "Vk:I": "latencyMs"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "z()V": "resetTracking",
+   "a()V": "flushQueue",
+   "f()V": "resetAll"
+  }
+ },
+ "qY": {
+  "fields": {
+   "D:J": "pingStartTime",
+   "OF:I": "pingStage",
+   "Ox:J": "lastSentinelFlushTime",
+   "W:I": "sentinelFlushIntervalMs",
+   "Ol:I": "sentinelTickCounter",
+   "E:Z": "inventoryOpen",
+   "Oa:Z": "packetQueueActive",
+   "v:Z": "inBedwars"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "i()Z": "isGrimPostActive",
+   "e()Z": "isInventoryCleanerCleaning",
+   "s()Z": "isInventoryGuiOpen",
+   "f()Z": "isInventoryInteractionActive",
+   "F()Z": "canBypassInventory",
+   "e()V": "enablePacketGate",
+   "K()V": "disablePacketGate",
+   "o()V": "resetBypassState",
+   "S()Z": "shouldProcessScheduledTasks",
+   "W(D)D": "roundToGrid",
+   "j()V": "flushSentinelQueue"
+  }
+ },
+ "qa": {
+  "fields": {
+   "W:Lql;": "modeSetting",
+   "ig:Ljava/util/Map;": "playerCombatDataMap",
+   "i7:I": "lastHurtTime",
+   "ic:Z": "knockbackActive",
+   "iy:Z": "targetAcquired",
+   "is:I": "targetAcquiredTick",
+   "D:Z": "targetEngaged",
+   "i4:I": "tickCount",
+   "db:J": "SERVER_TIME_HIT_FLAG"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "n(D)I": "toTicks",
+   "B()Z": "isPlayerAlive",
+   "S(LHY;)V": "cancelEvent",
+   "H(Lnet/minecraft/entity/player/s;I)V": "setTarget",
+   "J(I)V": "trackHurtTime",
+   "k(I)V": "trackServerHurtTime",
+   "Z(LeA;I)I": "computeHitFlags",
+   "x(LeA;I)I": "computeDelayFlags",
+   "F()Z": "isFalling",
+   "C()Z": "hasKnockback",
+   "X(Lnet/minecraft/entity/player/s;I)V": "updatePlayerState",
+   "v()V": "resetTargetTracking",
+   "T(LeA;II)V": "updateHitWindow",
+   "y()V": "cleanupDeadTargets",
+   "k()V": "resetAll"
+  }
+ },
+ "qq": {
+  "fields": {
+   "QC:Lql;": "targetMode",
+   "Q4:I": "targetIndex",
+   "D:Z": "attackExecuted",
+   "Qa:Ljava/util/List;": "targetList",
+   "Qu:Z": "autoBlockActive",
+   "Q8:Z": "blockState",
+   "QQ:Z": "blockInUse",
+   "Qp:Z": "unusedFlagA",
+   "m:J": "attackCooldownMs",
+   "Qz:I": "autoBlockPhase",
+   "QN:Z": "silentSlotActive",
+   "QO:Z": "jumpRequested",
+   "QX:Z": "pendingJump",
+   "QF:Z": "critJumpActive",
+   "QI:I": "critJumpTicks",
+   "Qk:I": "critJumpPhase",
+   "Qj:Z": "critReady",
+   "W:I": "critCooldownTicks",
+   "Qh:Z": "allowCriticals",
+   "Qn:Z": "unusedFlagB",
+   "QM:Z": "aimingAtTarget",
+   "QB:Z": "postMotionUpdate",
+   "Ql:I": "reblockCooldown",
+   "QV:I": "unusedTickCounter",
+   "QR:I": "groundTicks",
+   "Qs:I": "ticksSinceVelocity"
+  },
+  "methods": {
+   "B()Z": "isAutoBlocking",
+   "i()Z": "isUsingBlockItem",
+   "o()V": "restartLag",
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "e()Z": "hasCritTarget",
+   "p()Z": "isBlockingActive",
+   "l(I)I": "findFreeHotbarSlot",
+   "Z()Z": "canAutoBlock",
+   "Q()Ljava/lang/String;": "getAutoBlockModeName",
+   "g()Z": "isScaffoldInactive",
+   "s()Z": "hasGroundBelow",
+   "S()Z": "isKeepSprintHypixelActive",
+   "L(FF)F": "wrapAngleRelative",
+   "I(I)I": "findSwordSlot",
+   "C()Z": "hasValidTarget",
+   "E()Z": "canAttack",
+   "q()Z": "isOtherModuleActive",
+   "R()Z": "isLagBlockEnabled",
+   "X(FF)V": "interactWithTarget",
+   "B(FF)V": "interactTargetOnly",
+   "p()V": "startBlocking",
+   "H()J": "computeAttackDelayMs",
+   "m()Z": "isTargetInReach",
+   "z()V": "stopBlocking",
+   "L()V": "startLag",
+   "S()V": "stopLag",
+   "P()Z": "isLagActive",
+   "L()D": "getMaxRange",
+   "Q()V": "switchToAlternateSlot",
+   "B()V": "restoreHeldSlot",
+   "i()I": "getAlternateSlot",
+   "O()Z": "isHoldingWeapon"
+  }
+ },
+ "qb": {
+  "fields": {
+   "_z:Z": "blocking",
+   "_A:Z": "restartBlock",
+   "_d:I": "blockStartTick",
+   "_6:I": "lastHurtTime",
+   "_V:Z": "lagActive",
+   "_a:I": "lagStartTick",
+   "E:I": "tickCounter"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "C()Z": "isBlockingActive",
+   "x()Z": "shouldShowBlockAnimation",
+   "Q(D)I": "toTicks",
+   "T()Z": "isPacketActionBusy",
+   "v()V": "clearKillAuraBlockMode",
+   "s()Z": "isWithinHurtWindow",
+   "X()Z": "shouldCancelItemUse",
+   "Q()Z": "hasBlockTarget",
+   "Y(I)V": "startBlocking",
+   "g(Z)V": "stopBlocking",
+   "I()Z": "rollLagChance",
+   "E(I)V": "startLag",
+   "j()V": "stopLag",
+   "y(Z)V": "resetState"
+  }
+ },
+ "Wh": {
+  "fields": {
+   "D:Z": "pendingDisable"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "R()V": "flushPackets"
+  }
+ },
+ "qN": {
+  "fields": {
+   "v:D": "CLOSE_DISTANCE_SQ",
+   "YA:J": "INTERPOLATION_MS",
+   "W:D": "POSITION_EPSILON",
+   "Yy:D": "previousDistanceSq",
+   "Yd:Z": "lagActive",
+   "Yp:I": "lastPlayerHurtTime",
+   "Yz:I": "lastTargetHurtTime",
+   "Yk:I": "vulnerableTargetId",
+   "YJ:Z": "wasSprinting",
+   "Ya:Z": "wasBlocking",
+   "Y9:J": "lastRenderTime"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "F()V": "startLag",
+   "d()V": "stopLag",
+   "r()V": "resetState",
+   "v()V": "resetRenderPositions",
+   "u()Z": "shouldPauseLag",
+   "n()Z": "isHoldingWeapon"
+  }
+ },
+ "W8": {
+  "methods": {
+   "s()V": "performSwing"
+  }
+ },
+ "yi": {
+  "fields": {
+   "R:Ljava/util/List;": "items"
+  },
+  "methods": {
+   "E(Ljava/lang/String;)Z": "removeItem",
+   "Y([I)V": "setItemsFromIds"
+  }
+ },
+ "c": {
+  "fields": {
+   "a:Ljava/lang/String;": "PREFIX"
+  },
+  "methods": {
+   "M(LqS;LHr;LUJ;)V": "render"
+  }
+ },
+ "qh": {
+  "methods": {
+   "M(LqS;LHr;LUJ;)V": "render"
+  }
+ },
+ "UJ": {
+  "fields": {
+   "b:Ljava/lang/String;": "colorMode",
+   "k:F": "colorOffset",
+   "d:I": "accentColor",
+   "A:I": "themeColor",
+   "l:Ljava/lang/String;": "clientName",
+   "h:Z": "showArrayList",
+   "a:Z": "showSuffix",
+   "n:Z": "nostalgia",
+   "N:Z": "showProtocol",
+   "O:Z": "showFps",
+   "Y:Z": "showPing",
+   "P:Z": "showTps",
+   "R:Z": "showTime",
+   "K:I": "ping",
+   "p:I": "colorSpeed",
+   "s:Z": "arrayOnLeft",
+   "V:Ljava/lang/String;": "protocolVersion",
+   "t:Ljava/lang/String;": "currentTime",
+   "I:Z": "showCoords",
+   "W:Z": "showInfo",
+   "T:Z": "showPotion",
+   "g:Ljava/lang/String;": "fontMode"
+  }
+ },
+ "qL": {
+  "fields": {
+   "m:Ljava/util/List;": "incomingPackets",
+   "Yz:Ljava/util/List;": "outgoingPackets",
+   "v:I": "incomingCount",
+   "Y6:I": "outgoingCount",
+   "db:J": "UNKNOWN_PACKET_COUNT"
+  }
+ },
+ "q3": {
+  "fields": {
+   "E:I": "baseX",
+   "jI:I": "unusedIntA",
+   "j5:I": "unusedIntB",
+   "v:I": "selectedModuleIndex",
+   "jg:I": "selectedSettingIndex",
+   "jY:I": "settingsPanelX",
+   "je:I": "categoryPanelHeight",
+   "m:I": "maxCategoryWidth",
+   "jV:I": "selectedCategoryIndex",
+   "j2:I": "categoryIndicatorY",
+   "jw:I": "moduleIndicatorY",
+   "jE:I": "settingIndicatorY",
+   "W:I": "modulePanelX",
+   "jW:I": "modulePanelTargetX",
+   "jt:I": "settingsPanelTargetX",
+   "jn:Z": "modulesOpen",
+   "jA:Z": "settingsOpen",
+   "jF:Z": "editingSetting",
+   "jx:I": "currentBackgroundAlpha",
+   "jh:I": "targetBackgroundAlpha",
+   "jf:Z": "isActive"
+  },
+  "methods": {
+   "X()V": "onEnable"
+  }
+ },
+ "Ws": {
+  "fields": {
+   "m:Z": "paperClicked",
+   "D:J": "REFILL_DELAY_MS"
+  },
+  "methods": {
+   "O()V": "onWorldJoin"
+  }
+ },
+ "WZ": {
+  "fields": {
+   "W:J": "lastBanDelta",
+   "D:J": "totalRecentDelta",
+   "He:J": "cumulativeBanDelta"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable"
+  }
+ },
+ "qW": {
+  "fields": {
+   "W:I": "lastHurtTick",
+   "m:Ljava/lang/String;": "MESSAGE_PREFIX"
+  },
+  "methods": {
+   "X()V": "onEnable"
+  }
+ },
+ "WC": {
+  "fields": {
+   "E:Z": "enabled"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "c()Z": "isSwingWhileUsing",
+   "l()Z": "isOldSneaking"
+  }
+ },
+ "W6": {
+  "fields": {
+   "Wv:Z": "enabled"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable"
+  }
+ },
+ "Wn": {
+  "methods": {
+   "X()V": "onEnable"
+  }
+ },
+ "Wu": {
+  "methods": {
+   "t()V": "toggle"
+  }
+ },
+ "qe": {
+  "fields": {
+   "E:I": "waterTicks"
+  }
+ },
+ "WB": {
+  "fields": {
+   "pv:D": "stuckX",
+   "W:D": "stuckY",
+   "m:D": "stuckZ",
+   "E:Z": "onGroundState"
+  },
+  "methods": {
+   "X()V": "onEnable"
+  }
+ },
+ "qK": {
+  "fields": {
+   "m:Z": "mlgActive",
+   "jW:Z": "pendingWaterPlacement",
+   "W:I": "previousSlot",
+   "D:I": "timeoutTicks",
+   "db:J": "DEFAULT_TIMEOUT_TICKS"
+  }
+ },
+ "qO": {
+  "fields": {
+   "E:Z": "bypassWebSlowdown",
+   "W:I": "unusedIntA",
+   "BS:I": "unusedIntB"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable"
+  }
+ },
+ "VE": {
+  "fields": {
+   "m:F": "savedFallDistance",
+   "D:Z": "motionCancelled",
+   "db:J": "TELEPORT_GRACE_MS"
+  },
+  "methods": {
+   "A()Z": "hasBlockBelow"
+  }
+ },
+ "Wj": {
+  "fields": {
+   "E:I": "sprintStopState"
+  },
+  "methods": {
+   "X()V": "onEnable",
+   "M()V": "onDisable",
+   "t()Z": "canWalkOnWater"
+  }
+ },
+ "W0": {
+  "fields": {
+   "E:I": "swapCooldown",
+   "D:Z": "predictionSwapped"
+  },
+  "methods": {
+   "I()Z": "isSlowdownActive",
+   "M()V": "onDisable",
+   "G()Z": "isFoodModeEnabled",
+   "e()Z": "isBowModeEnabled",
+   "J()Z": "isSwordModeEnabled",
+   "l()Ljava/lang/String;": "getActiveModeName"
+  }
+ }
+}

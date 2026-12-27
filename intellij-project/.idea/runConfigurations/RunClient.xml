@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run Client" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="client.Start" />
+    <module name="intellij-project" />
+    <option name="WORKING_DIRECTORY" value="C:\Users\bocchi\AppData\Local\Programs\Exhibobo Launcher\Client" />
+    <option name="VM_PARAMETERS" value="-Xmx2G -Djava.library.path=C:\Users\bocchi\AppData\Local\Programs\Exhibobo Launcher\Client\jdk\bin\natives" />
+    <option name="PROGRAM_PARAMETERS" value="" />
+    <classpathModifications>
+      <entry path="$MODULE_DIR$/src/main/resources" />
+    </classpathModifications>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

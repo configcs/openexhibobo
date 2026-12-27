@@ -1,0 +1,646 @@
+{
+ "GY": {
+  "mapped": "client/gui/click/component/NumberSettingWidget",
+  "generic_fields": {
+   "Z:D": "VAL",
+   "x:D": "VAL_2",
+   "U:Z": "flag"
+  },
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "tL": {
+  "mapped": "client/gui/click/component/SliderSetting",
+  "generic_fields": {
+   "r:F": "amount",
+   "q:F": "amount_2",
+   "P:Ljava/lang/String;": "text",
+   "d:Z": "flag",
+   "R:D": "val",
+   "V:D": "val_2"
+  },
+  "generic_methods": {
+   "s(FF)V": "update",
+   "W(III)V": "update",
+   "Y(III)V": "update_2"
+  }
+ },
+ "rp": {
+  "mapped": "client/gui/click/component/StringSettingField",
+  "generic_fields": {
+   "M:Ljava/lang/String;": "text",
+   "V:F": "amount",
+   "P:F": "amount_2",
+   "p:Z": "flag",
+   "t:Z": "flag_2",
+   "m:Z": "flag_3",
+   "h:I": "value",
+   "b:F": "amount_3"
+  },
+  "generic_methods": {
+   "I(III)V": "update",
+   "t(FF)V": "update",
+   "Q(I)V": "update"
+  }
+ },
+ "_C": {
+  "mapped": "client/gui/component/ArrayListRenderer",
+  "generic_fields": {
+   "v:F": "amount",
+   "M:I": "value",
+   "f:Ljava/lang/String;": "text",
+   "Q:Ljava/lang/String;": "text_2",
+   "E:Z": "flag",
+   "n:Z": "flag_2",
+   "W:Z": "flag_3",
+   "c:Z": "flag_4",
+   "p:Ljava/util/Map;": "map",
+   "u:F": "AMOUNT",
+   "d:J": "TIME"
+  },
+  "generic_methods": {
+   "M(LqS;LHr;LUJ;)V": "update",
+   "J(LUJ;III)I": "computeInt",
+   "u(LqU;LUJ;)Ljava/lang/String;": "computeString",
+   "R(LqS;LUJ;LeC;)Ljava/util/List;": "computeList",
+   "X(LqS;LUJ;Ljava/util/List;LeC;)V": "update",
+   "P()V": "update",
+   "X(Lnet/minecraft/client/i;LUJ;Ljava/util/List;LeC;)V": "update",
+   "k(LHH;LUJ;Ljava/util/List;LeC;)V": "update",
+   "l(Lnet/minecraft/client/i;LUJ;)V": "update",
+   "j(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "update",
+   "a(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "update_2",
+   "b(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "update_3",
+   "o(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "update_4",
+   "y(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "update_5",
+   "h(LHH;LeC;Lnet/minecraft/client/i;LUJ;)V": "update_6",
+   "K(LHH;LeC;LUJ;Ljava/lang/String;)V": "update",
+   "k(LHH;LeC;LUJ;Ljava/lang/String;)V": "update_2"
+  }
+ },
+ "Uv": {
+  "mapped": "client/gui/component/BlinkGuiTextField",
+  "generic_fields": {
+   "a:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "GH": {
+  "mapped": "client/gui/component/BooleanOptionButton",
+  "generic_fields": {},
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "yN": {
+  "mapped": "client/gui/component/CategoryButton",
+  "generic_fields": {
+   "z:F": "amount",
+   "M:F": "amount_2",
+   "D:Ljava/lang/String;": "text",
+   "h:Z": "flag"
+  },
+  "generic_methods": {
+   "M(III)V": "update",
+   "n(III)V": "update_2",
+   "Y(FF)V": "update"
+  }
+ },
+ "Gq": {
+  "mapped": "client/gui/component/CategoryPanel",
+  "generic_fields": {
+   "G:F": "AMOUNT",
+   "s:D": "VAL",
+   "h:D": "VAL_2"
+  },
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "_m": {
+  "mapped": "client/gui/component/ClickGuiModuleButton",
+  "generic_fields": {
+   "r:F": "amount",
+   "O:F": "amount_2",
+   "U:Ljava/lang/String;": "text",
+   "W:Z": "flag",
+   "P:Z": "flag_2"
+  },
+  "generic_methods": {
+   "I(FF)V": "update",
+   "r(III)V": "update",
+   "q(I)V": "update"
+  }
+ },
+ "Gk": {
+  "mapped": "client/gui/component/Component",
+  "generic_fields": {
+   "C:Ljava/lang/Object;": "obj",
+   "t:D": "val",
+   "E:D": "val_2",
+   "P:D": "val_3",
+   "r:D": "val_4"
+  },
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "P()Ljava/lang/Object;": "getObj",
+   "w(Ljava/lang/Object;)V": "setObj",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "ez": {
+  "mapped": "client/gui/component/ConfigTextBox",
+  "generic_fields": {
+   "f:Ljava/lang/String;": "text",
+   "A:F": "amount",
+   "c:F": "amount_2",
+   "z:Z": "flag",
+   "Q:Z": "flag_2",
+   "e:Z": "flag_3",
+   "I:I": "value",
+   "L:F": "amount_3",
+   "a:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "S(III)V": "update",
+   "y(I)V": "update",
+   "E(FF)V": "update"
+  }
+ },
+ "yJ": {
+  "mapped": "client/gui/component/ContextMenuAction",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "Gx": {
+  "mapped": "client/gui/component/CustomTextField",
+  "generic_fields": {
+   "Z:I": "value",
+   "n:I": "value_2",
+   "q:I": "value_3",
+   "M:I": "value_4",
+   "D:Ljava/lang/String;": "text",
+   "R:I": "value_5",
+   "K:I": "value_6",
+   "P:Z": "flag",
+   "t:Z": "flag_2",
+   "k:Z": "flag_3",
+   "T:Z": "flag_4",
+   "h:I": "value_7",
+   "X:I": "value_8",
+   "b:I": "value_9",
+   "N:I": "value_10",
+   "a:I": "value_11",
+   "C:Z": "flag_5",
+   "c:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "G(Z)V": "setFlag",
+   "D(I)V": "update",
+   "I()Z": "isFlag_3",
+   "T()Z": "isFlag",
+   "V()V": "update",
+   "s(I)V": "update_2",
+   "H()Ljava/lang/String;": "getString",
+   "c(IIII)V": "render",
+   "J()I": "getValue_8",
+   "Z()I": "getInt",
+   "g(Ljava/lang/String;)V": "processString",
+   "T(Z)V": "setFlag_2",
+   "b()Ljava/lang/String;": "getString_2",
+   "J(I)V": "update_3",
+   "r(Ljava/lang/String;)V": "processString_2",
+   "W(II)I": "computeInt",
+   "L()V": "update_2",
+   "W()I": "getValue_5",
+   "H(III)V": "update",
+   "x()I": "getValue_9",
+   "S(I)V": "update_4",
+   "H(Z)V": "update",
+   "o(I)V": "update_5",
+   "I(I)I": "computeInt",
+   "H()V": "update_3",
+   "F(I)V": "update_6",
+   "o()V": "update_4",
+   "C()Z": "isFlag_5",
+   "N(Z)V": "setFlag_5",
+   "Q(IIZ)I": "computeInt",
+   "C(I)V": "setValue_10"
+  }
+ },
+ "_z": {
+  "mapped": "client/gui/component/DropdownBox",
+  "generic_fields": {
+   "C:F": "amount",
+   "O:F": "amount_2",
+   "u:Ljava/util/List;": "list",
+   "r:Z": "flag"
+  },
+  "generic_methods": {
+   "N(FF)V": "update",
+   "m(III)V": "update"
+  }
+ },
+ "tr": {
+  "mapped": "client/gui/component/DropdownButton",
+  "generic_fields": {
+   "e:Ljava/lang/String;": "text",
+   "Y:F": "amount",
+   "u:F": "amount_2"
+  },
+  "generic_methods": {
+   "y(FF)V": "update",
+   "q(III)V": "update"
+  }
+ },
+ "net/TC": {
+  "mapped": "client/gui/component/FrameTimeGraph",
+  "generic_fields": {
+   "G:Z": "flag",
+   "W:I": "value",
+   "U:J": "time",
+   "a:J": "time_2"
+  },
+  "generic_methods": {
+   "K()V": "update",
+   "n(Lnet/minecraft/client/gui/Z;)V": "render",
+   "O(IJIIIFLnet/minecraft/client/renderer/se;)J": "computeLong",
+   "r(IIJIIIFLnet/minecraft/client/renderer/se;)J": "computeLong",
+   "a()Z": "isFlag"
+  }
+ },
+ "rI": {
+  "mapped": "client/gui/component/GuiSlider",
+  "generic_fields": {
+   "m:F": "amount",
+   "M:F": "amount_2",
+   "D:F": "amount_3",
+   "c:F": "amount_4",
+   "P:Ljava/lang/String;": "text",
+   "n:Z": "flag"
+  },
+  "generic_methods": {
+   "N(FF)V": "update",
+   "Y(III)V": "update",
+   "w(III)V": "update_2"
+  }
+ },
+ "GJ": {
+  "mapped": "client/gui/component/Handle",
+  "generic_fields": {
+   "Y:F": "AMOUNT",
+   "I:D": "VAL",
+   "O:D": "VAL_2",
+   "V:I": "VALUE",
+   "A:I": "VALUE_2",
+   "z:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "w(IIZ)V": "update",
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "v": {
+  "mapped": "client/gui/component/HudElement",
+  "generic_fields": {},
+  "generic_methods": {
+   "M(LqS;LHr;LUJ;)V": "update"
+  }
+ },
+ "tF": {
+  "mapped": "client/gui/component/HudRenderer",
+  "generic_fields": {},
+  "generic_methods": {
+   "M(LqS;LHr;LUJ;)V": "update"
+  }
+ },
+ "net/D9": {
+  "mapped": "client/gui/component/IconButton",
+  "generic_fields": {
+   "b:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "_P": {
+  "mapped": "client/gui/component/ImGuiModulePanel",
+  "generic_fields": {
+   "X:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "n()V": "update",
+   "e(LyO;F)V": "update"
+  }
+ },
+ "Gs": {
+  "mapped": "client/gui/component/ModuleButton",
+  "generic_fields": {},
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update",
+   "p(DD[D)V": "update"
+  }
+ },
+ "net/Df": {
+  "mapped": "client/gui/component/ModuleOptionButton",
+  "generic_fields": {},
+  "generic_methods": {
+   "X()Z": "checkFlag",
+   "p()V": "update"
+  }
+ },
+ "Gw": {
+  "mapped": "client/gui/component/OptionGroup",
+  "generic_fields": {
+   "d:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "Y(II[D)V": "update",
+   "l()Ljava/util/List;": "getList",
+   "P()Ljava/lang/Object;": "getObj"
+  }
+ },
+ "b": {
+  "mapped": "client/gui/component/OptionPanel",
+  "generic_fields": {
+   "u:Ljava/lang/String;": "text",
+   "b:F": "amount",
+   "Z:F": "amount_2",
+   "v:Ljava/util/List;": "list",
+   "L:Z": "flag"
+  },
+  "generic_methods": {
+   "c(FF)V": "update",
+   "X(III)V": "update"
+  }
+ },
+ "net/Db": {
+  "mapped": "client/gui/component/OptionSlider",
+  "generic_fields": {
+   "t:F": "amount",
+   "G:Z": "flag"
+  },
+  "generic_methods": {
+   "X()Z": "checkFlag",
+   "p()V": "update"
+  }
+ },
+ "GV": {
+  "mapped": "client/gui/component/Panel",
+  "generic_fields": {
+   "l:Z": "flag",
+   "L:F": "amount",
+   "d:F": "amount_2",
+   "C:Ljava/lang/String;": "text",
+   "a:F": "amount_3",
+   "W:F": "amount_4",
+   "i:F": "amount_5",
+   "g:F": "amount_6",
+   "s:Z": "flag_2",
+   "D:Z": "flag_3"
+  },
+  "generic_methods": {
+   "O(III)V": "update",
+   "V(Z)V": "setFlag_3",
+   "W(I)V": "update",
+   "f()Z": "isFlag_3",
+   "B(II)V": "update",
+   "I()V": "update",
+   "f(III)V": "update_2"
+  }
+ },
+ "rK": {
+  "mapped": "client/gui/component/PanelEntry",
+  "generic_fields": {
+   "M:F": "amount",
+   "s:F": "amount_2",
+   "A:Z": "flag",
+   "N:Z": "flag_2",
+   "f:Z": "flag_3",
+   "U:F": "amount_3",
+   "V:F": "amount_4",
+   "w:F": "amount_5",
+   "D:F": "amount_6"
+  },
+  "generic_methods": {
+   "c(III)V": "update",
+   "e(III)V": "update_2",
+   "c(FF)V": "update"
+  }
+ },
+ "Uj": {
+  "mapped": "client/gui/component/PartiallyMaskedTextField",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "ei": {
+  "mapped": "client/gui/component/Particle",
+  "generic_fields": {
+   "P:D": "val",
+   "L:D": "val_2",
+   "v:D": "val_3",
+   "g:I": "value",
+   "N:I": "value_2",
+   "u:D": "val_4",
+   "o:F": "amount"
+  },
+  "generic_methods": {
+   "h()D": "getDouble",
+   "q(D)V": "update",
+   "Y(D)V": "update_2",
+   "S()V": "update",
+   "j()D": "getDouble_2",
+   "D(DDDD)V": "update",
+   "V()I": "getValue"
+  }
+ },
+ "G6": {
+  "mapped": "client/gui/component/PasswordField",
+  "generic_fields": {
+   "i:J": "TIME"
+  },
+  "generic_methods": {
+   "V()V": "update"
+  }
+ },
+ "US": {
+  "mapped": "client/gui/component/ProgressBar",
+  "generic_fields": {
+   "c:D": "val",
+   "B:D": "val_2",
+   "e:D": "val_3",
+   "Y:D": "val_4",
+   "t:D": "val_5"
+  },
+  "generic_methods": {
+   "S(DD)V": "update",
+   "Q()V": "update"
+  }
+ },
+ "G2": {
+  "mapped": "client/gui/component/ProtocolSlider",
+  "generic_fields": {
+   "W:F": "amount",
+   "g:Ljava/util/List;": "list",
+   "P:F": "amount_2",
+   "s:Z": "flag"
+  },
+  "generic_methods": {
+   "l(I)V": "update"
+  }
+ },
+ "_c": {
+  "mapped": "client/gui/component/ScrollingText",
+  "generic_fields": {
+   "F:Ljava/lang/String;": "text",
+   "i:F": "amount",
+   "D:I": "value",
+   "B:I": "value_2",
+   "l:I": "value_3",
+   "y:I": "value_4",
+   "t:I": "value_5",
+   "T:F": "amount_2",
+   "m:J": "time",
+   "U:J": "time_2",
+   "b:F": "amount_3"
+  },
+  "generic_methods": {
+   "r(FF)V": "update",
+   "l(Ljava/lang/String;FFIF)V": "update"
+  }
+ },
+ "net/Vg": {
+  "mapped": "client/gui/component/SettingComparator",
+  "generic_fields": {},
+  "generic_methods": {
+   "u(Lnet/Vj;Lnet/Vj;)I": "computeInt"
+  }
+ },
+ "td": {
+  "mapped": "client/gui/component/SettingItem",
+  "generic_fields": {
+   "B:Z": "flag",
+   "R:F": "amount",
+   "t:F": "amount_2",
+   "s:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "O(FF)V": "update",
+   "L(III)V": "update"
+  }
+ },
+ "ru": {
+  "mapped": "client/gui/component/ToggleOption",
+  "generic_fields": {
+   "M:Ljava/lang/String;": "text",
+   "z:F": "amount",
+   "J:F": "amount_2"
+  },
+  "generic_methods": {
+   "f(III)V": "update",
+   "n(FF)V": "update"
+  }
+ },
+ "rJ": {
+  "mapped": "client/gui/component/WindowActionMenu",
+  "generic_fields": {
+   "K:F": "amount",
+   "H:F": "amount_2",
+   "Z:Z": "flag",
+   "e:F": "amount_3",
+   "W:I": "value",
+   "F:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "u(FF)V": "update",
+   "b(III)V": "update",
+   "Q()V": "update"
+  }
+ },
+ "tu": {
+  "mapped": "client/gui/console/ConsoleLog",
+  "generic_fields": {
+   "n:Ljava/util/List;": "list",
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "s(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "G()Ljava/util/List;": "getList",
+   "w(Ljava/lang/String;)V": "processString",
+   "x()V": "update"
+  }
+ },
+ "rR": {
+  "mapped": "client/gui/screen/MicrosoftLoginCallback",
+  "generic_fields": {},
+  "generic_methods": {
+   "e(Ljava/lang/String;)V": "processString",
+   "q(Ljava/lang/String;)V": "processString_2"
+  }
+ },
+ "UU": {
+  "mapped": "client/gui/screen/MicrosoftLoginHandler",
+  "generic_fields": {},
+  "generic_methods": {
+   "e(Ljava/lang/String;)V": "processString",
+   "q(Ljava/lang/String;)V": "processString_2"
+  }
+ },
+ "ey": {
+  "mapped": "client/gui/screen/ParticleBackground",
+  "generic_fields": {
+   "T:D": "val",
+   "q:D": "val_2",
+   "X:D": "val_3",
+   "K:D": "val_4",
+   "J:Ljava/util/List;": "list",
+   "e:D": "val_5",
+   "O:D": "val_6"
+  },
+  "generic_methods": {
+   "q(DDDD)V": "update"
+  }
+ },
+ "eW": {
+  "mapped": "exhibition/gui/altmanager/AltLoginThread",
+  "generic_fields": {
+   "M:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "U0": {
+  "mapped": "exhibition/gui/altmanager/Alts",
+  "generic_fields": {
+   "c:J": "TIME"
+  },
+  "generic_methods": {
+   "q()V": "update"
+  }
+ }
+}

@@ -1,0 +1,536 @@
+{
+  "Uy": {
+    "fields": {},
+    "methods": {
+      "A(I)V": "allocateArray",
+      "h()V": "initialize",
+      "k(Ljava/lang/Object;I)V": "setObject",
+      "L(Ljava/lang/Object;)V": "removeObject",
+      "k(I)Ljava/lang/Object;": "getObject",
+      "h(Ljava/lang/Object;)V": "addObject"
+    }
+  },
+  "UE": {
+    "fields": {
+      "M:Ljava/lang/String;": "accessToken",
+      "Q:Ljava/lang/String;": "refreshToken",
+      "p:Ljava/lang/String;": "uuid",
+      "q:Ljava/lang/String;": "name"
+    },
+    "methods": {}
+  },
+  "_V": {
+    "fields": {},
+    "methods": {
+      "h()Ljava/lang/Boolean;": "getBooleanValue",
+      "W()Ljava/lang/Object;": "getValue",
+      "a(Ljava/lang/Object;)V": "setValue",
+      "D(Ljava/lang/Boolean;)V": "setBooleanValue"
+    }
+  },
+  "rC": {
+    "fields": {
+      "E:J": "startTime"
+    },
+    "methods": {
+      "q()Z": "start",
+      "U(Ljava/lang/String;Ljava/lang/String;)V": "updatePresence"
+    }
+  },
+  "UH": {
+    "fields": {},
+    "methods": {
+      "y()Z": "start",
+      "z(Ljava/lang/String;Ljava/lang/String;)V": "updatePresence"
+    }
+  },
+  "UY": {
+    "fields": {},
+    "methods": {
+      "A()V": "reloadFriends",
+      "g(Ljava/lang/String;Ljava/lang/String;)V": "addFriend",
+      "P(Ljava/lang/String;)Ljava/lang/String;": "getFriendAlias",
+      "O(Ljava/lang/String;)V": "removeFriend",
+      "q(Ljava/lang/String;)Z": "isFriend",
+      "t()V": "loadFriendsFromFile",
+      "p()V": "saveFriends"
+    }
+  },
+  "UO": {
+    "fields": {},
+    "methods": {
+      "U(I)V": "setCurrentX",
+      "t(I)V": "setTargetX",
+      "Y()J": "getCurrentTimeMillis",
+      "I(I)V": "setTargetY"
+    }
+  },
+  "rY": {
+    "fields": {
+      "j:Ljava/lang/String;": "message",
+      "t:Ljava/lang/String;": "playerName",
+      "W:J": "timestamp"
+    },
+    "methods": {}
+  },
+  "rQ": {
+    "fields": {
+      "E:Ljava/lang/Object;": "audioLock",
+      "c:J": "READ_TIMEOUT_MS"
+    },
+    "methods": {
+      "x(Ljava/lang/String;)V": "playUrl",
+      "i(Ljava/lang/String;)Ljava/lang/String;": "extractFileName",
+      "H(Ljava/lang/String;Ljava/io/File;)V": "downloadFile",
+      "z(Ljava/io/File;F)V": "playAudioFile",
+      "n()V": "stopMusic"
+    }
+  },
+  "qf": {
+    "fields": {
+      "ab:Ljava/lang/String;": "JSON_EXTENSION"
+    },
+    "methods": {
+      "z()Z": "save",
+      "Y()Ljava/lang/String;": "getFileName"
+    }
+  },
+  "tS": {
+    "fields": {},
+    "methods": {
+      "E()V": "loadMacros",
+      "n()V": "saveMacros",
+      "I(I)V": "removeMacro"
+    }
+  },
+  "yW": {
+    "fields": {
+      "n:D": "violationScore",
+      "v:J": "snapshotMaxAgeMs"
+    },
+    "methods": {
+      "V()V": "reset",
+      "x(FF)F": "angleDifference",
+      "U(DDDDDD)D": "squaredDistance"
+    }
+  },
+  "M": {
+    "fields": {
+      "t:Z": "isResolving",
+      "z:Z": "isRateLimitNotified"
+    },
+    "methods": {
+      "K(Ljava/lang/String;)Z": "isNickname"
+    }
+  },
+  "Hl": {
+    "fields": {
+      "A:Ljava/lang/String;": "message",
+      "m:J": "startTime",
+      "u:J": "duration",
+      "P:I": "targetAlpha",
+      "a:J": "DEFAULT_ALPHA",
+      "b:J": "DEFAULT_DURATION"
+    },
+    "methods": {
+      "s()J": "getCurrentTimeMillis"
+    }
+  },
+  "eB": {
+    "fields": {},
+    "methods": {
+      "x(Ljava/util/List;)V": "renderNotifications"
+    }
+  },
+  "e7": {
+    "fields": {},
+    "methods": {
+      "T(Ljava/util/List;)V": "renderNotifications"
+    }
+  },
+  "n": {
+    "fields": {
+      "r:Ljava/lang/String;": "typeName"
+    },
+    "methods": {}
+  },
+  "yV": {
+    "fields": {
+      "s:Ljava/lang/String;": "playerName",
+      "V:Ljava/lang/String;": "username",
+      "y:Ljava/lang/String;": "rank"
+    },
+    "methods": {}
+  },
+  "Uk": {
+    "fields": {
+      "r:Ljava/lang/String;": "REALMS_MAIN_SCREEN_CLASS"
+    },
+    "methods": {
+      "D()Z": "isRealmsAvailable",
+      "W()Z": "detectRealmsAvailability"
+    }
+  },
+  "Gc": {
+    "fields": {
+      "y:Ljava/util/List;": "settings",
+      "U:Ljava/lang/String;": "name"
+    },
+    "methods": {
+      "b()Ljava/util/List;": "getSettings",
+      "c()I": "getEnabledCount",
+      "o(Ljava/lang/String;)Z": "isSettingEnabled"
+    }
+  },
+  "_4": {
+    "fields": {
+      "v:Ljava/lang/String;": "CONFIG_FILE_NAME",
+      "t:Z": "isLoaded"
+    },
+    "methods": {
+      "k(Ljava/lang/String;Ljava/lang/String;)V": "saveCredentials",
+      "i()V": "save",
+      "l()V": "load",
+      "R()V": "createEmptyConfig",
+      "Z()Z": "configFileExists",
+      "a()Ljava/lang/String;": "getConfigPath",
+      "V()Z": "deleteConfig",
+      "s(Ljava/lang/String;)Ljava/lang/String;": "maskValue",
+      "e()Z": "isConfigured"
+    }
+  },
+  "UN": {
+    "fields": {
+      "a:Ljava/lang/String;": "SPOTIFY_API_CLASS"
+    },
+    "methods": {
+      "a()V": "nextTrack",
+      "P()V": "cycleRepeatMode",
+      "P()Z": "isInitialized",
+      "g()V": "previousOrRestart",
+      "s()I": "getVolume",
+      "P(I)V": "setVolume",
+      "j(J)V": "seekTo",
+      "M()V": "shutdown",
+      "B()V": "togglePlayPause",
+      "T()V": "startPolling",
+      "d()Z": "isAuthenticated",
+      "I(Z)V": "setShuffle",
+      "v()V": "authorize",
+      "Y()Z": "isSpotifyApiAvailable",
+      "t()Z": "detectSpotifyApi"
+    }
+  },
+  "_7": {
+    "fields": {
+      "C:Z": "isAvailable",
+      "m:Z": "isPolling",
+      "Y:Ljava/lang/String;": "title",
+      "X:Ljava/lang/String;": "artist",
+      "W:J": "positionMs",
+      "v:J": "durationMs",
+      "k:Ljava/lang/String;": "albumArtHash",
+      "P:I": "albumArtVersion",
+      "n:Z": "isPlaying",
+      "u:Ljava/lang/String;": "lastNotifiedTitle"
+    },
+    "methods": {
+      "o()Z": "isPlaying",
+      "n()Z": "isAvailable",
+      "b()V": "startPolling",
+      "L()I": "getAlbumArtVersion",
+      "L()V": "reset",
+      "w()V": "pollMediaInfo",
+      "Q(Ljava/lang/String;)V": "parseTrackInfo"
+    }
+  },
+  "rP": {
+    "fields": {
+      "f:Ljava/lang/String;": "name",
+      "X:Ljava/lang/String;": "uri",
+      "a:Ljava/lang/String;": "SPOTIFY_URI_PREFIX"
+    },
+    "methods": {
+      "Q()Ljava/lang/String;": "getId"
+    }
+  },
+  "Ub": {
+    "fields": {
+      "K:Ljava/util/List;": "targetedPlayers"
+    },
+    "methods": {
+      "I(Ljava/lang/String;)V": "addPlayer",
+      "f(Ljava/lang/String;)Z": "isTargeted",
+      "G(Ljava/lang/String;)V": "removePlayer",
+      "p()V": "clear"
+    }
+  },
+  "rL": {
+    "fields": {
+      "P:Ljava/lang/String;": "title",
+      "M:Ljava/lang/String;": "description",
+      "x:J": "startTime",
+      "c:J": "duration",
+      "h:F": "currentX",
+      "u:F": "targetX",
+      "N:F": "targetY"
+    },
+    "methods": {
+      "U(I)V": "setCurrentX",
+      "t(I)V": "setTargetX",
+      "Y()J": "getCurrentTimeMillis",
+      "I(I)V": "setTargetY"
+    }
+  },
+  "eM": {
+    "fields": {
+      "H:Ljava/lang/String;": "name",
+      "b:Ljava/lang/String;": "description",
+      "W:I": "color",
+      "E:J": "startTime",
+      "I:J": "FADE_IN_MS",
+      "O:J": "DISPLAY_MS",
+      "o:J": "FADE_OUT_MS",
+      "P:J": "LIFETIME_MS"
+    },
+    "methods": {
+      "g()F": "getAlpha",
+      "W()Z": "isExpired"
+    }
+  },
+  "yh": {
+    "fields": {
+      "o:Ljava/lang/String;": "API_BASE_URL",
+      "D:I": "REQUEST_TIMEOUT_MS"
+    },
+    "methods": {}
+  },
+  "yx": {
+    "fields": {
+      "m:Ljava/lang/String;": "clientId",
+      "i:Ljava/lang/String;": "clientSecret"
+    },
+    "methods": {}
+  },
+  "GU": {
+    "fields": {
+      "U:I": "port",
+      "F:Z": "isListening",
+      "r:Ljava/lang/String;": "callbackPath",
+      "Z:Ljava/lang/String;": "authCode"
+    },
+    "methods": {
+      "u()V": "startListening",
+      "D()V": "stopListening"
+    }
+  },
+  "eY": {
+    "fields": {
+      "s:Z": "isConnected",
+      "e:Z": "hasTrack",
+      "o:Ljava/lang/String;": "trackName",
+      "U:Ljava/lang/String;": "artists",
+      "L:Z": "isPlaying",
+      "n:J": "progressMs",
+      "a:J": "timestamp",
+      "c:J": "durationMs",
+      "k:Z": "isShuffled",
+      "W:Ljava/lang/String;": "repeatState",
+      "q:J": "syncLatencyMs",
+      "A:J": "syncedProgressMs"
+    },
+    "methods": {
+      "T()Z": "isShuffled",
+      "D()Z": "hasTrack",
+      "p()Z": "isConnected",
+      "f()Z": "isPlaying"
+    }
+  },
+  "ex": {
+    "fields": {
+      "B:Ljava/lang/String;": "data"
+    },
+    "methods": {}
+  },
+  "t8": {
+    "fields": {
+      "b:Ljava/lang/String;": "name",
+      "u:I": "color",
+      "s:Ljava/lang/String;": "server",
+      "y:Z": "isTemporary"
+    },
+    "methods": {
+      "i()I": "getColor",
+      "v()Z": "isTemporary"
+    }
+  },
+  "net/Y": {
+    "fields": {
+      "L:Z": "enableGrass",
+      "h:Z": "enableMycelium",
+      "X:Z": "enablePodzol",
+      "f:Z": "enableGrassSnow",
+      "T:Z": "enableMyceliumSnow",
+      "g:Z": "enablePodzolSnow",
+      "t:Z": "enableMultiLayerGrass",
+      "u:Z": "texturesLoaded",
+      "P:Z": "modelsBuilt",
+      "J:Ljava/lang/String;": "GRASS_TOP_TEXTURE",
+      "j:Ljava/lang/String;": "GRASS_SIDE_TEXTURE",
+      "O:Ljava/lang/String;": "MYCELIUM_TOP_TEXTURE",
+      "w:Ljava/lang/String;": "PODZOL_TOP_TEXTURE",
+      "D:Ljava/lang/String;": "SNOW_TEXTURE"
+    },
+    "methods": {
+      "T()V": "buildModels",
+      "Q(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "getFaceQuads",
+      "O(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "getMyceliumFaceQuads",
+      "b(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "getPodzolFaceQuads",
+      "j(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "getGrassFaceQuads"
+    }
+  },
+  "net/UG": {
+    "fields": {},
+    "methods": {
+      "H()V": "reloadSnowLayerModel"
+    }
+  },
+  "net/Ue": {
+    "fields": {},
+    "methods": {
+      "v()Z": "isUsingDefaultColor",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColorAtPos"
+    }
+  },
+  "net/Up": {
+    "fields": {
+      "Q:I": "blockId",
+      "a:Ljava/lang/String;": "BLOCK_PREFIX"
+    },
+    "methods": {
+      "q()I": "getBlockId"
+    }
+  },
+  "net/UY": {
+    "fields": {
+      "d:Z": "isLoadDelayed"
+    },
+    "methods": {
+      "A(II)I": "getAliasedBlockId",
+      "M()V": "processDelayedLoad",
+      "F(Ljava/util/List;)V": "loadFromResourceDomains",
+      "U(Ljava/io/InputStream;Ljava/lang/String;Ljava/util/List;)V": "loadFromStream",
+      "a(Ljava/util/List;Lnet/Up;)V": "addAlias",
+      "R()V": "reset"
+    }
+  },
+  "net/G4": {
+    "fields": {},
+    "methods": {
+      "v()Z": "isUsingDefaultColor",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColorAtPos"
+    }
+  },
+  "net/k6": {
+    "fields": {},
+    "methods": {
+      "v()Z": "isUsingDefaultColor",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "getColorAtPos"
+    }
+  },
+  "net/ke": {
+    "fields": {},
+    "methods": {
+      "E()I": "getYOffset",
+      "H()I": "getZOffset",
+      "n()I": "getXOffset",
+      "g()Z": "isDiagonal"
+    }
+  },
+  "net/T3": {
+    "fields": {
+      "x:Ljava/util/List;": "bakedQuads",
+      "g:Ljava/util/List;": "blockStates",
+      "C:Ljava/util/List;": "singleQuadList"
+    },
+    "methods": {
+      "r()I": "size",
+      "c(Lnet/minecraft/client/renderer/block/model/m;Lnet/minecraft/block/state/j;)V": "add",
+      "h()V": "clear"
+    }
+  },
+  "net/T5": {
+    "fields": {
+      "I:Z": "multipass",
+      "p:I": "SIDE_NONE",
+      "J:I": "Y_NEG_DOWN",
+      "N:I": "Y_POS_UP",
+      "T:I": "Z_NEG_NORTH",
+      "U:I": "Z_POS_SOUTH",
+      "s:I": "X_NEG_WEST",
+      "u:I": "X_POS_EAST",
+      "y:I": "Y_AXIS",
+      "P:I": "Z_AXIS",
+      "g:I": "X_AXIS"
+    },
+    "methods": {
+      "S([IILnet/minecraft/client/renderer/texture/L;Lnet/minecraft/client/renderer/texture/L;)V": "fixVertex",
+      "N(II)I": "fixSideByAxis",
+      "r(II)I": "getWoodAxis",
+      "S(II)I": "getQuartzAxis",
+      "f(Lnet/c;Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;IILnet/minecraft/client/renderer/texture/L;ILnet/U7;)I": "getCtmIndex",
+      "c(II[Z)V": "swapFlags",
+      "K(Lnet/minecraft/client/renderer/texture/R;Lnet/minecraft/client/resources/J;)V": "updateIcons",
+      "d([[Lnet/c;)Ljava/util/List;": "makePropertyList",
+      "x()Z": "detectMultipass",
+      "P(Lnet/c;Ljava/util/List;)V": "addToTileList",
+      "e(Lnet/c;Ljava/util/List;)V": "addToBlockList",
+      "p(Lnet/c;Ljava/util/List;I)V": "addToList"
+    }
+  },
+  "net/Tv": {
+    "fields": {
+      "l:D": "yDelta",
+      "k:D": "zDelta",
+      "g:I": "startX",
+      "T:I": "endX",
+      "M:D": "minY",
+      "u:D": "maxY",
+      "h:D": "minZ",
+      "G:D": "maxZ",
+      "W:I": "currentX",
+      "t:D": "currentY",
+      "L:D": "currentZ",
+      "Y:Z": "hasMore"
+    },
+    "methods": {
+      "s()V": "advance"
+    }
+  },
+  "net/U7": {
+    "fields": {
+      "b:I": "blockId",
+      "W:I": "metadata",
+      "k:I": "breakingAnimation",
+      "l:I": "smartLeavesState",
+      "R:Ljava/util/List;": "quadList",
+      "u:Ljava/util/List;": "quadArrayBuffer",
+      "r:Z": "hasExtraLayerQuads",
+      "V:I": "STATE_UNSET",
+      "A:I": "STATE_FALSE",
+      "Z:I": "STATE_TRUE"
+    },
+    "methods": {
+      "q(Ljava/util/List;)Z": "hasBreakingQuads",
+      "s()Z": "isSmartLeaves",
+      "m(Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;)V": "reset",
+      "V(Z)V": "setHasExtraLayerQuads",
+      "A()I": "getBlockId",
+      "U()Z": "hasExtraLayerQuads",
+      "U()I": "getBlockMetadata",
+      "W([Lnet/minecraft/client/renderer/block/model/m;)Ljava/util/List;": "toQuadList",
+      "H()Ljava/util/List;": "getQuadList",
+      "C()Z": "isBreaking"
+    }
+  }
+}

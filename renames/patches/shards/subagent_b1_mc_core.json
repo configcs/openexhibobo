@@ -1,0 +1,204 @@
+{
+ "net/minecraft/item/aM": {
+  "mapped": "net/minecraft/item/ItemStack",
+  "unmapped_fields": [],
+  "unmapped_methods": [
+   "D()Lnet/minecraft/item/f;",
+   "d()I",
+   "p()Z",
+   "G()Z",
+   "s()I",
+   "u()I",
+   "c(I)V",
+   "q()Z",
+   "p(Lnet/minecraft/item/f;)V"
+  ]
+ },
+ "net/minecraft/util/Qy": {
+  "mapped": "net/minecraft/util/MathHelper",
+  "unmapped_fields": [
+   "J:I",
+   "W:I",
+   "Z:I",
+   "X:I",
+   "L:F",
+   "Q:F",
+   "h:F",
+   "l:F",
+   "v:F",
+   "K:[F",
+   "A:Z",
+   "q:[F",
+   "t:D",
+   "O:[D",
+   "e:[Ljava/lang/Long;"
+  ],
+  "unmapped_methods": [
+   "S(F)F",
+   "L(F)I",
+   "d(D)I",
+   "j(D)I",
+   "j(F)I",
+   "F(D)I",
+   "L(DDD)D",
+   "k(DDD)D",
+   "P(FFF)I",
+   "e(III)I",
+   "e(II)I",
+   "B(D)D",
+   "A(DDD)D",
+   "c(D)D"
+  ]
+ },
+ "net/minecraft/util/h": {
+  "mapped": "net/minecraft/util/BlockPos",
+  "unmapped_fields": [],
+  "unmapped_methods": [
+   "j(Lnet/minecraft/util/s;)Lnet/minecraft/util/h;",
+   "a(Lnet/minecraft/util/s;)Lnet/minecraft/util/h;",
+   "a()Lnet/minecraft/util/h;",
+   "r(I)Lnet/minecraft/util/h;",
+   "d()Lnet/minecraft/util/h;",
+   "K(I)Lnet/minecraft/util/h;",
+   "r()Lnet/minecraft/util/h;",
+   "J(I)Lnet/minecraft/util/h;",
+   "C()Lnet/minecraft/util/h;",
+   "d(I)Lnet/minecraft/util/h;",
+   "i()Lnet/minecraft/util/h;",
+   "a(I)Lnet/minecraft/util/h;",
+   "D()Lnet/minecraft/util/h;",
+   "P(I)Lnet/minecraft/util/h;",
+   "z(Lnet/minecraft/util/s;)Lnet/minecraft/util/h;",
+   "E(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)Ljava/lang/Iterable;",
+   "U(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)Ljava/lang/Iterable;"
+  ]
+ },
+ "net/minecraft/potion/u": {
+  "mapped": "net/minecraft/potion/PotionEffect",
+  "unmapped_fields": [
+   "E:Z",
+   "o:Z"
+  ],
+  "unmapped_methods": [
+   "j()I",
+   "E(Z)V",
+   "j(Z)V",
+   "w()Z"
+  ]
+ },
+ "net/minecraft/entity/player/s": {
+  "mapped": "net/minecraft/entity/player/EntityPlayer",
+  "unmapped_fields": [
+   "e_:I",
+   "el:Z",
+   "ew:I",
+   "eO:I",
+   "ev:I",
+   "ej:I",
+   "eU:F",
+   "eP:F",
+   "eq:I",
+   "ep:I",
+   "eR:I",
+   "eh:Z",
+   "eT:I",
+   "eV:I",
+   "eb:D",
+   "eo:D",
+   "eY:D",
+   "er:D",
+   "ed:D",
+   "eu:D",
+   "eJ:F",
+   "ef:F",
+   "ee:F",
+   "eH:F"
+  ],
+  "unmapped_methods": [
+   "y(Lnet/minecraft/entity/t;)Ljava/util/Collection;",
+   "b(Lnet/minecraft/block/x;)F",
+   "s()Lnet/minecraft/item/aM;",
+   "i(D)D",
+   "r(Lnet/minecraft/entity/t;)V",
+   "f(Lnet/minecraft/entity/t;)V",
+   "k()V",
+   "Y(Lnet/minecraft/util/QW;)V",
+   "f()Z",
+   "G()Z",
+   "I(Lnet/minecraft/stats/Y;)V",
+   "U()Z",
+   "Q()Z",
+   "s()Z",
+   "G(F)F",
+   "u()Z"
+  ]
+ },
+ "net/minecraft/entity/t": {
+  "mapped": "net/minecraft/entity/Entity",
+  "unmapped_fields": [
+   "M:Z",
+   "J:F",
+   "k:F",
+   "B:Z",
+   "S:Z",
+   "w:Z",
+   "h:F",
+   "ff:F",
+   "fl:F",
+   "l:I",
+   "F:D",
+   "N:D",
+   "j:I",
+   "fO:Ljava/util/Optional;",
+   "ib:[Ljava/lang/Integer;"
+  ],
+  "unmapped_methods": [
+   "G()I",
+   "b()F",
+   "h(Lnet/minecraft/util/T;)Z",
+   "s()Lnet/minecraft/util/h;",
+   "O(F)Lnet/minecraft/util/h;",
+   "N()Z",
+   "b(Z)V",
+   "A(FFF)V",
+   "e(Lnet/minecraft/entity/t;)F",
+   "m(DDD)D",
+   "w(Lnet/minecraft/util/h;)D",
+   "C(Lnet/minecraft/util/h;)D",
+   "e(Lnet/minecraft/nbt/B;)Z",
+   "h()V",
+   "h(Z)V",
+   "w()Lnet/minecraft/util/T;",
+   "G()Ljava/util/UUID;",
+   "k(Z)V",
+   "d()Z",
+   "s()Z",
+   "z()Lnet/minecraft/util/T;",
+   "z()Z",
+   "Q(Lnet/minecraft/entity/t;)Z"
+  ]
+ },
+ "net/minecraft/client/multiplayer/T": {
+  "mapped": "net/minecraft/client/multiplayer/PlayerControllerMP",
+  "unmapped_fields": [
+   "d:[Ljava/lang/Integer;"
+  ],
+  "unmapped_methods": [
+   "A(LGv;)V",
+   "v()Z",
+   "k()Z",
+   "k(Lnet/minecraft/util/h;Lnet/minecraft/util/QW;)Z",
+   "Q(Lnet/minecraft/client/entity/a;Lnet/minecraft/client/multiplayer/R;Lnet/minecraft/item/aM;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/T;)Z",
+   "C(Lnet/minecraft/client/entity/a;Lnet/minecraft/client/multiplayer/R;Lnet/minecraft/item/aM;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/T;Lnet/minecraft/util/m;)Z",
+   "H(Lnet/minecraft/entity/player/s;Lnet/minecraft/world/e;Lnet/minecraft/item/aM;)Z",
+   "Q(Lnet/minecraft/world/e;Lnet/minecraft/stats/K;)Lnet/minecraft/client/entity/a;",
+   "h(Lnet/minecraft/entity/t;)V",
+   "C(IIIILnet/minecraft/entity/player/s;)Lnet/minecraft/item/aM;",
+   "a()Z",
+   "M()Z",
+   "L()Z",
+   "D()Z",
+   "J()Z"
+  ]
+ }
+}

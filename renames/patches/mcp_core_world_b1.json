@@ -1,0 +1,197 @@
+{
+  "net/minecraft/item/aM": {
+    "fields": {},
+    "methods": {
+      "D()Lnet/minecraft/item/f;": "getItem",
+      "d()I": "getMaxStackSize",
+      "p()Z": "isStackable",
+      "G()Z": "isItemDamaged",
+      "s()I": "getItemDamage",
+      "u()I": "getMetadata",
+      "c(I)V": "setItemDamage",
+      "q()Z": "canEditBlocks",
+      "p(Lnet/minecraft/item/f;)V": "setItem"
+    }
+  },
+  "net/minecraft/util/Qy": {
+    "fields": {
+      "J:I": "SIN_BITS",
+      "W:I": "SIN_MASK",
+      "Z:I": "SIN_COUNT",
+      "X:I": "SIN_COUNT_QUARTER",
+      "L:F": "PI",
+      "Q:F": "PI2",
+      "h:F": "HALF_PI",
+      "l:F": "RAD_TO_INDEX",
+      "v:F": "DEG_TO_RAD",
+      "K:[F": "FAST_SIN_TABLE",
+      "A:Z": "fastMath",
+      "q:[F": "SIN_TABLE",
+      "t:D": "ASIN_MAGIC",
+      "O:[D": "ASIN_TABLE",
+      "e:[Ljava/lang/Long;": "LONG_CACHE"
+    },
+    "methods": {
+      "S(F)F": "sin",
+      "L(F)I": "floorFloat",
+      "d(D)I": "floorDouble",
+      "j(D)I": "absFloor",
+      "j(F)I": "ceilFloat",
+      "F(D)I": "ceilDouble",
+      "L(DDD)D": "clampDouble",
+      "k(DDD)D": "denormalizeClamp",
+      "P(FFF)I": "rgbFloatToInt",
+      "e(III)I": "packRgb",
+      "e(II)I": "multiplyRgb",
+      "B(D)D": "frac",
+      "A(DDD)D": "inverseLerp",
+      "c(D)D": "fastInverseSqrt"
+    }
+  },
+  "net/minecraft/util/h": {
+    "fields": {},
+    "methods": {
+      "j(Lnet/minecraft/util/s;)Lnet/minecraft/util/h;": "add",
+      "a(Lnet/minecraft/util/s;)Lnet/minecraft/util/h;": "subtract",
+      "a()Lnet/minecraft/util/h;": "up",
+      "r(I)Lnet/minecraft/util/h;": "up",
+      "d()Lnet/minecraft/util/h;": "down",
+      "K(I)Lnet/minecraft/util/h;": "down",
+      "r()Lnet/minecraft/util/h;": "north",
+      "J(I)Lnet/minecraft/util/h;": "north",
+      "C()Lnet/minecraft/util/h;": "south",
+      "d(I)Lnet/minecraft/util/h;": "south",
+      "i()Lnet/minecraft/util/h;": "west",
+      "a(I)Lnet/minecraft/util/h;": "west",
+      "D()Lnet/minecraft/util/h;": "east",
+      "P(I)Lnet/minecraft/util/h;": "east",
+      "z(Lnet/minecraft/util/s;)Lnet/minecraft/util/h;": "cross",
+      "E(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)Ljava/lang/Iterable;": "getAllInBox",
+      "U(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)Ljava/lang/Iterable;": "getAllInBoxMutable"
+    }
+  },
+  "net/minecraft/potion/u": {
+    "fields": {
+      "E:Z": "isSplashPotion",
+      "o:Z": "isPotionDurationMax"
+    },
+    "methods": {
+      "j()I": "getPotionID",
+      "E(Z)V": "setSplashPotion",
+      "j(Z)V": "setPotionDurationMax",
+      "w()Z": "getIsPotionDurationMax"
+    }
+  },
+  "net/minecraft/client/multiplayer/T": {
+    "fields": {
+      "d:[Ljava/lang/Integer;": "UNUSED_INTEGER_ARRAY"
+    },
+    "methods": {
+      "A(LGv;)V": "sendSequencedPacket",
+      "v()Z": "isSpectator",
+      "k()Z": "shouldDrawHUD",
+      "k(Lnet/minecraft/util/h;Lnet/minecraft/util/QW;)Z": "clickBlock",
+      "Q(Lnet/minecraft/client/entity/a;Lnet/minecraft/client/multiplayer/R;Lnet/minecraft/item/aM;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/T;)Z": "processRightClickBlockMainHand",
+      "C(Lnet/minecraft/client/entity/a;Lnet/minecraft/client/multiplayer/R;Lnet/minecraft/item/aM;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/T;Lnet/minecraft/util/m;)Z": "processRightClickBlock",
+      "H(Lnet/minecraft/entity/player/s;Lnet/minecraft/world/e;Lnet/minecraft/item/aM;)Z": "sendUseItemWithEvent",
+      "Q(Lnet/minecraft/world/e;Lnet/minecraft/stats/K;)Lnet/minecraft/client/entity/a;": "createPlayer",
+      "h(Lnet/minecraft/entity/t;)V": "attackEntityWithEvent",
+      "C(IIIILnet/minecraft/entity/player/s;)Lnet/minecraft/item/aM;": "windowClick",
+      "a()Z": "isSurvivalOrAdventure",
+      "M()Z": "isCreativeMode",
+      "L()Z": "isInCreativeMode",
+      "D()Z": "isSpectatorMode",
+      "J()Z": "isHittingBlockNow"
+    }
+  },
+  "net/minecraft/entity/player/s": {
+    "fields": {
+      "e_:I": "suspicionScore",
+      "el:Z": "antiCheatFlagged",
+      "ew:I": "antiCheatCounter",
+      "eO:I": "lastBlinkTick",
+      "ev:I": "lastCleanerDetectTick",
+      "ej:I": "antiCheatState",
+      "eU:F": "lastMoveYaw",
+      "eP:F": "takeoffYaw",
+      "eq:I": "lastJumpTick",
+      "ep:I": "speedViolationScore",
+      "eR:I": "violationCooldown",
+      "eh:Z": "antiCheatPending",
+      "eT:I": "antiCheatTick",
+      "eV:I": "ticksOnGround",
+      "eb:D": "prevChasingPosX",
+      "eo:D": "prevChasingPosY",
+      "eY:D": "prevChasingPosZ",
+      "er:D": "chasingPosX",
+      "ed:D": "chasingPosY",
+      "eu:D": "chasingPosZ",
+      "eJ:F": "renderOffsetX",
+      "ef:F": "renderOffsetY",
+      "ee:F": "renderOffsetZ",
+      "eH:F": "speedOnGround"
+    },
+    "methods": {
+      "y(Lnet/minecraft/entity/t;)Ljava/util/Collection;": "getTeamColorObjectives",
+      "b(Lnet/minecraft/block/x;)F": "getToolDigEfficiency",
+      "s()Lnet/minecraft/item/aM;": "getCurrentEquippedItem",
+      "i(D)D": "adjustAttackVelocity",
+      "r(Lnet/minecraft/entity/t;)V": "onCriticalHit",
+      "f(Lnet/minecraft/entity/t;)V": "onEnchantmentCritical",
+      "k()V": "respawnPlayer",
+      "Y(Lnet/minecraft/util/QW;)V": "setRenderOffsetForSleeping",
+      "f()Z": "isInBed",
+      "G()Z": "isSpawnForced",
+      "I(Lnet/minecraft/stats/Y;)V": "resetStat",
+      "U()Z": "shouldHeal",
+      "Q()Z": "isPlayer",
+      "s()Z": "getAlwaysRenderNameTagForRender",
+      "G(F)F": "computeMovementYawRadians",
+      "u()Z": "isTargetOrFriend"
+    }
+  },
+  "net/minecraft/entity/t": {
+    "fields": {
+      "M:Z": "preventEntitySpawning",
+      "J:F": "thirdPersonYaw",
+      "k:F": "thirdPersonPitch",
+      "B:Z": "isCollidedHorizontally",
+      "S:Z": "isCollidedVertically",
+      "w:Z": "isCollided",
+      "h:F": "prevDistanceWalkedModified",
+      "ff:F": "distanceWalkedOnStepModified",
+      "fl:F": "stepHeight",
+      "l:I": "hurtResistantTime",
+      "F:D": "entityRiderPitchDelta",
+      "N:D": "entityRiderYawDelta",
+      "j:I": "portalCounter",
+      "fO:Ljava/util/Optional;": "mainSupportingBlockPos",
+      "ib:[Ljava/lang/Integer;": "UNUSED_INTEGER_ARRAY"
+    },
+    "methods": {
+      "G()I": "getEntityId",
+      "b()F": "getBlockSpeedFactor",
+      "h(Lnet/minecraft/util/T;)Z": "isInputAlignedWith",
+      "s()Lnet/minecraft/util/h;": "getOnPos",
+      "O(F)Lnet/minecraft/util/h;": "getOnPos",
+      "N()Z": "isSilent",
+      "b(Z)V": "setSilent",
+      "A(FFF)V": "moveFlying",
+      "e(Lnet/minecraft/entity/t;)F": "getHorizontalDistanceToEntity",
+      "m(DDD)D": "getDistanceSq",
+      "w(Lnet/minecraft/util/h;)D": "getDistanceSq",
+      "C(Lnet/minecraft/util/h;)D": "getDistanceSqToCenter",
+      "e(Lnet/minecraft/nbt/B;)Z": "writeMountToNBT",
+      "h()V": "onChunkLoad",
+      "h(Z)V": "setSneaking",
+      "w()Lnet/minecraft/util/T;": "getLastPortalVec",
+      "G()Ljava/util/UUID;": "getUniqueID",
+      "k(Z)V": "setCustomNameVisible",
+      "d()Z": "getAlwaysRenderNameTag",
+      "s()Z": "getAlwaysRenderNameTagForRender",
+      "z()Lnet/minecraft/util/T;": "getPositionVec",
+      "z()Z": "isImmuneToExplosions",
+      "Q(Lnet/minecraft/entity/t;)Z": "isNonLocalPlayer"
+    }
+  }
+}

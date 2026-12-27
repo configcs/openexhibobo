@@ -1,0 +1,409 @@
+{
+  "_y": {
+    "fields": {},
+    "methods": {
+      "b()V": "loadAltFiles",
+      "F()V": "saveAltFiles"
+    }
+  },
+  "Gi": {
+    "fields": {
+      "H:Ljava/lang/String;": "statusText"
+    },
+    "methods": {
+      "J(LGi;Ljava/lang/String;)V": "setStatus",
+      "e(Ljava/lang/String;)Z": "isAccountValid",
+      "C(Ljava/lang/String;Z)Z": "isAccountValid"
+    }
+  },
+  "G3": {
+    "fields": {
+      "n:Ljava/lang/String;": "statusText"
+    },
+    "methods": {
+      "R(Ljava/lang/String;)Z": "isAccountValid"
+    }
+  },
+  "Gd": {
+    "fields": {
+      "x:I": "scrollOffset",
+      "t:Ljava/lang/String;": "statusText",
+      "z:Z": "draggingScrollbar"
+    },
+    "methods": {
+      "w()Ljava/util/List;": "getFilteredAlts",
+      "M(FFFF)V": "applyScissor"
+    }
+  },
+  "Gr": {
+    "fields": {
+      "H:Ljava/lang/String;": "statusText"
+    },
+    "methods": {}
+  },
+  "GF": {
+    "fields": {},
+    "methods": {
+      "k()V": "grabMouse",
+      "Y()V": "releaseMouse",
+      "M()V": "processMouseInput",
+      "V(II)V": "renderClickGui",
+      "q()Z": "isOpen"
+    }
+  },
+  "qF": {
+    "fields": {
+      "tM:I": "selectedSettingIndex",
+      "D:I": "selectedCategoryIndex",
+      "tK:I": "selectedModuleIndex",
+      "ty:I": "categoryAngle",
+      "tC:I": "settingsAngle",
+      "v:I": "moduleAngle",
+      "tL:I": "targetCategoryAngle",
+      "tB:I": "targetSettingsAngle",
+      "tG:I": "targetModuleAngle",
+      "tk:I": "categoryOffset",
+      "tR:I": "targetCategoryOffset",
+      "tP:I": "moduleTargetOffset",
+      "E:I": "moduleOffset",
+      "tA:I": "hiddenPanelTargetOffset",
+      "te:I": "hiddenPanelOffset",
+      "t1:I": "settingTargetOffset",
+      "t6:I": "settingOffset",
+      "tt:Z": "moduleListOpen",
+      "t3:Z": "settingsOpen",
+      "tJ:Z": "editingSlider",
+      "m:I": "panelX",
+      "t9:I": "panelTargetX",
+      "t5:Z": "menuOpen",
+      "hb:J": "AUTO_CLOSE_TIMEOUT_MS"
+    },
+    "methods": {
+      "X()V": "resetState",
+      "f()V": "updateAnimations",
+      "F(IF)I": "computeAlpha"
+    }
+  },
+  "GS": {
+    "fields": {
+      "n:F": "PANEL_SPACING",
+      "b:Z": "awaitingKeybind"
+    },
+    "methods": {
+      "t()V": "savePanelState",
+      "d()V": "loadPanelState",
+      "a()Z": "isAwaitingKeybind",
+      "h(Z)V": "setAwaitingKeybind",
+      "c()V": "resetInstance"
+    }
+  },
+  "GI": {
+    "fields": {},
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "Gt": {
+    "fields": {
+      "N:D": "LABEL_GAP",
+      "X:D": "VALUE_PADDING"
+    },
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "GP": {
+    "fields": {},
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "A": {
+    "fields": {
+      "B:F": "defaultX",
+      "I:F": "defaultY",
+      "e:F": "offsetX",
+      "h:F": "offsetY",
+      "S:F": "dragAnchorX",
+      "P:F": "dragAnchorY",
+      "F:F": "panelWidth",
+      "R:F": "panelHeight",
+      "k:F": "resizeAnchorX",
+      "A:F": "resizeAnchorY",
+      "j:Z": "dragging",
+      "g:Z": "resizing",
+      "b:J": "CLOSE_COOLDOWN_MS"
+    },
+    "methods": {
+      "R(I)V": "keyPressed",
+      "T(FFI)V": "mouseClicked",
+      "j(FF)V": "render",
+      "r(FFI)V": "mouseReleased",
+      "X(FFFF)V": "applyScissor"
+    }
+  },
+  "GM": {
+    "fields": {
+      "t:Ljava/lang/String;": "statusText",
+      "o:J": "ALT_LIFETIME_HOURS"
+    },
+    "methods": {}
+  },
+  "ep": {
+    "fields": {
+      "I:Ljava/lang/String;": "apiBaseUrl",
+      "c:Ljava/lang/String;": "apiKey"
+    },
+    "methods": {
+      "K()Ljava/lang/String;": "generateAlt",
+      "L()Z": "fetchProfile"
+    }
+  },
+  "yw": {
+    "fields": {
+      "u:Ljava/lang/String;": "licenseUrl",
+      "o:Ljava/lang/String;": "generateUrl",
+      "c:Ljava/lang/String;": "apiKey"
+    },
+    "methods": {
+      "o(Ljava/lang/String;)Z": "login"
+    }
+  },
+  "_t": {
+    "fields": {
+      "b:J": "NOTIFICATION_DURATION_MS"
+    },
+    "methods": {
+      "d()Z": "toggleServer",
+      "q()Z": "isMojangServer",
+      "g(Ljava/lang/String;Ljava/lang/String;)V": "applyServer"
+    }
+  },
+  "U3": {
+    "fields": {
+      "k:Z": "trustAllEnabled"
+    },
+    "methods": {
+      "c()Z": "restoreDefaultSsl",
+      "J()V": "enableTrustAll",
+      "I()V": "installTrustAllSocketFactory",
+      "v()V": "installAlteningHostnameVerifier"
+    }
+  },
+  "rg": {
+    "fields": {
+      "r:Z": "running",
+      "d:I": "generatedCount"
+    },
+    "methods": {
+      "U()V": "stopGenerating",
+      "z()Z": "isRunning"
+    }
+  },
+  "GQ": {
+    "fields": {
+      "C:I": "scrollOffset",
+      "F:Z": "draggingScrollbar",
+      "T:Z": "transitionInitialized",
+      "y:Z": "reachedBottom",
+      "q:Z": "firstDraw"
+    },
+    "methods": {
+      "N(FFFF)V": "applyScissor"
+    }
+  },
+  "GL": {
+    "fields": {
+      "z:I": "xSize",
+      "b:I": "ySize",
+      "W:I": "guiLeft",
+      "s:I": "guiTop",
+      "o:Z": "nonceCopied",
+      "R:I": "touchUpX",
+      "K:I": "touchUpY",
+      "y:J": "returningStackTime",
+      "V:Ljava/util/Set;": "dragSplittingSlots",
+      "w:Z": "dragSplitting",
+      "H:I": "dragSplittingLimit",
+      "c:I": "dragSplittingRemnant",
+      "t:J": "NOTIFICATION_DURATION_MS"
+    },
+    "methods": {
+      "F(FII)V": "drawGuiContainerBackgroundLayer",
+      "z(II)V": "drawGuiContainerForegroundLayer",
+      "k(Lnet/minecraft/item/aM;IILjava/lang/String;)V": "drawItemStack",
+      "c()V": "updateDragSplitting"
+    }
+  },
+  "Gj": {
+    "fields": {
+      "J:Ljava/lang/String;": "stateName"
+    },
+    "methods": {}
+  },
+  "G8": {
+    "fields": {
+      "Y:I": "panoramaTimer"
+    },
+    "methods": {
+      "t(IIF)V": "drawPanoramaCube",
+      "i(II)V": "drawOverlay",
+      "x(IIF)V": "renderPanorama",
+      "t()V": "onFrameUpdate",
+      "i(F)V": "renderFramebufferBlur"
+    }
+  },
+  "Gz": {
+    "fields": {
+      "t:Z": "fadeIn",
+      "W:Z": "initialized",
+      "s:Z": "firstDraw",
+      "w:Ljava/lang/String;": "storedPassword",
+      "c:J": "SUCCESS_DELAY_MS"
+    },
+    "methods": {
+      "y(Ljava/lang/String;)Ljava/lang/String;": "encrypt",
+      "B(Z)V": "setInvalidCredentials",
+      "r()V": "onFrameUpdate",
+      "b()V": "setInvalidHwid",
+      "H(D)V": "setProgress",
+      "n()V": "setLoginError",
+      "K(Ljava/lang/String;)Ljava/lang/String;": "decrypt",
+      "b()Z": "canStartLogin"
+    }
+  },
+  "UV": {
+    "fields": {
+      "hE:Z": "fadingOut",
+      "h1:F": "cubeRotation",
+      "hp:Z": "isBirthday",
+      "h9:Z": "musicStarted",
+      "hn:I": "spinTicks",
+      "he:I": "unusedTickCount",
+      "hx:I": "unusedFrameCount",
+      "hm:F": "hue",
+      "ib:J": "AUTH_TOKEN"
+    },
+    "methods": {
+      "J(DDFFDDFF)V": "drawScaledTexture"
+    }
+  },
+  "GO": {
+    "fields": {
+      "C:F": "splashTextScale",
+      "b:Ljava/lang/String;": "splashText",
+      "c:Z": "unusedFlag",
+      "g:Ljava/lang/Object;": "threadLock",
+      "H:Ljava/lang/String;": "openGlWarning1",
+      "Z:Ljava/lang/String;": "openGlWarning2",
+      "s:Ljava/lang/String;": "openGlWarningLink",
+      "T:Ljava/lang/String;": "DEFAULT_WARNING_LINK_TEXT",
+      "t:I": "openGlWarning2Width",
+      "r:I": "openGlWarning1Width",
+      "n:I": "warningBoxLeft",
+      "Q:I": "warningBoxTop",
+      "V:I": "warningBoxRight",
+      "y:I": "warningBoxBottom",
+      "w:J": "WARNING_BOX_COLOR",
+      "bb:J": "SPLASH_PERIOD_MS"
+    },
+    "methods": {
+      "b()V": "loadSplashText",
+      "X(II)V": "addSingleplayerMultiplayerButtons",
+      "A()V": "openRealms"
+    }
+  },
+  "H": {
+    "fields": {
+      "h:F": "CATEGORY_CONTENT_OFFSET_X",
+      "x:F": "CATEGORY_CONTENT_OFFSET_Y",
+      "X:F": "MODULE_COLUMN_SPACING",
+      "L:I": "MAGIC_VALUE",
+      "l:F": "DROPDOWN_LIST_OFFSET",
+      "f:F": "FIRST_CATEGORY_OFFSET_Y",
+      "W:F": "CLIP_AREA_HEIGHT",
+      "D:F": "CATEGORY_PANEL_MARGIN",
+      "d:F": "CLIP_AREA_BOTTOM_OFFSET",
+      "G:F": "CONTENT_VIEW_HEIGHT",
+      "v:F": "SCROLL_THRESHOLD_HEIGHT",
+      "w:F": "SCROLL_STEP",
+      "y:F": "SCROLLBAR_MIN_THUMB",
+      "E:F": "SCROLLBAR_X_OFFSET",
+      "H:F": "CONTEXT_MENU_ITEM_HEIGHT",
+      "Z:F": "CATEGORY_BUTTON_SIZE",
+      "z:F": "NO_SETTINGS_WRAP_WIDTH"
+    },
+    "methods": {
+      "t(L_m;I)V": "onModuleButtonKeyPress",
+      "x(Lrp;III)V": "onStringSettingFieldMouseClicked",
+      "Q(Lru;Lb;FF)V": "renderToggleOption",
+      "Q(LGV;II)V": "renderMainPanel",
+      "F(Lb;IIILk;)V": "onOptionPanelMouseClicked",
+      "q(LGV;III)V": "onMainPanelMouseClicked",
+      "h(LrI;FF)V": "renderGuiSlider",
+      "S(Lrp;I)V": "onStringSettingFieldKeyPress",
+      "v(LrK;FF)V": "initPanelEntry",
+      "J(L_m;FFLk;)V": "renderModuleButton",
+      "R(LrK;FFI)V": "onPanelEntryMouseClicked",
+      "d(L_z;IIILk;)V": "onDropdownBoxMouseClicked",
+      "k(LeX;FF)V": "renderColorModeButton",
+      "W(Lk;LyN;FF)V": "initCategoryPanel",
+      "v(LrJ;FFI)V": "onWindowActionMenuMouseClicked",
+      "q(LrV;FF)V": "renderColorPresetButton",
+      "G(Ltd;FFLk;)V": "renderSettingItem",
+      "B(L_m;Lk;)V": "initModuleButton",
+      "M(LyN;III)V": "onCategoryButtonMouseReleased",
+      "R(L_m;IIILk;)V": "onModuleButtonMouseClicked",
+      "w(Lrp;FF)V": "renderStringSettingField",
+      "c(LrK;FF)V": "renderPanelEntry",
+      "w(Lru;Lb;III)V": "onToggleOptionMouseClicked",
+      "A(LGV;I)V": "onMainPanelKeyPress",
+      "M(LGV;III)V": "onMainPanelMouseReleased",
+      "v(LrK;FFI)V": "onPanelEntryMouseReleased",
+      "e(LrI;III)V": "onGuiSliderMouseReleased",
+      "O(LrJ;FF)V": "renderWindowActionMenu",
+      "p(LtL;IIILk;)V": "onSliderSettingMouseClicked",
+      "T(LyN;LGV;)V": "initCategoryButton",
+      "v(LGV;FF)V": "initMainPanel",
+      "g(L_z;FFLk;)V": "renderDropdownBox",
+      "T(LyN;FF)V": "renderCategoryButton",
+      "Z(Ltd;IIILk;)V": "onSettingItemMouseClicked",
+      "B(LrV;FF)V": "initColorPresetButton",
+      "K(LrI;FF)V": "initGuiSlider",
+      "l(LyN;LGV;III)V": "onCategoryButtonMouseClicked",
+      "i(Lk;FF)V": "renderCategoryPanel",
+      "g(LyK;FFLGV;)V": "renderPanelItem",
+      "O(LtL;FFLk;)V": "renderSliderSetting",
+      "Y(LtL;Lk;)V": "initSliderSetting",
+      "k(Lk;III)V": "onCategoryPanelMouseReleased",
+      "W(Lb;FFLk;)V": "renderOptionPanel",
+      "T(Ltr;L_z;FF)V": "renderDropdownButton",
+      "A(LtL;IIILk;)V": "onSliderSettingMouseReleased",
+      "Y(LyK;FFILGV;)V": "onPanelItemMouseClicked",
+      "T(Lb;FFLk;)V": "initOptionPanel",
+      "q(Ltr;L_z;III)V": "onDropdownButtonMouseClicked",
+      "i(LrI;III)V": "onGuiSliderMouseClicked",
+      "L(Lk;III)V": "onCategoryPanelMouseClicked",
+      "x(L_z;FFLk;)V": "initDropdownBox",
+      "y(DDFFDDFF)V": "drawScaledTexture",
+      "U(Lk;LqU;FF)F": "layoutModuleSettings",
+      "U(Lk;LyN;LU5;)V": "populateCategoryModules",
+      "m(Lk;FLf;)V": "updateScrollbarDrag",
+      "W()Ljava/lang/String;": "getClipboardString",
+      "A(Ljava/lang/String;)V": "setClipboardString",
+      "k(Lk;FFF)V": "updateScrollbar"
+    }
+  }
+}

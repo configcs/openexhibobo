@@ -1,0 +1,22 @@
+javac rc=0 stderr=src\main\java\client\network\ViaPacketDecoder.java:27: warning: [removal] checkIncomingPacket() in UserConnection has been deprecated and marked for removal
+      if (!this.userConnection.checkIncomingPacket()) {
+                              ^
+src\main\java\net\minecraft\client\resources\FallbackResourceManager$InputStreamLeakedResourceLogger.java:29: warning: [removal] finalize() in Object has been deprecated and marked for removal
+   public void finalize() throws Throwable {
+               ^
+src\main\java\net\minecraft\client\resources\FallbackResourceManager$InputStreamLeakedResourceLogger.java:34: warning: [removal] finalize() in Object has been deprecated and marked for removal
+      super.finalize();
+           ^
+src\main\java\net\minecraft\client\resources\FileResourcePack.java:82: warning: [removal] finalize() in Object has been deprecated and marked for removal
+   public void finalize() throws Throwable {
+               ^
+src\main\java\net\minecraft\client\resources\FileResourcePack.java:84: warning: [removal] finalize() in Object has been deprecated and marked for removal
+      super.finalize();
+           ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+5 warnings
+
+classfiles=3662

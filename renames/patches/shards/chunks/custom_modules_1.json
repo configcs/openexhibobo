@@ -1,0 +1,617 @@
+{
+ "tz": {
+  "mapped": "client/module/Category",
+  "generic_fields": {
+   "o:I": "value"
+  },
+  "generic_methods": {
+   "z()I": "getValue"
+  }
+ },
+ "h": {
+  "mapped": "client/module/IModule",
+  "generic_fields": {},
+  "generic_methods": {
+   "c()V": "update",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "t()V": "update_7",
+   "D()Z": "isFlag_2"
+  }
+ },
+ "U5": {
+  "mapped": "client/module/LegacyCategory",
+  "generic_fields": {
+   "e:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "qU": {
+  "mapped": "client/module/Module",
+  "generic_fields": {
+   "C:Ljava/lang/String;": "text",
+   "B:Ljava/lang/String;": "text_2",
+   "g:Z": "flag",
+   "U:Z": "flag_2",
+   "w:Z": "flag_3",
+   "L:Z": "flag_4",
+   "M:Z": "flag_5",
+   "u:D": "val",
+   "R:D": "val_2",
+   "H:F": "amount",
+   "a:F": "amount_2",
+   "V:I": "value",
+   "x:I": "value_2",
+   "h:Z": "flag_6",
+   "n:Z": "flag_7"
+  },
+  "generic_methods": {
+   "c()V": "update",
+   "y()Z": "isFlag_3",
+   "Z(Z)V": "setFlag_3",
+   "m(Z)V": "setFlag_2",
+   "X()V": "update_3",
+   "F(Ljava/lang/String;LyO;)Z": "isString",
+   "M()V": "update_4",
+   "b()Z": "isFlag",
+   "J()V": "update_2",
+   "P()V": "update_5",
+   "O()V": "update_6",
+   "O()Ljava/lang/String;": "getString",
+   "f(Z)V": "setFlag",
+   "t()V": "update_7",
+   "b([LyO;)V": "update",
+   "D()Z": "isFlag_2"
+  }
+ },
+ "Um": {
+  "mapped": "client/module/ModuleComparator",
+  "generic_fields": {},
+  "generic_methods": {
+   "Q(LqU;LqU;)I": "computeInt"
+  }
+ },
+ "yt": {
+  "mapped": "client/module/ModuleInfo",
+  "generic_fields": {
+   "d:Ljava/lang/String;": "text",
+   "Z:Ljava/lang/String;": "text_2",
+   "z:I": "value"
+  },
+  "generic_methods": {
+   "W(I)V": "setValue",
+   "t()I": "getValue"
+  }
+ },
+ "Ue": {
+  "mapped": "client/module/Toggleable",
+  "generic_fields": {},
+  "generic_methods": {
+   "J()V": "update_2",
+   "P()V": "update_5"
+  }
+ },
+ "qk": {
+  "mapped": "client/module/combat/AimAssist",
+  "generic_fields": {
+   "BD:Z": "flag",
+   "m:J": "time"
+  },
+  "generic_methods": {
+   "M()V": "update_4",
+   "d()Z": "checkFlag",
+   "W([F)V": "update",
+   "o([F)D": "computeDouble",
+   "r()V": "update"
+  }
+ },
+ "qs": {
+  "mapped": "client/module/combat/AutoBlockIn",
+  "generic_fields": {
+   "S8:Ljava/util/Map;": "map",
+   "Sc:D": "VAL",
+   "E:D": "VAL_2",
+   "SG:D": "VAL_3",
+   "S9:J": "time",
+   "Sl:J": "time_2",
+   "S5:I": "value",
+   "SA:F": "amount",
+   "SE:F": "amount_2",
+   "Su:F": "amount_3",
+   "D:F": "amount_4",
+   "S6:F": "amount_5",
+   "db:J": "TIME",
+   "eb:J": "TIME_2"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "W()I": "getValue",
+   "m()V": "render",
+   "b()I": "getInt",
+   "s()V": "update",
+   "d(Lnet/minecraft/util/T;DLnet/minecraft/util/h;)V": "update",
+   "n(Ljava/util/List;Lnet/minecraft/util/T;D)V": "update",
+   "B()V": "update_2",
+   "y()I": "getInt_2",
+   "c(Lnet/minecraft/util/T;III)D": "computeDouble",
+   "N(F)F": "computeFloat",
+   "I()V": "update_5",
+   "F(DDD)D": "computeDouble",
+   "h()D": "getDouble"
+  }
+ },
+ "qw": {
+  "mapped": "client/module/combat/AutoClicker",
+  "generic_fields": {
+   "uC:Z": "flag",
+   "v:J": "time",
+   "u_:Z": "flag_2",
+   "uv:J": "time_2"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "Q()J": "getLong",
+   "C()J": "getLong_2",
+   "E()Z": "checkFlag",
+   "L()Z": "checkFlag_2"
+  }
+ },
+ "qZ": {
+  "mapped": "client/module/combat/BackTrack",
+  "generic_fields": {
+   "D:D": "VAL",
+   "E:I": "value",
+   "Vk:I": "value_2"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "z()V": "update",
+   "a()V": "update_2",
+   "f()V": "update_5"
+  }
+ },
+ "qY": {
+  "mapped": "client/module/combat/Bypass",
+  "generic_fields": {
+   "D:J": "time",
+   "OF:I": "value",
+   "Ox:J": "time_2",
+   "W:I": "value_2",
+   "Ol:I": "value_3",
+   "E:Z": "flag",
+   "Oa:Z": "flag_2",
+   "v:Z": "flag_3"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "i()Z": "checkFlag",
+   "e()Z": "checkFlag_2",
+   "s()Z": "checkFlag_3",
+   "f()Z": "checkFlag_4",
+   "F()Z": "checkFlag_5",
+   "e()V": "update",
+   "K()V": "update_2",
+   "o()V": "update_5",
+   "S()Z": "checkFlag_6",
+   "W(D)D": "computeDouble",
+   "j()V": "update_6"
+  }
+ },
+ "qa": {
+  "mapped": "client/module/combat/HitSelect",
+  "generic_fields": {
+   "W:Lql;": "mode",
+   "ig:Ljava/util/Map;": "map",
+   "i7:I": "value",
+   "ic:Z": "flag",
+   "iy:Z": "flag_2",
+   "is:I": "value_2",
+   "D:Z": "flag_3",
+   "i4:I": "value_3",
+   "db:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "n(D)I": "computeInt",
+   "B()Z": "checkFlag",
+   "S(LHY;)V": "handleValue",
+   "H(Lnet/minecraft/entity/player/s;I)V": "update",
+   "J(I)V": "update",
+   "k(I)V": "update_2",
+   "Z(LeA;I)I": "computeInt",
+   "x(LeA;I)I": "computeInt_2",
+   "F()Z": "checkFlag_2",
+   "C()Z": "checkFlag_3",
+   "X(Lnet/minecraft/entity/player/s;I)V": "update_2",
+   "v()V": "update",
+   "T(LeA;II)V": "update",
+   "y()V": "update_2",
+   "k()V": "update_5"
+  }
+ },
+ "qq": {
+  "mapped": "client/module/combat/KillAura",
+  "generic_fields": {
+   "QC:Lql;": "mode",
+   "Q4:I": "value",
+   "D:Z": "flag",
+   "Qa:Ljava/util/List;": "list",
+   "Qu:Z": "flag_2",
+   "Q8:Z": "flag_3",
+   "QQ:Z": "flag_4",
+   "Qp:Z": "flag_5",
+   "m:J": "time",
+   "Qz:I": "value_2",
+   "QN:Z": "flag_6",
+   "QO:Z": "flag_7",
+   "QX:Z": "flag_8",
+   "QF:Z": "flag_9",
+   "QI:I": "value_3",
+   "Qk:I": "value_4",
+   "Qj:Z": "flag_10",
+   "W:I": "value_5",
+   "Qh:Z": "flag_11",
+   "Qn:Z": "flag_12",
+   "QM:Z": "flag_13",
+   "QB:Z": "flag_14",
+   "Ql:I": "value_6",
+   "QV:I": "value_7",
+   "QR:I": "value_8",
+   "Qs:I": "value_9"
+  },
+  "generic_methods": {
+   "B()Z": "checkFlag",
+   "i()Z": "checkFlag_2",
+   "o()V": "update",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "e()Z": "checkFlag_3",
+   "p()Z": "checkFlag_4",
+   "l(I)I": "computeInt",
+   "Z()Z": "checkFlag_5",
+   "Q()Ljava/lang/String;": "getString",
+   "g()Z": "checkFlag_6",
+   "s()Z": "checkFlag_7",
+   "S()Z": "checkFlag_8",
+   "L(FF)F": "computeFloat",
+   "I(I)I": "computeInt_2",
+   "C()Z": "checkFlag_9",
+   "E()Z": "checkFlag_10",
+   "q()Z": "checkFlag_11",
+   "R()Z": "checkFlag_12",
+   "X(FF)V": "update",
+   "B(FF)V": "update_2",
+   "p()V": "update_2",
+   "H()J": "getLong",
+   "m()Z": "checkFlag_13",
+   "z()V": "update_5",
+   "L()V": "update_6",
+   "S()V": "update_7",
+   "P()Z": "checkFlag_14",
+   "L()D": "getDouble",
+   "Q()V": "update_8",
+   "B()V": "update_9",
+   "i()I": "getInt",
+   "O()Z": "checkFlag_15"
+  }
+ },
+ "qb": {
+  "mapped": "client/module/combat/LagBlock",
+  "generic_fields": {
+   "_z:Z": "flag",
+   "_A:Z": "flag_2",
+   "_d:I": "value",
+   "_6:I": "value_2",
+   "_V:Z": "flag_3",
+   "_a:I": "value_3",
+   "E:I": "value_4"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "C()Z": "checkFlag",
+   "x()Z": "checkFlag_2",
+   "Q(D)I": "computeInt",
+   "T()Z": "checkFlag_3",
+   "v()V": "update",
+   "s()Z": "checkFlag_4",
+   "X()Z": "checkFlag_5",
+   "Q()Z": "checkFlag_6",
+   "Y(I)V": "update",
+   "g(Z)V": "update",
+   "I()Z": "checkFlag_7",
+   "E(I)V": "update_2",
+   "j()V": "update_2",
+   "y(Z)V": "update_2"
+  }
+ },
+ "Wh": {
+  "mapped": "client/module/combat/LagExploit",
+  "generic_fields": {
+   "D:Z": "flag"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "R()V": "update"
+  }
+ },
+ "qN": {
+  "mapped": "client/module/combat/LagRange",
+  "generic_fields": {
+   "v:D": "VAL",
+   "YA:J": "TIME",
+   "W:D": "VAL_2",
+   "Yy:D": "val",
+   "Yd:Z": "flag",
+   "Yp:I": "value",
+   "Yz:I": "value_2",
+   "Yk:I": "value_3",
+   "YJ:Z": "flag_2",
+   "Ya:Z": "flag_3",
+   "Y9:J": "time"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "F()V": "update",
+   "d()V": "update_2",
+   "r()V": "update_5",
+   "v()V": "update_6",
+   "u()Z": "checkFlag",
+   "n()Z": "checkFlag_2"
+  }
+ },
+ "W8": {
+  "mapped": "client/module/combat/SimpleKillAura",
+  "generic_fields": {},
+  "generic_methods": {
+   "s()V": "update"
+  }
+ },
+ "yi": {
+  "mapped": "client/module/data/ItemList",
+  "generic_fields": {
+   "R:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "E(Ljava/lang/String;)Z": "isString",
+   "Y([I)V": "update"
+  }
+ },
+ "c": {
+  "mapped": "client/module/hud/ArrayListRenderer",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "M(LqS;LHr;LUJ;)V": "update"
+  }
+ },
+ "qh": {
+  "mapped": "client/module/hud/ClientWatermark",
+  "generic_fields": {},
+  "generic_methods": {
+   "M(LqS;LHr;LUJ;)V": "update"
+  }
+ },
+ "UJ": {
+  "mapped": "client/module/hud/HudContext",
+  "generic_fields": {
+   "b:Ljava/lang/String;": "text",
+   "k:F": "amount",
+   "d:I": "value",
+   "A:I": "value_2",
+   "l:Ljava/lang/String;": "text_2",
+   "h:Z": "flag",
+   "a:Z": "flag_2",
+   "n:Z": "flag_3",
+   "N:Z": "flag_4",
+   "O:Z": "flag_5",
+   "Y:Z": "flag_6",
+   "P:Z": "flag_7",
+   "R:Z": "flag_8",
+   "K:I": "value_3",
+   "p:I": "value_4",
+   "s:Z": "flag_9",
+   "V:Ljava/lang/String;": "text_3",
+   "t:Ljava/lang/String;": "text_4",
+   "I:Z": "flag_10",
+   "W:Z": "flag_11",
+   "T:Z": "flag_12",
+   "g:Ljava/lang/String;": "text_5"
+  },
+  "generic_methods": {}
+ },
+ "qL": {
+  "mapped": "client/module/hud/NetInfo",
+  "generic_fields": {
+   "m:Ljava/util/List;": "list",
+   "Yz:Ljava/util/List;": "list_2",
+   "v:I": "value",
+   "Y6:I": "value_2",
+   "db:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "q3": {
+  "mapped": "client/module/hud/TabGUI",
+  "generic_fields": {
+   "E:I": "value",
+   "jI:I": "value_2",
+   "j5:I": "value_3",
+   "v:I": "value_4",
+   "jg:I": "value_5",
+   "jY:I": "value_6",
+   "je:I": "value_7",
+   "m:I": "value_8",
+   "jV:I": "value_9",
+   "j2:I": "value_10",
+   "jw:I": "value_11",
+   "jE:I": "value_12",
+   "W:I": "value_13",
+   "jW:I": "value_14",
+   "jt:I": "value_15",
+   "jn:Z": "flag",
+   "jA:Z": "flag_2",
+   "jF:Z": "flag_3",
+   "jx:I": "value_16",
+   "jh:I": "value_17",
+   "jf:Z": "flag_4"
+  },
+  "generic_methods": {
+   "X()V": "update_3"
+  }
+ },
+ "Ws": {
+  "mapped": "client/module/misc/AutoPaper",
+  "generic_fields": {
+   "m:Z": "flag",
+   "D:J": "TIME"
+  },
+  "generic_methods": {
+   "O()V": "update_6"
+  }
+ },
+ "WZ": {
+  "mapped": "client/module/misc/BanStatsAlert",
+  "generic_fields": {
+   "W:J": "time",
+   "D:J": "time_2",
+   "He:J": "time_3"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ },
+ "qW": {
+  "mapped": "client/module/misc/MovementDelayDebug",
+  "generic_fields": {
+   "W:I": "value",
+   "m:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "X()V": "update_3"
+  }
+ },
+ "WC": {
+  "mapped": "client/module/misc/OldAnimations",
+  "generic_fields": {
+   "E:Z": "flag"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "c()Z": "checkFlag",
+   "l()Z": "checkFlag_2"
+  }
+ },
+ "W6": {
+  "mapped": "client/module/misc/Performance",
+  "generic_fields": {
+   "Wv:Z": "flag"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ },
+ "Wn": {
+  "mapped": "client/module/misc/PlayPause",
+  "generic_fields": {},
+  "generic_methods": {
+   "X()V": "update_3"
+  }
+ },
+ "Wu": {
+  "mapped": "client/module/misc/ToggleSounds",
+  "generic_fields": {},
+  "generic_methods": {
+   "t()V": "update_7"
+  }
+ },
+ "qe": {
+  "mapped": "client/module/movement/AirStrafe",
+  "generic_fields": {
+   "E:I": "value"
+  },
+  "generic_methods": {}
+ },
+ "WB": {
+  "mapped": "client/module/movement/AntiStuck",
+  "generic_fields": {
+   "pv:D": "val",
+   "W:D": "val_2",
+   "m:D": "val_3",
+   "E:Z": "flag"
+  },
+  "generic_methods": {
+   "X()V": "update_3"
+  }
+ },
+ "qK": {
+  "mapped": "client/module/movement/AutoMLG",
+  "generic_fields": {
+   "m:Z": "flag",
+   "jW:Z": "flag_2",
+   "W:I": "value",
+   "D:I": "value_2",
+   "db:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "qO": {
+  "mapped": "client/module/movement/FastWeb",
+  "generic_fields": {
+   "E:Z": "flag",
+   "W:I": "value",
+   "BS:I": "value_2"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ },
+ "VE": {
+  "mapped": "client/module/movement/Fly",
+  "generic_fields": {
+   "m:F": "amount",
+   "D:Z": "flag",
+   "db:J": "TIME"
+  },
+  "generic_methods": {
+   "A()Z": "checkFlag"
+  }
+ },
+ "Wj": {
+  "mapped": "client/module/movement/Jesus",
+  "generic_fields": {
+   "E:I": "value"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "t()Z": "checkFlag"
+  }
+ },
+ "W0": {
+  "mapped": "client/module/movement/NoSlowDown",
+  "generic_fields": {
+   "E:I": "value",
+   "D:Z": "flag"
+  },
+  "generic_methods": {
+   "I()Z": "checkFlag",
+   "M()V": "update_4",
+   "G()Z": "checkFlag_2",
+   "e()Z": "checkFlag_3",
+   "J()Z": "checkFlag_4",
+   "l()Ljava/lang/String;": "getString"
+  }
+ }
+}

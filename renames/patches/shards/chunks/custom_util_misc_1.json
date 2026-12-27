@@ -1,0 +1,420 @@
+{
+ "ec": {
+  "mapped": "client/misc/AimDeltaBuffer",
+  "generic_fields": {
+   "K:I": "value",
+   "Y:F": "amount"
+  },
+  "generic_methods": {
+   "Z(DDI)V": "update"
+  }
+ },
+ "net/kY": {
+  "mapped": "client/misc/AllocationBenchmark",
+  "generic_fields": {
+   "x:I": "VALUE"
+  },
+  "generic_methods": {
+   "W([I)V": "update",
+   "h(II)J": "computeLong",
+   "o(II)J": "computeLong_2",
+   "d(II)J": "computeLong_3",
+   "Y(II)J": "computeLong_4",
+   "Y(Ljava/lang/Class;II)J": "computeLong"
+  }
+ },
+ "net/Do": {
+  "mapped": "client/misc/Base62Chars",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "B:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "net/kk": {
+  "mapped": "client/misc/CustomEntityModel",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "W:F": "amount"
+  },
+  "generic_methods": {}
+ },
+ "net/VM": {
+  "mapped": "client/misc/CustomEntityModelManager",
+  "generic_fields": {
+   "Y:Ljava/lang/String;": "TYPE",
+   "e:Ljava/lang/String;": "ID",
+   "k:Ljava/lang/String;": "TYPE_2"
+  },
+  "generic_methods": {
+   "X(Lcom/google/gson/JsonObject;Ljava/util/Map;)V": "update",
+   "h(Lcom/google/gson/JsonObject;Ljava/util/Map;Ljava/lang/String;)V": "update",
+   "x(Lcom/google/gson/JsonObject;Lcom/google/gson/JsonObject;)V": "update",
+   "h(Lcom/google/gson/JsonObject;Ljava/util/Map;)V": "update_2",
+   "W(Ljava/lang/Object;Ljava/lang/String;)V": "update"
+  }
+ },
+ "tK": {
+  "mapped": "client/misc/DelayedResetTaskA",
+  "generic_fields": {
+   "a:J": "TIME",
+   "b:J": "TIME_2"
+  },
+  "generic_methods": {}
+ },
+ "Uc": {
+  "mapped": "client/misc/DelayedResetTaskB",
+  "generic_fields": {
+   "a:J": "TIME",
+   "b:J": "TIME_2"
+  },
+  "generic_methods": {}
+ },
+ "e6": {
+  "mapped": "client/misc/EntityListHolder",
+  "generic_fields": {
+   "q:Ljava/util/List;": "list"
+  },
+  "generic_methods": {}
+ },
+ "net/TK": {
+  "mapped": "client/misc/FloatTriple",
+  "generic_fields": {
+   "s:F": "amount",
+   "j:F": "amount_2",
+   "u:F": "amount_3"
+  },
+  "generic_methods": {}
+ },
+ "f": {
+  "mapped": "client/misc/FloatTuple",
+  "generic_fields": {
+   "d:Z": "flag",
+   "T:F": "amount",
+   "o:F": "amount_2",
+   "b:F": "amount_3",
+   "J:F": "amount_4",
+   "e:F": "amount_5",
+   "G:F": "amount_6",
+   "h:F": "amount_7"
+  },
+  "generic_methods": {}
+ },
+ "net/Dj": {
+  "mapped": "client/misc/ForgeDummy",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "net/TX": {
+  "mapped": "client/misc/GlInternalFormat",
+  "generic_fields": {
+   "h:I": "value"
+  },
+  "generic_methods": {
+   "A()I": "getValue"
+  }
+ },
+ "net/TS": {
+  "mapped": "client/misc/GlPixelType",
+  "generic_fields": {
+   "i:I": "value"
+  },
+  "generic_methods": {
+   "Q()I": "getValue"
+  }
+ },
+ "eO": {
+  "mapped": "client/misc/GlyphMetrics",
+  "generic_fields": {
+   "h:F": "amount",
+   "M:I": "value",
+   "t:I": "value_2",
+   "w:I": "value_3"
+  },
+  "generic_methods": {}
+ },
+ "Hg": {
+  "mapped": "client/misc/HttpMethod",
+  "generic_fields": {
+   "f:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "Hh": {
+  "mapped": "client/misc/IntConstant",
+  "generic_fields": {
+   "a:J": "TIME"
+  },
+  "generic_methods": {
+   "A()I": "getInt"
+  }
+ },
+ "tm": {
+  "mapped": "client/misc/InventoryItemScores",
+  "generic_fields": {
+   "X:I": "value",
+   "v:D": "val",
+   "Y:I": "value_2",
+   "s:F": "amount",
+   "O:I": "value_3",
+   "K:F": "amount_2",
+   "o:I": "value_4",
+   "N:F": "amount_3"
+  },
+  "generic_methods": {}
+ },
+ "e2": {
+  "mapped": "client/misc/InventoryViewThread",
+  "generic_fields": {
+   "a:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "_O": {
+  "mapped": "client/misc/IrcMusicResourcePack",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "ev": {
+  "mapped": "client/misc/ListPair",
+  "generic_fields": {
+   "c:Ljava/util/List;": "list",
+   "p:Ljava/util/List;": "list_2"
+  },
+  "generic_methods": {}
+ },
+ "Y": {
+  "mapped": "client/misc/Macro",
+  "generic_fields": {
+   "e:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "J()V": "update_2",
+   "P()V": "update_5"
+  }
+ },
+ "rO": {
+  "mapped": "client/misc/MagicConstant",
+  "generic_fields": {
+   "M:D": "VAL"
+  },
+  "generic_methods": {}
+ },
+ "Ul": {
+  "mapped": "client/misc/MouseDebug",
+  "generic_fields": {
+   "m:Z": "flag"
+  },
+  "generic_methods": {
+   "E(Z)V": "setFlag",
+   "Z(Ljava/lang/String;)V": "processString",
+   "v(Ljava/lang/String;IZ)V": "update"
+  }
+ },
+ "net/z": {
+  "mapped": "client/misc/NoOpErrorHandler",
+  "generic_fields": {},
+  "generic_methods": {
+   "o(Ljava/lang/String;[BLjava/lang/Throwable;)V": "update"
+  }
+ },
+ "P": {
+  "mapped": "client/misc/NoopRenderListener",
+  "generic_fields": {},
+  "generic_methods": {
+   "R(I)V": "update",
+   "T(FFI)V": "update",
+   "j(FF)V": "render",
+   "r(FFI)V": "update_2"
+  }
+ },
+ "ef": {
+  "mapped": "client/misc/ObjectWrapper",
+  "generic_fields": {
+   "I:Ljava/lang/Object;": "obj"
+  },
+  "generic_methods": {}
+ },
+ "tn": {
+  "mapped": "client/misc/OperationResult",
+  "generic_fields": {
+   "N:Ljava/util/List;": "list",
+   "p:Z": "flag"
+  },
+  "generic_methods": {
+   "Y()Ljava/lang/Object;": "getObject",
+   "Z()Z": "isFlag"
+  }
+ },
+ "yd": {
+  "mapped": "client/misc/PathContext",
+  "generic_fields": {
+   "w:Ljava/util/Set;": "set"
+  },
+  "generic_methods": {
+   "I()Ljava/util/Set;": "getSet",
+   "q(I)V": "update"
+  }
+ },
+ "e9": {
+  "mapped": "client/misc/PlacementCandidate",
+  "generic_fields": {
+   "i:D": "val"
+  },
+  "generic_methods": {}
+ },
+ "eL": {
+  "mapped": "client/misc/ProfileCacheEntry",
+  "generic_fields": {
+   "R:J": "time",
+   "D:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "net/V1": {
+  "mapped": "client/misc/ShaderFloatValue",
+  "generic_fields": {
+   "X:F": "amount"
+  },
+  "generic_methods": {}
+ },
+ "net/G2": {
+  "mapped": "client/misc/ShaderUniformConstraints",
+  "generic_fields": {
+   "v:I": "value"
+  },
+  "generic_methods": {
+   "t()I": "getInt"
+  }
+ },
+ "net/Ta": {
+  "mapped": "client/misc/ShaderUniformType",
+  "generic_fields": {},
+  "generic_methods": {
+   "d(Lnet/f;Lnet/Vs;)V": "update",
+   "o(Lnet/Tc;Lnet/VI;)V": "update",
+   "D(Lnet/p;Lnet/VI;)V": "update",
+   "d(Lnet/p;Lnet/VJ;)V": "update",
+   "e(Lnet/D_;Lnet/VL;)V": "update",
+   "H(Lnet/D_;Lnet/DM;)V": "update",
+   "U(Lnet/D_;Lnet/Dv;)V": "update"
+  }
+ },
+ "Ve": {
+  "mapped": "client/misc/SharedObjectHolder",
+  "generic_fields": {
+   "r:Ljava/lang/Object;": "obj"
+  },
+  "generic_methods": {}
+ },
+ "H0": {
+  "mapped": "client/misc/SilentRotationHandler",
+  "generic_fields": {
+   "H:Z": "flag",
+   "p:I": "value",
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "c([FI)V": "update",
+   "Q()V": "update",
+   "r([F)V": "update",
+   "y()I": "getInt",
+   "B()I": "getInt_2",
+   "e(FFF)F": "computeFloat",
+   "a(LHn;F)V": "update"
+  }
+ },
+ "net/H": {
+  "mapped": "client/misc/SimpleCallback",
+  "generic_fields": {},
+  "generic_methods": {
+   "J()V": "update"
+  }
+ },
+ "_f": {
+  "mapped": "client/misc/StateFlag",
+  "generic_fields": {
+   "s:Ljava/lang/String;": "text",
+   "r:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "t2": {
+  "mapped": "client/misc/StringPair",
+  "generic_fields": {
+   "V:Ljava/lang/String;": "text",
+   "X:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "HU": {
+  "mapped": "client/misc/TextReplacementResult",
+  "generic_fields": {
+   "o:Z": "flag"
+  },
+  "generic_methods": {}
+ },
+ "yE": {
+  "mapped": "client/misc/TimedEntry",
+  "generic_fields": {
+   "c:J": "time"
+  },
+  "generic_methods": {}
+ },
+ "net/DP": {
+  "mapped": "client/misc/TrigTest",
+  "generic_fields": {},
+  "generic_methods": {
+   "K(Lnet/VD;Z)V": "update",
+   "r(Ljava/lang/String;)V": "processString"
+  }
+ },
+ "y6": {
+  "mapped": "client/misc/ViaLoadingBaseBuilder",
+  "generic_fields": {},
+  "generic_methods": {
+   "R()V": "update"
+  }
+ },
+ "Vd": {
+  "mapped": "client/util/AStarPathFinder",
+  "generic_fields": {
+   "G:J": "time",
+   "z:I": "value"
+  },
+  "generic_methods": {
+   "N(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)V": "update",
+   "y(L_s;L_s;)V": "update"
+  }
+ },
+ "net/F": {
+  "mapped": "client/util/AlphaTestState",
+  "generic_fields": {
+   "u:Z": "flag",
+   "U:I": "value",
+   "s:F": "amount"
+  },
+  "generic_methods": {
+   "c()V": "update",
+   "n()Z": "isFlag",
+   "z()V": "update_2",
+   "v(ZIF)V": "update",
+   "U()I": "getValue",
+   "x(IF)V": "update",
+   "z(Z)V": "setFlag"
+  }
+ },
+ "Uu": {
+  "mapped": "client/util/AngleSmoother",
+  "generic_fields": {
+   "g:F": "amount"
+  },
+  "generic_methods": {
+   "g(F)V": "update"
+  }
+ }
+}

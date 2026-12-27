@@ -1,0 +1,527 @@
+{
+ "net/DC": {
+  "mapped": "client/minecraft/GuiCapeOF",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "b:Ljava/lang/String;": "text_2",
+   "c:J": "time",
+   "o:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "Y(Ljava/lang/String;)V": "processString",
+   "c(Ljava/lang/String;J)V": "update"
+  }
+ },
+ "net/DR": {
+  "mapped": "client/minecraft/GuiChatOF",
+  "generic_fields": {
+   "d:Ljava/lang/String;": "text",
+   "W:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "i(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "net/Da": {
+  "mapped": "client/minecraft/GuiMessageScreen",
+  "generic_fields": {
+   "t:Ljava/lang/String;": "text",
+   "L:Ljava/lang/String;": "text_2",
+   "o:Ljava/util/List;": "list",
+   "Z:Ljava/lang/String;": "text_3",
+   "g:I": "value",
+   "b:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {
+   "U(I)V": "update"
+  }
+ },
+ "net/DG": {
+  "mapped": "client/minecraft/GuiOtherSettingsOF",
+  "generic_fields": {
+   "K:Ljava/lang/String;": "text",
+   "d:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "net/Tq": {
+  "mapped": "client/minecraft/IRandomEntity",
+  "generic_fields": {},
+  "generic_methods": {
+   "Q()I": "getInt",
+   "l()I": "getInt_2",
+   "s()I": "getInt_3",
+   "S()Ljava/lang/String;": "getString"
+  }
+ },
+ "net/kT": {
+  "mapped": "client/minecraft/IReflector",
+  "generic_fields": {},
+  "generic_methods": {
+   "o()V": "update"
+  }
+ },
+ "net/T6": {
+  "mapped": "client/minecraft/IntList",
+  "generic_fields": {
+   "Z:I": "value",
+   "M:I": "value_2"
+  },
+  "generic_methods": {
+   "O()I": "getValue",
+   "J(I)V": "update",
+   "W([I)V": "update",
+   "x()I": "getValue_2",
+   "R(I)I": "computeInt",
+   "k(II)V": "update",
+   "U(I)V": "setValue",
+   "i()V": "update"
+  }
+ },
+ "net/GI": {
+  "mapped": "client/minecraft/IntRangeList",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "U()I": "getInt"
+  }
+ },
+ "net/Vk": {
+  "mapped": "client/minecraft/LinkedListDebugger",
+  "generic_fields": {
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "e(Lnet/Gt;I)V": "update",
+   "s(Ljava/util/List;Ljava/util/List;I)V": "update",
+   "s(Ljava/lang/String;)V": "processString"
+  }
+ },
+ "net/G5": {
+  "mapped": "client/minecraft/ListNode",
+  "generic_fields": {
+   "b:Ljava/lang/Object;": "obj"
+  },
+  "generic_methods": {
+   "r()Ljava/lang/Object;": "getObj"
+  }
+ },
+ "net/Ux": {
+  "mapped": "client/minecraft/LoadingScreenBackground",
+  "generic_fields": {
+   "M:I": "value",
+   "X:I": "value_2",
+   "l:Z": "flag",
+   "k:I": "VALUE",
+   "K:I": "VALUE_2",
+   "I:I": "VALUE_3",
+   "g:I": "VALUE_4"
+  },
+  "generic_methods": {
+   "G(II)V": "update",
+   "W(Ljava/lang/String;ILjava/util/Properties;)Ljava/lang/String;": "computeString",
+   "h(Ljava/lang/String;)I": "computeInt",
+   "U(Ljava/lang/String;I)I": "computeInt"
+  }
+ },
+ "net/kh": {
+  "mapped": "client/minecraft/MatchBlock",
+  "generic_fields": {
+   "x:I": "value"
+  },
+  "generic_methods": {
+   "M(I)V": "update",
+   "d()I": "getValue"
+  }
+ },
+ "net/Vd": {
+  "mapped": "client/minecraft/MatrixUtils",
+  "generic_fields": {},
+  "generic_methods": {
+   "a([F[F[F)V": "update",
+   "p([F[F[F)V": "update_2",
+   "h([F[F)V": "update",
+   "K(Ljava/nio/FloatBuffer;Ljava/nio/FloatBuffer;[F[F)V": "update"
+  }
+ },
+ "net/Dh": {
+  "mapped": "client/minecraft/MetadataMatcher",
+  "generic_fields": {
+   "Y:I": "value"
+  },
+  "generic_methods": {
+   "c()I": "getValue"
+  }
+ },
+ "net/TL": {
+  "mapped": "client/minecraft/ModelConditionList",
+  "generic_fields": {},
+  "generic_methods": {
+   "U()V": "update"
+  }
+ },
+ "net/kQ": {
+  "mapped": "client/minecraft/ModelDebugUtil",
+  "generic_fields": {},
+  "generic_methods": {
+   "U(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V": "update",
+   "q(Ljava/lang/String;Lnet/minecraft/client/renderer/block/model/m;Ljava/lang/String;)V": "update",
+   "u([ILjava/lang/String;)V": "update"
+  }
+ },
+ "net/Gl": {
+  "mapped": "client/minecraft/ModelExpressionVariable",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "D:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "Z()V": "update"
+  }
+ },
+ "net/kI": {
+  "mapped": "client/minecraft/ModelHorse",
+  "generic_fields": {
+   "A:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "q()Ljava/util/Map;": "getMap"
+  }
+ },
+ "net/G": {
+  "mapped": "client/minecraft/ModelPart",
+  "generic_fields": {
+   "O:Ljava/lang/String;": "text",
+   "Z:Z": "flag"
+  },
+  "generic_methods": {
+   "W()Z": "isFlag"
+  }
+ },
+ "net/kN": {
+  "mapped": "client/minecraft/ModelPartExpression",
+  "generic_fields": {
+   "S:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "t()F": "getFloat",
+   "r(F)V": "update"
+  }
+ },
+ "net/k_": {
+  "mapped": "client/minecraft/ModelPartField",
+  "generic_fields": {
+   "n:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "d(Lnet/minecraft/client/model/d;F)V": "update"
+  }
+ },
+ "net/T_": {
+  "mapped": "client/minecraft/ModelPartGroup",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "S:Ljava/lang/String;": "text_2",
+   "n:F": "amount"
+  },
+  "generic_methods": {}
+ },
+ "net/To": {
+  "mapped": "client/minecraft/ModelQuadBuilder",
+  "generic_fields": {
+   "b:I": "VALUE",
+   "N:I": "VALUE_2",
+   "M:I": "VALUE_3",
+   "S:I": "VALUE_4",
+   "k:I": "VALUE_5"
+  },
+  "generic_methods": {
+   "d([IILnet/minecraft/client/renderer/texture/L;Lnet/minecraft/client/renderer/texture/L;IIIII)V": "update"
+  }
+ },
+ "net/T8": {
+  "mapped": "client/minecraft/MultiTexID",
+  "generic_fields": {
+   "Z:I": "value",
+   "a:I": "value_2",
+   "M:I": "value_3"
+  },
+  "generic_methods": {}
+ },
+ "net/DA": {
+  "mapped": "client/minecraft/NbtTagValue",
+  "generic_fields": {
+   "R:Ljava/lang/String;": "text",
+   "j:Z": "flag",
+   "X:I": "value",
+   "z:Ljava/lang/String;": "text_2",
+   "k:I": "value_2",
+   "w:I": "VALUE",
+   "V:I": "VALUE_2",
+   "G:I": "VALUE_3",
+   "D:I": "VALUE_4",
+   "f:I": "VALUE_5",
+   "h:Ljava/lang/String;": "text_3",
+   "p:Ljava/lang/String;": "text_4",
+   "u:Ljava/lang/String;": "text_5",
+   "P:Ljava/lang/String;": "text_6",
+   "g:I": "VALUE_6",
+   "S:I": "VALUE_7",
+   "B:Ljava/lang/String;": "text_7"
+  },
+  "generic_methods": {
+   "M(Ljava/lang/String;)Z": "isString",
+   "m(Ljava/lang/String;Ljava/lang/String;)Z": "isString",
+   "b(Ljava/lang/String;Ljava/lang/String;)Z": "isString_2",
+   "A(Lnet/minecraft/nbt/y;I)Ljava/lang/String;": "computeString"
+  }
+ },
+ "net/TD": {
+  "mapped": "client/minecraft/NoiseTexture",
+  "generic_fields": {
+   "T:I": "value",
+   "I:I": "value_2",
+   "a:J": "TIME"
+  },
+  "generic_methods": {
+   "U()I": "getValue",
+   "f()I": "getValue_2",
+   "w()V": "render",
+   "l()I": "getInt",
+   "c()I": "getValue_3",
+   "W(I)I": "computeInt"
+  }
+ },
+ "net/GS": {
+  "mapped": "client/minecraft/OcelotModelEntry",
+  "generic_fields": {
+   "F:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "r()Ljava/util/Map;": "getMap"
+  }
+ },
+ "net/Vy": {
+  "mapped": "client/minecraft/OpenGlErrorSuppressor",
+  "generic_fields": {
+   "y:Z": "flag",
+   "O:J": "time",
+   "A:I": "value",
+   "g:I": "value_2",
+   "s:Z": "flag_2",
+   "L:Z": "flag_3",
+   "D:J": "TIME",
+   "c:I": "VALUE"
+  },
+  "generic_methods": {
+   "f()V": "update"
+  }
+ },
+ "net/DQ": {
+  "mapped": "client/minecraft/OptionTooltipProvider",
+  "generic_fields": {
+   "b:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "i()Z": "checkFlag"
+  }
+ },
+ "net/DJ": {
+  "mapped": "client/minecraft/OrderedProperties",
+  "generic_fields": {
+   "I:Ljava/util/Set;": "set"
+  },
+  "generic_methods": {}
+ },
+ "_D": {
+  "mapped": "client/minecraft/PacketTryUseItem",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "X(Ljava/lang/Object;)Z": "isObject",
+   "A(Lnet/minecraft/network/play/Z;)V": "update"
+  }
+ },
+ "_X": {
+  "mapped": "client/minecraft/PacketUseItem",
+  "generic_fields": {
+   "H:I": "value"
+  },
+  "generic_methods": {
+   "o()I": "getValue",
+   "h(Lnet/minecraft/network/play/Z;)V": "update"
+  }
+ },
+ "rW": {
+  "mapped": "client/minecraft/PlacementData",
+  "generic_fields": {
+   "D:F": "amount",
+   "q:F": "amount_2"
+  },
+  "generic_methods": {}
+ },
+ "net/US": {
+  "mapped": "client/minecraft/PlayerConfigurations",
+  "generic_fields": {
+   "q:Ljava/util/Map;": "map",
+   "w:Z": "FLAG",
+   "t:J": "time",
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "m(Lnet/minecraft/client/model/r;Lnet/minecraft/client/entity/Z;FF)V": "update",
+   "F(Ljava/lang/String;Lnet/UU;)V": "update",
+   "o()Ljava/util/Map;": "getMap"
+  }
+ },
+ "_u": {
+  "mapped": "client/minecraft/PlayerEyeHeightHelper",
+  "generic_fields": {
+   "E:F": "amount",
+   "C:F": "amount_2",
+   "r:Z": "flag",
+   "D:Z": "flag_2",
+   "j:J": "time"
+  },
+  "generic_methods": {
+   "E()V": "update",
+   "M()Z": "checkFlag",
+   "D()Z": "checkFlag_2",
+   "r()V": "update_2",
+   "L()V": "update_3"
+  }
+ },
+ "net/m": {
+  "mapped": "client/minecraft/PlayerItemModel",
+  "generic_fields": {
+   "u:Z": "flag",
+   "m:I": "VALUE",
+   "P:I": "VALUE_2",
+   "i:I": "VALUE_3",
+   "E:I": "VALUE_4",
+   "Q:I": "VALUE_5",
+   "f:I": "VALUE_6",
+   "a:I": "VALUE_7",
+   "b:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "W(Lnet/minecraft/client/model/r;Lnet/minecraft/client/entity/Z;FF)V": "update",
+   "k()Z": "isFlag"
+  }
+ },
+ "net/ka": {
+  "mapped": "client/minecraft/PlayerItemParser",
+  "generic_fields": {
+   "e:Ljava/lang/String;": "text",
+   "W:Ljava/lang/String;": "TYPE"
+  },
+  "generic_methods": {}
+ },
+ "net/UU": {
+  "mapped": "client/minecraft/PlayerLayerRenderer",
+  "generic_fields": {
+   "k:Z": "flag"
+  },
+  "generic_methods": {
+   "B(Z)V": "setFlag",
+   "n(Lnet/minecraft/client/model/r;Lnet/minecraft/client/entity/Z;FF)V": "update",
+   "s()Z": "isFlag"
+  }
+ },
+ "net/U_": {
+  "mapped": "client/minecraft/PlayerModelPart",
+  "generic_fields": {
+   "J:I": "value"
+  },
+  "generic_methods": {
+   "k(Lnet/minecraft/client/model/r;F)V": "update"
+  }
+ },
+ "net/Gm": {
+  "mapped": "client/minecraft/ProfilerTimer",
+  "generic_fields": {
+   "x:J": "time",
+   "F:J": "time_2"
+  },
+  "generic_methods": {
+   "Y()V": "update",
+   "T()V": "update_2",
+   "P()V": "update_3"
+  }
+ },
+ "net/GT": {
+  "mapped": "client/minecraft/RabbitModelEntry",
+  "generic_fields": {
+   "x:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "p()Ljava/util/Map;": "getMap"
+  }
+ },
+ "net/T9": {
+  "mapped": "client/minecraft/RandomEntities",
+  "generic_fields": {
+   "x:Ljava/util/Map;": "map",
+   "h:Z": "flag",
+   "g:Z": "flag_2",
+   "Y:Ljava/lang/String;": "text",
+   "T:Ljava/lang/String;": "text_2",
+   "U:Ljava/lang/String;": "text_3",
+   "Z:Ljava/lang/String;": "text_4",
+   "E:Ljava/lang/String;": "text_5",
+   "F:Ljava/lang/String;": "text_6",
+   "w:Ljava/lang/String;": "text_7",
+   "K:Ljava/lang/String;": "text_8"
+  },
+  "generic_methods": {
+   "g(Lnet/minecraft/entity/t;Lnet/minecraft/world/e;)V": "update",
+   "I(Lnet/minecraft/entity/t;Lnet/minecraft/world/e;)V": "update_2",
+   "s(Ljava/util/UUID;Lnet/minecraft/entity/passive/C;)V": "update",
+   "i(Lnet/minecraft/world/e;Lnet/minecraft/world/e;)V": "update",
+   "u(Ljava/lang/String;I)Ljava/lang/String;": "computeString",
+   "A(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "j(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "A()V": "update",
+   "o()V": "update_2",
+   "z(Ljava/lang/String;)V": "processString",
+   "R(Ljava/lang/String;)V": "processString_2"
+  }
+ },
+ "net/kd": {
+  "mapped": "client/minecraft/RandomEntityProperties",
+  "generic_fields": {
+   "Q:Ljava/lang/String;": "text",
+   "O:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "i(Ljava/lang/String;)Z": "isString",
+   "p()Z": "checkFlag"
+  }
+ },
+ "net/O": {
+  "mapped": "client/minecraft/RangeInt",
+  "generic_fields": {
+   "C:I": "value",
+   "j:I": "value_2"
+  },
+  "generic_methods": {
+   "l()I": "getValue",
+   "N()I": "getValue_2"
+  }
+ },
+ "net/l": {
+  "mapped": "client/minecraft/RawTexture",
+  "generic_fields": {
+   "s:I": "value",
+   "F:I": "value_2"
+  },
+  "generic_methods": {
+   "f()I": "getValue_2",
+   "w()V": "render",
+   "l()I": "getInt",
+   "c()I": "getValue_3"
+  }
+ }
+}

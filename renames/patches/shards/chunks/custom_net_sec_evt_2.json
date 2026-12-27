@@ -1,0 +1,508 @@
+{
+ "H3": {
+  "mapped": "client/event/Render3DEvent",
+  "generic_fields": {
+   "R:Z": "flag",
+   "k:F": "amount",
+   "X:I": "value",
+   "E:I": "value_2",
+   "P:I": "value_3",
+   "M:I": "value_4",
+   "d:I": "value_5",
+   "Y:I": "value_6"
+  },
+  "generic_methods": {
+   "g(I)V": "update",
+   "L(I)V": "setValue",
+   "V(FIII)V": "update",
+   "Y()V": "update",
+   "p()I": "getValue_3",
+   "n(I)V": "setValue_2",
+   "J(I)V": "setValue_3",
+   "P()Z": "isFlag",
+   "P()I": "getValue_2",
+   "q()I": "getValue"
+  }
+ },
+ "Hd": {
+  "mapped": "client/event/RenderEntityEvent",
+  "generic_fields": {
+   "w:Z": "flag",
+   "s:F": "amount",
+   "q:F": "amount_2",
+   "L:F": "amount_3",
+   "y:F": "amount_4",
+   "R:F": "amount_5",
+   "g:F": "amount_6",
+   "M:F": "amount_7"
+  },
+  "generic_methods": {
+   "J(Lnet/minecraft/entity/z;Z)V": "update",
+   "y()Z": "checkFlag",
+   "n()Z": "isFlag",
+   "f(Lnet/minecraft/entity/z;ZFFFFFFF)V": "update"
+  }
+ },
+ "HX": {
+  "mapped": "client/event/RenderWorldEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "H5": {
+  "mapped": "client/event/RotationEvent",
+  "generic_fields": {
+   "g:F": "amount",
+   "Q:F": "amount_2"
+  },
+  "generic_methods": {
+   "w(FF)V": "update"
+  }
+ },
+ "Cc": {
+  "mapped": "client/event/SlotClickEvent",
+  "generic_fields": {
+   "u:I": "value",
+   "K:I": "value_2",
+   "V:I": "value_3",
+   "W:I": "value_4"
+  },
+  "generic_methods": {
+   "H(I)V": "setValue_2",
+   "P(I)V": "setValue_4",
+   "I()I": "getValue",
+   "H()I": "getValue_4",
+   "X(I)V": "setValue_3",
+   "p(I)V": "setValue",
+   "Z(IIII)V": "update",
+   "l()I": "getValue_2",
+   "P()I": "getValue_3"
+  }
+ },
+ "C0": {
+  "mapped": "client/event/StrafeEvent",
+  "generic_fields": {
+   "K:F": "amount",
+   "D:F": "amount_2",
+   "U:F": "amount_3",
+   "x:F": "amount_4"
+  },
+  "generic_methods": {
+   "W(FFFF)V": "update"
+  }
+ },
+ "C1": {
+  "mapped": "client/event/TickEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "Ho": {
+  "mapped": "client/event/UpdateEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "CB": {
+  "mapped": "client/event/VelocityEvent",
+  "generic_fields": {
+   "H:D": "val",
+   "q:D": "val_2",
+   "e:D": "val_3"
+  },
+  "generic_methods": {
+   "S(DDD)V": "update"
+  }
+ },
+ "Hx": {
+  "mapped": "client/event/WorldLoadEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "yR": {
+  "mapped": "client/network/ForumContentFetcher",
+  "generic_fields": {
+   "h:I": "VALUE",
+   "a:Ljava/lang/String;": "text",
+   "D:Ljava/lang/String;": "text_2",
+   "v:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "c(Ljava/lang/String;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "_5": {
+  "mapped": "client/network/HandPacket",
+  "generic_fields": {},
+  "generic_methods": {
+   "n(Lnet/minecraft/network/play/Z;)V": "update"
+  }
+ },
+ "net/UT": {
+  "mapped": "client/network/HttpPipeline",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "z:I": "value",
+   "t:Ljava/util/List;": "list",
+   "X:Ljava/util/List;": "list_2",
+   "c:I": "value_2",
+   "w:Z": "flag",
+   "H:J": "time",
+   "C:I": "value_3",
+   "h:J": "time_2",
+   "J:Z": "flag_2",
+   "B:Ljava/lang/String;": "text_2",
+   "l:I": "VALUE",
+   "n:I": "VALUE_2"
+  },
+  "generic_methods": {
+   "v()I": "getValue",
+   "A()Z": "checkFlag",
+   "U(Lnet/V8;Ljava/lang/Exception;)V": "update",
+   "y()I": "getValue_2",
+   "y()Z": "checkFlag_2",
+   "H(Lnet/V8;Lnet/DU;)V": "update",
+   "R(Lnet/V8;Ljava/lang/Exception;)V": "update_2",
+   "K(Lnet/V8;Ljava/util/List;)V": "update",
+   "f()V": "update",
+   "G()V": "update_2",
+   "E(Ljava/lang/String;Lnet/TM;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "net/D8": {
+  "mapped": "client/network/HttpPipelineReceiver",
+  "generic_fields": {},
+  "generic_methods": {
+   "R([BLjava/io/InputStream;)V": "update"
+  }
+ },
+ "net/q": {
+  "mapped": "client/network/HttpPipelineSender",
+  "generic_fields": {
+   "z:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "M(Lnet/TM;Ljava/io/OutputStream;)V": "update",
+   "C(Ljava/io/OutputStream;Ljava/lang/String;)V": "update"
+  }
+ },
+ "GE": {
+  "mapped": "client/network/HttpRequest",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "n:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "G(Ljava/lang/String;)V": "processString"
+  }
+ },
+ "net/V8": {
+  "mapped": "client/network/HttpRequestTask",
+  "generic_fields": {
+   "H:Z": "flag"
+  },
+  "generic_methods": {
+   "R()Z": "isFlag",
+   "L(Z)V": "setFlag"
+  }
+ },
+ "net/kW": {
+  "mapped": "client/network/HttpRequestThread",
+  "generic_fields": {
+   "f:Ljava/lang/String;": "text",
+   "D:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {}
+ },
+ "net/TH": {
+  "mapped": "client/network/HttpRequestUtil",
+  "generic_fields": {
+   "h:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "Y(Ljava/lang/String;Lnet/Du;)V": "update",
+   "L(Ljava/lang/String;Lnet/Du;Ljava/net/Proxy;)V": "update",
+   "H(Ljava/lang/String;ILjava/net/Proxy;Lnet/UT;)V": "update",
+   "i(Ljava/lang/String;ILjava/net/Proxy;)Ljava/lang/String;": "computeString",
+   "m()Z": "checkFlag"
+  }
+ },
+ "net/DU": {
+  "mapped": "client/network/HttpResponse",
+  "generic_fields": {
+   "F:I": "value",
+   "S:Ljava/lang/String;": "text",
+   "N:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "v(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "O()I": "getValue",
+   "r()Ljava/util/Map;": "getMap"
+  }
+ },
+ "net/Ua": {
+  "mapped": "client/network/HttpResponseCallback",
+  "generic_fields": {},
+  "generic_methods": {
+   "o(Ljava/lang/String;[BLjava/lang/Throwable;)V": "update"
+  }
+ },
+ "Uo": {
+  "mapped": "client/network/IPacketCondition",
+  "generic_fields": {
+   "y:Z": "flag"
+  },
+  "generic_methods": {
+   "J()Z": "checkFlag",
+   "R()V": "update",
+   "d()Z": "checkFlag_2"
+  }
+ },
+ "ys": {
+  "mapped": "client/network/IpCheckThread",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "_a": {
+  "mapped": "client/network/IrcConnectionCallback",
+  "generic_fields": {},
+  "generic_methods": {
+   "R(Ljava/lang/String;)V": "processString"
+  }
+ },
+ "yy": {
+  "mapped": "client/network/IrcEventListener",
+  "generic_fields": {},
+  "generic_methods": {
+   "b(Ljava/lang/String;)V": "processString",
+   "K()V": "update_2",
+   "D(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V": "update"
+  }
+ },
+ "_9": {
+  "mapped": "client/network/IrcWebSocketClient",
+  "generic_fields": {
+   "C:Ljava/lang/String;": "text",
+   "b:I": "VALUE",
+   "s:I": "VALUE_2",
+   "o:J": "TIME",
+   "F:I": "VALUE_3",
+   "m:I": "VALUE_4",
+   "O:I": "VALUE_5",
+   "v:I": "VALUE_6",
+   "D:I": "VALUE_7",
+   "T:Z": "flag",
+   "X:Ljava/lang/Object;": "obj"
+  },
+  "generic_methods": {
+   "H(Ljava/lang/String;Ljava/lang/String;)Z": "isString",
+   "A()V": "update",
+   "L()Z": "checkFlag",
+   "b()Z": "checkFlag_2",
+   "I(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z": "isString",
+   "T()V": "update_2",
+   "k()Z": "checkFlag_3",
+   "L()V": "update_3",
+   "G()V": "update_4",
+   "i(Ljava/lang/String;)Z": "isString",
+   "o()Ljava/lang/String;": "getString",
+   "C(Ljava/lang/String;)V": "processString",
+   "v(Ljava/lang/String;)V": "processString_2"
+  }
+ },
+ "net/TM": {
+  "mapped": "client/network/OptiFineHttpRequest",
+  "generic_fields": {
+   "H:Ljava/lang/String;": "text",
+   "J:I": "value",
+   "v:Ljava/lang/String;": "text_2",
+   "y:Ljava/lang/String;": "text_3",
+   "j:Ljava/lang/String;": "text_4",
+   "P:Ljava/util/Map;": "map",
+   "a:I": "value_2",
+   "G:Ljava/lang/String;": "text_5",
+   "Q:Ljava/lang/String;": "text_6"
+  },
+  "generic_methods": {
+   "r()I": "getValue_2",
+   "A()I": "getValue",
+   "Y()Ljava/util/Map;": "getMap",
+   "Q(I)V": "setValue_2"
+  }
+ },
+ "UC": {
+  "mapped": "client/network/PacketCondition",
+  "generic_fields": {
+   "C:Z": "flag"
+  },
+  "generic_methods": {
+   "d()Z": "checkFlag_2"
+  }
+ },
+ "eR": {
+  "mapped": "client/network/PacketDelayManager",
+  "generic_fields": {
+   "A:I": "value",
+   "s:Z": "flag"
+  },
+  "generic_methods": {
+   "r(I)V": "setValue",
+   "D()Z": "isFlag",
+   "m()V": "update",
+   "l()V": "update_2"
+  }
+ },
+ "re": {
+  "mapped": "client/network/PacketDelayProcessor",
+  "generic_fields": {},
+  "generic_methods": {
+   "S(L_b;J)V": "update",
+   "I()V": "update"
+  }
+ },
+ "_b": {
+  "mapped": "client/network/PacketDirection",
+  "generic_fields": {},
+  "generic_methods": {
+   "m()I": "getInt"
+  }
+ },
+ "ek": {
+  "mapped": "client/network/PacketGateCondition",
+  "generic_fields": {
+   "U:Z": "flag"
+  },
+  "generic_methods": {
+   "E()Z": "checkFlag",
+   "O()V": "update",
+   "v()Z": "checkFlag_2"
+  }
+ },
+ "V3": {
+  "mapped": "client/network/PacketLag",
+  "generic_fields": {
+   "z:Ljava/util/Set;": "set"
+  },
+  "generic_methods": {
+   "l(L_b;J)V": "update",
+   "C()V": "update"
+  }
+ },
+ "_o": {
+  "mapped": "client/network/PacketPlayerAction",
+  "generic_fields": {},
+  "generic_methods": {
+   "g(Lnet/minecraft/network/play/Z;)V": "update"
+  }
+ },
+ "H9": {
+  "mapped": "client/network/PacketQueue",
+  "generic_fields": {
+   "l:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "l(J)V": "update",
+   "r()V": "update"
+  }
+ },
+ "rM": {
+  "mapped": "client/network/PacketQueueGate",
+  "generic_fields": {
+   "g:Ljava/util/Set;": "set"
+  },
+  "generic_methods": {
+   "h()Ljava/util/Set;": "getSet"
+  }
+ },
+ "yf": {
+  "mapped": "client/network/PacketQueueManager",
+  "generic_fields": {
+   "y:Z": "flag"
+  },
+  "generic_methods": {
+   "W()J": "getLong",
+   "H()Z": "isFlag"
+  }
+ },
+ "eH": {
+  "mapped": "client/network/PacketSendThread",
+  "generic_fields": {
+   "d:Z": "flag",
+   "w:Z": "flag_2"
+  },
+  "generic_methods": {
+   "I()V": "update",
+   "J()V": "update_2",
+   "r()Z": "isFlag",
+   "H(J)V": "update",
+   "N(D)V": "update"
+  }
+ },
+ "HE": {
+  "mapped": "client/network/PendingPacket",
+  "generic_fields": {
+   "v:J": "time"
+  },
+  "generic_methods": {}
+ },
+ "HZ": {
+  "mapped": "client/network/Protocol1203Fix",
+  "generic_fields": {},
+  "generic_methods": {
+   "H(Lcom/viaversion/viabackwards/protocol/v1_20_3to1_20_2/Protocol1_20_3To1_20_2;)V": "update",
+   "U()Z": "checkFlag"
+  }
+ },
+ "yn": {
+  "mapped": "client/network/ProtocolVersionRegistry",
+  "generic_fields": {
+   "d:Ljava/util/List;": "list",
+   "w:Ljava/lang/String;": "text",
+   "f:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "Hj": {
+  "mapped": "client/network/QueuedPacket",
+  "generic_fields": {
+   "v:I": "value"
+  },
+  "generic_methods": {}
+ },
+ "rr": {
+  "mapped": "client/network/QueuedPacketTask",
+  "generic_fields": {
+   "h:J": "time"
+  },
+  "generic_methods": {}
+ },
+ "_W": {
+  "mapped": "client/network/ServerBoundPlayerCommandPacket",
+  "generic_fields": {
+   "d:I": "value",
+   "N:I": "value_2"
+  },
+  "generic_methods": {
+   "L()I": "getValue_2",
+   "M(I)V": "setValue",
+   "y(Lnet/minecraft/network/play/Z;)V": "update",
+   "O()I": "getValue",
+   "m(I)V": "setValue_2",
+   "X(Ljava/lang/Object;)Z": "isObject"
+  }
+ },
+ "ri": {
+  "mapped": "client/network/ViaInteractionFixer",
+  "generic_fields": {},
+  "generic_methods": {
+   "d(Lnet/minecraft/entity/player/s;Lnet/minecraft/entity/t;)V": "update"
+  }
+ }
+}

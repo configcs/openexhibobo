@@ -1,0 +1,581 @@
+{
+ "Uy": {
+  "mapped": "client/management/AbstractManager",
+  "generic_fields": {},
+  "generic_methods": {
+   "A(I)V": "update",
+   "h()V": "update",
+   "k(Ljava/lang/Object;I)V": "update",
+   "L(Ljava/lang/Object;)V": "update",
+   "k(I)Ljava/lang/Object;": "computeObject",
+   "h(Ljava/lang/Object;)V": "update_2"
+  }
+ },
+ "UE": {
+  "mapped": "client/management/AccountData",
+  "generic_fields": {
+   "M:Ljava/lang/String;": "text",
+   "Q:Ljava/lang/String;": "text_2",
+   "p:Ljava/lang/String;": "text_3",
+   "q:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {}
+ },
+ "_V": {
+  "mapped": "client/management/BooleanSetting",
+  "generic_fields": {},
+  "generic_methods": {
+   "h()Ljava/lang/Boolean;": "getBoolean",
+   "W()Ljava/lang/Object;": "getObj",
+   "a(Ljava/lang/Object;)V": "setObj",
+   "D(Ljava/lang/Boolean;)V": "processBoolean"
+  }
+ },
+ "rC": {
+  "mapped": "client/management/DiscordRichPresence",
+  "generic_fields": {
+   "E:J": "time"
+  },
+  "generic_methods": {
+   "q()Z": "checkFlag",
+   "U(Ljava/lang/String;Ljava/lang/String;)V": "update"
+  }
+ },
+ "UH": {
+  "mapped": "client/management/DiscordRpcManager",
+  "generic_fields": {},
+  "generic_methods": {
+   "y()Z": "checkFlag",
+   "z(Ljava/lang/String;Ljava/lang/String;)V": "update"
+  }
+ },
+ "UY": {
+  "mapped": "client/management/FriendManager",
+  "generic_fields": {},
+  "generic_methods": {
+   "A()V": "update",
+   "g(Ljava/lang/String;Ljava/lang/String;)V": "update",
+   "P(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "O(Ljava/lang/String;)V": "processString",
+   "q(Ljava/lang/String;)Z": "isString",
+   "t()V": "update_2",
+   "p()V": "update_3"
+  }
+ },
+ "UO": {
+  "mapped": "client/management/INotification",
+  "generic_fields": {},
+  "generic_methods": {
+   "U(I)V": "update",
+   "t(I)V": "update_2",
+   "Y()J": "getLong",
+   "I(I)V": "update_3"
+  }
+ },
+ "rY": {
+  "mapped": "client/management/IrcMessage",
+  "generic_fields": {
+   "j:Ljava/lang/String;": "text",
+   "t:Ljava/lang/String;": "text_2",
+   "W:J": "time"
+  },
+  "generic_methods": {}
+ },
+ "rQ": {
+  "mapped": "client/management/IrcMusicPlayer",
+  "generic_fields": {
+   "E:Ljava/lang/Object;": "obj",
+   "c:J": "TIME"
+  },
+  "generic_methods": {
+   "x(Ljava/lang/String;)V": "processString",
+   "i(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "H(Ljava/lang/String;Ljava/io/File;)V": "update",
+   "z(Ljava/io/File;F)V": "update",
+   "n()V": "update"
+  }
+ },
+ "qf": {
+  "mapped": "client/management/JsonConfig",
+  "generic_fields": {
+   "ab:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "z()Z": "checkFlag",
+   "Y()Ljava/lang/String;": "getString"
+  }
+ },
+ "tS": {
+  "mapped": "client/management/MacroManager",
+  "generic_fields": {},
+  "generic_methods": {
+   "E()V": "update",
+   "n()V": "update_2",
+   "I(I)V": "update"
+  }
+ },
+ "yW": {
+  "mapped": "client/management/NcpCheckManager",
+  "generic_fields": {
+   "n:D": "val",
+   "v:J": "time"
+  },
+  "generic_methods": {
+   "V()V": "update",
+   "x(FF)F": "computeFloat",
+   "U(DDDDDD)D": "computeDouble"
+  }
+ },
+ "M": {
+  "mapped": "client/management/NickDetectorManager",
+  "generic_fields": {
+   "t:Z": "flag",
+   "z:Z": "flag_2"
+  },
+  "generic_methods": {
+   "K(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "Hl": {
+  "mapped": "client/management/Notification",
+  "generic_fields": {
+   "A:Ljava/lang/String;": "text",
+   "m:J": "time",
+   "u:J": "time_2",
+   "P:I": "value",
+   "a:J": "TIME",
+   "b:J": "TIME_2"
+  },
+  "generic_methods": {
+   "s()J": "getLong"
+  }
+ },
+ "eB": {
+  "mapped": "client/management/NotificationListRenderer",
+  "generic_fields": {},
+  "generic_methods": {
+   "x(Ljava/util/List;)V": "processList"
+  }
+ },
+ "e7": {
+  "mapped": "client/management/NotificationRenderCallback",
+  "generic_fields": {},
+  "generic_methods": {
+   "T(Ljava/util/List;)V": "render"
+  }
+ },
+ "n": {
+  "mapped": "client/management/NotificationType",
+  "generic_fields": {
+   "r:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "yV": {
+  "mapped": "client/management/OnlineUser",
+  "generic_fields": {
+   "s:Ljava/lang/String;": "text",
+   "V:Ljava/lang/String;": "text_2",
+   "y:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {}
+ },
+ "Uk": {
+  "mapped": "client/management/RealmsNotificationManager",
+  "generic_fields": {
+   "r:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "D()Z": "checkFlag",
+   "W()Z": "checkFlag_2"
+  }
+ },
+ "Gc": {
+  "mapped": "client/management/SettingGroup",
+  "generic_fields": {
+   "y:Ljava/util/List;": "list",
+   "U:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "b()Ljava/util/List;": "getList",
+   "c()I": "getInt",
+   "o(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "_4": {
+  "mapped": "client/management/SpotifyConfig",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text",
+   "t:Z": "flag"
+  },
+  "generic_methods": {
+   "k(Ljava/lang/String;Ljava/lang/String;)V": "update",
+   "i()V": "update",
+   "l()V": "update_2",
+   "R()V": "update_3",
+   "Z()Z": "checkFlag",
+   "a()Ljava/lang/String;": "getString",
+   "V()Z": "checkFlag_2",
+   "s(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "e()Z": "checkFlag_3"
+  }
+ },
+ "UN": {
+  "mapped": "client/management/SpotifyController",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "a()V": "update",
+   "P()V": "update_2",
+   "P()Z": "checkFlag",
+   "g()V": "update_3",
+   "s()I": "getInt",
+   "P(I)V": "update",
+   "j(J)V": "update",
+   "M()V": "update_4",
+   "B()V": "update_5",
+   "T()V": "update_6",
+   "d()Z": "checkFlag_2",
+   "I(Z)V": "update",
+   "v()V": "update_7",
+   "Y()Z": "checkFlag_3",
+   "t()Z": "checkFlag_4"
+  }
+ },
+ "_7": {
+  "mapped": "client/management/SpotifyMediaSession",
+  "generic_fields": {
+   "C:Z": "flag",
+   "m:Z": "flag_2",
+   "Y:Ljava/lang/String;": "text",
+   "X:Ljava/lang/String;": "text_2",
+   "W:J": "time",
+   "v:J": "time_2",
+   "k:Ljava/lang/String;": "text_3",
+   "P:I": "value",
+   "n:Z": "flag_3",
+   "u:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {
+   "o()Z": "isFlag_3",
+   "n()Z": "isFlag",
+   "b()V": "update",
+   "L()I": "getValue",
+   "L()V": "update_2",
+   "w()V": "update_3",
+   "Q(Ljava/lang/String;)V": "processString"
+  }
+ },
+ "rP": {
+  "mapped": "client/management/SpotifyResource",
+  "generic_fields": {
+   "f:Ljava/lang/String;": "text",
+   "X:Ljava/lang/String;": "text_2",
+   "a:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "Q()Ljava/lang/String;": "getString"
+  }
+ },
+ "Ub": {
+  "mapped": "client/management/TargetManager",
+  "generic_fields": {
+   "K:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "I(Ljava/lang/String;)V": "processString",
+   "f(Ljava/lang/String;)Z": "isString",
+   "G(Ljava/lang/String;)V": "processString_2",
+   "p()V": "update"
+  }
+ },
+ "rL": {
+  "mapped": "client/management/notifications/Notification",
+  "generic_fields": {
+   "P:Ljava/lang/String;": "text",
+   "M:Ljava/lang/String;": "text_2",
+   "x:J": "time",
+   "c:J": "time_2",
+   "h:F": "amount",
+   "u:F": "amount_2",
+   "N:F": "amount_3"
+  },
+  "generic_methods": {
+   "U(I)V": "update",
+   "t(I)V": "update_2",
+   "Y()J": "getLong",
+   "I(I)V": "update_3"
+  }
+ },
+ "eM": {
+  "mapped": "client/management/notifications/NotificationEntry",
+  "generic_fields": {
+   "H:Ljava/lang/String;": "text",
+   "b:Ljava/lang/String;": "text_2",
+   "W:I": "value",
+   "E:J": "time",
+   "I:J": "TIME",
+   "O:J": "TIME_2",
+   "o:J": "TIME_3",
+   "P:J": "TIME_4"
+  },
+  "generic_methods": {
+   "g()F": "getFloat",
+   "W()Z": "checkFlag"
+  }
+ },
+ "yh": {
+  "mapped": "client/management/spotify/SpotifyApiHelper",
+  "generic_fields": {
+   "o:Ljava/lang/String;": "text",
+   "D:I": "VALUE"
+  },
+  "generic_methods": {}
+ },
+ "yx": {
+  "mapped": "client/management/spotify/SpotifyConfig",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text",
+   "i:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "GU": {
+  "mapped": "client/management/spotify/SpotifyLocalServer",
+  "generic_fields": {
+   "U:I": "value",
+   "F:Z": "flag",
+   "r:Ljava/lang/String;": "text",
+   "Z:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "u()V": "update",
+   "D()V": "update_2"
+  }
+ },
+ "eY": {
+  "mapped": "client/management/spotify/SpotifyPlaybackState",
+  "generic_fields": {
+   "s:Z": "flag",
+   "e:Z": "flag_2",
+   "o:Ljava/lang/String;": "text",
+   "U:Ljava/lang/String;": "text_2",
+   "L:Z": "flag_3",
+   "n:J": "time",
+   "a:J": "time_2",
+   "c:J": "time_3",
+   "k:Z": "flag_4",
+   "W:Ljava/lang/String;": "text_3",
+   "q:J": "time_4",
+   "A:J": "time_5"
+  },
+  "generic_methods": {
+   "T()Z": "isFlag_4",
+   "D()Z": "isFlag_2",
+   "p()Z": "isFlag",
+   "f()Z": "isFlag_3"
+  }
+ },
+ "ex": {
+  "mapped": "client/management/spotify/SpotifyResourceData",
+  "generic_fields": {
+   "B:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "t8": {
+  "mapped": "client/management/waypoints/Waypoint",
+  "generic_fields": {
+   "b:Ljava/lang/String;": "text",
+   "u:I": "value",
+   "s:Ljava/lang/String;": "text_2",
+   "y:Z": "flag"
+  },
+  "generic_methods": {
+   "i()I": "getValue",
+   "v()Z": "isFlag"
+  }
+ },
+ "net/Y": {
+  "mapped": "client/minecraft/BetterGrass",
+  "generic_fields": {
+   "L:Z": "flag",
+   "h:Z": "flag_2",
+   "X:Z": "flag_3",
+   "f:Z": "flag_4",
+   "T:Z": "flag_5",
+   "g:Z": "flag_6",
+   "t:Z": "flag_7",
+   "u:Z": "flag_8",
+   "P:Z": "flag_9",
+   "J:Ljava/lang/String;": "text",
+   "j:Ljava/lang/String;": "text_2",
+   "O:Ljava/lang/String;": "text_3",
+   "w:Ljava/lang/String;": "text_4",
+   "D:Ljava/lang/String;": "text_5"
+  },
+  "generic_methods": {
+   "T()V": "update",
+   "Q(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "computeList",
+   "O(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "computeList_2",
+   "b(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "computeList_3",
+   "j(Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Ljava/util/List;)Ljava/util/List;": "computeList_4"
+  }
+ },
+ "net/UG": {
+  "mapped": "client/minecraft/BetterGrassHelper",
+  "generic_fields": {},
+  "generic_methods": {
+   "H()V": "update"
+  }
+ },
+ "net/Ue": {
+  "mapped": "client/minecraft/BiomeColorProvider",
+  "generic_fields": {},
+  "generic_methods": {
+   "v()Z": "checkFlag",
+   "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "computeInt"
+  }
+ },
+ "net/Up": {
+  "mapped": "client/minecraft/BlockAlias",
+  "generic_fields": {
+   "Q:I": "value",
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "q()I": "getValue"
+  }
+ },
+ "net/UY": {
+  "mapped": "client/minecraft/BlockAliases",
+  "generic_fields": {
+   "d:Z": "flag"
+  },
+  "generic_methods": {
+   "A(II)I": "computeInt",
+   "M()V": "update",
+   "F(Ljava/util/List;)V": "processList",
+   "U(Ljava/io/InputStream;Ljava/lang/String;Ljava/util/List;)V": "update",
+   "a(Ljava/util/List;Lnet/Up;)V": "update",
+   "R()V": "update_2"
+  }
+ },
+ "net/G4": {
+  "mapped": "client/minecraft/BlockColorProvider",
+  "generic_fields": {},
+  "generic_methods": {
+   "v()Z": "checkFlag",
+   "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "computeInt"
+  }
+ },
+ "net/k6": {
+  "mapped": "client/minecraft/BlockColorizer",
+  "generic_fields": {},
+  "generic_methods": {
+   "v()Z": "checkFlag",
+   "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "computeInt"
+  }
+ },
+ "net/ke": {
+  "mapped": "client/minecraft/BlockDirection",
+  "generic_fields": {},
+  "generic_methods": {
+   "E()I": "getInt",
+   "H()I": "getInt_2",
+   "n()I": "getInt_3",
+   "g()Z": "checkFlag"
+  }
+ },
+ "net/T3": {
+  "mapped": "client/minecraft/BlockModelList",
+  "generic_fields": {
+   "x:Ljava/util/List;": "list",
+   "g:Ljava/util/List;": "list_2",
+   "C:Ljava/util/List;": "list_3"
+  },
+  "generic_methods": {
+   "r()I": "getInt",
+   "c(Lnet/minecraft/client/renderer/block/model/m;Lnet/minecraft/block/state/j;)V": "update",
+   "h()V": "update"
+  }
+ },
+ "net/T5": {
+  "mapped": "client/minecraft/BlockModelRenderer",
+  "generic_fields": {
+   "I:Z": "flag",
+   "p:I": "VALUE",
+   "J:I": "VALUE_2",
+   "N:I": "VALUE_3",
+   "T:I": "VALUE_4",
+   "U:I": "VALUE_5",
+   "s:I": "VALUE_6",
+   "u:I": "VALUE_7",
+   "y:I": "VALUE_8",
+   "P:I": "VALUE_9",
+   "g:I": "VALUE_10"
+  },
+  "generic_methods": {
+   "S([IILnet/minecraft/client/renderer/texture/L;Lnet/minecraft/client/renderer/texture/L;)V": "update",
+   "N(II)I": "computeInt",
+   "r(II)I": "computeInt_2",
+   "S(II)I": "computeInt_3",
+   "f(Lnet/c;Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;IILnet/minecraft/client/renderer/texture/L;ILnet/U7;)I": "computeInt",
+   "c(II[Z)V": "update",
+   "K(Lnet/minecraft/client/renderer/texture/R;Lnet/minecraft/client/resources/J;)V": "update",
+   "d([[Lnet/c;)Ljava/util/List;": "computeList",
+   "x()Z": "checkFlag",
+   "P(Lnet/c;Ljava/util/List;)V": "update",
+   "e(Lnet/c;Ljava/util/List;)V": "update_2",
+   "p(Lnet/c;Ljava/util/List;I)V": "update"
+  }
+ },
+ "net/Tv": {
+  "mapped": "client/minecraft/BlockPosLineIterator",
+  "generic_fields": {
+   "l:D": "val",
+   "k:D": "val_2",
+   "g:I": "value",
+   "T:I": "value_2",
+   "M:D": "val_3",
+   "u:D": "val_4",
+   "h:D": "val_5",
+   "G:D": "val_6",
+   "W:I": "value_3",
+   "t:D": "val_7",
+   "L:D": "val_8",
+   "Y:Z": "flag"
+  },
+  "generic_methods": {
+   "s()V": "update"
+  }
+ },
+ "net/U7": {
+  "mapped": "client/minecraft/BlockRenderContext",
+  "generic_fields": {
+   "b:I": "value",
+   "W:I": "value_2",
+   "k:I": "value_3",
+   "l:I": "value_4",
+   "R:Ljava/util/List;": "list",
+   "u:Ljava/util/List;": "list_2",
+   "r:Z": "flag",
+   "V:I": "VALUE",
+   "A:I": "VALUE_2",
+   "Z:I": "VALUE_3"
+  },
+  "generic_methods": {
+   "q(Ljava/util/List;)Z": "isList",
+   "s()Z": "checkFlag",
+   "m(Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;)V": "update",
+   "V(Z)V": "setFlag",
+   "A()I": "getInt",
+   "U()Z": "isFlag",
+   "U()I": "getInt_2",
+   "W([Lnet/minecraft/client/renderer/block/model/m;)Ljava/util/List;": "computeList",
+   "H()Ljava/util/List;": "getList",
+   "C()Z": "checkFlag_2"
+  }
+ }
+}

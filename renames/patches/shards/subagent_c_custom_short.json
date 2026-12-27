@@ -1,0 +1,410 @@
+{
+  "G3": {
+    "mapped": "exhibition/gui/altmanager/GuiAltLogin",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "GA": {
+    "mapped": "client/network/ViaEncodeHandler",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "w(Lio/netty/channel/ChannelHandlerContext;Lio/netty/buffer/ByteBuf;Ljava/util/List;)V"
+    ]
+  },
+  "GD": {
+    "mapped": "exhibition/util/security/AuthResult",
+    "unmapped_fields": [
+      "X:Z",
+      "j:I",
+      "n:Z",
+      "o:Ljava/lang/String;"
+    ],
+    "unmapped_methods": []
+  },
+  "GK": {
+    "mapped": "exhibition/gui/generators/gui/AltGeneratorGUI",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "GM": {
+    "mapped": "exhibition/gui/generators/gui/AlteningGeneratorGUI",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "GO": {
+    "mapped": "exhibition/gui/screen/impl/mainmenu/GuiVanillaMainMenu",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "GQ": {
+    "mapped": "exhibition/gui/screen/GuiChangelog",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "Gd": {
+    "mapped": "exhibition/gui/altmanager/GuiAltManager",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "Gi": {
+    "mapped": "exhibition/gui/altmanager/GuiAddAlt",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "Gn": {
+    "mapped": "client/gui/VersionInfoScreen",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "Gr": {
+    "mapped": "exhibition/gui/altmanager/GuiRenameAlt",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "Gz": {
+    "mapped": "exhibition/gui/screen/impl/mainmenu/GuiLoginMenu",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "H7": {
+    "mapped": "exhibition/util/security/SessionHeartbeat",
+    "unmapped_fields": [
+      "w:J",
+      "l:Z",
+      "c:[Ljava/lang/Long;"
+    ],
+    "unmapped_methods": []
+  },
+  "Hm": {
+    "mapped": "exhibition/gui/screen/LoginThread",
+    "unmapped_fields": [
+      "h:Z",
+      "W:Z",
+      "o:Z"
+    ],
+    "unmapped_methods": []
+  },
+  "UV": {
+    "mapped": "exhibition/gui/screen/impl/mainmenu/GuiModdedMainMenu",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "eD": {
+    "mapped": "client/network/ViaChannelTransformer",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "J()LqE;",
+      "a()LGA;",
+      "N()Ljava/lang/String;",
+      "f()Ljava/lang/String;",
+      "Q()Ljava/lang/String;",
+      "F()Ljava/lang/String;",
+      "V()Lcom/viaversion/viaversion/api/connection/UserConnection;"
+    ]
+  },
+  "eK": {
+    "mapped": "exhibition/util/security/LoginUtil",
+    "unmapped_fields": [
+      "A:I"
+    ],
+    "unmapped_methods": []
+  },
+  "eo": {
+    "mapped": "client/network/via/CompressionNames",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "N()Ljava/lang/String;",
+      "f()Ljava/lang/String;",
+      "Q()Ljava/lang/String;",
+      "F()Ljava/lang/String;"
+    ]
+  },
+  "eq": {
+    "mapped": "exhibition/util/security/SocketAuthClient",
+    "unmapped_fields": [
+      "w:Ljava/lang/String;",
+      "K:I",
+      "t:I",
+      "L:Ljava/net/Socket;",
+      "h:Ljava/io/BufferedReader;",
+      "Y:Ljava/io/PrintWriter;",
+      "X:Lcom/google/gson/Gson;",
+      "o:Ljava/security/PublicKey;"
+    ],
+    "unmapped_methods": []
+  },
+  "i": {
+    "mapped": "client/network/ViaLoadingBasePlatform",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "G(Ljava/lang/Runnable;)LyP;",
+      "t(Ljava/lang/Runnable;J)LyP;",
+      "A(Ljava/lang/Runnable;)LyP;",
+      "d(Ljava/lang/Runnable;J)LyP;",
+      "Z(Ljava/lang/Runnable;J)LyP;",
+      "i()Ler;"
+    ]
+  },
+  "l": {
+    "mapped": "exhibition/management/notifications/NotificationManager",
+    "unmapped_fields": [
+      "l:Ljava/util/List;",
+      "Z:L_e;",
+      "d:[Ljava/lang/Long;"
+    ],
+    "unmapped_methods": []
+  },
+  "net/D6": {
+    "mapped": "client/gui/GuiShaders",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/DC": {
+    "mapped": "client/minecraft/GuiCapeOF",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/DG": {
+    "mapped": "client/minecraft/GuiOtherSettingsOF",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/DH": {
+    "mapped": "client/minecraft/optifine/GuiPerformanceSettings",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/DI": {
+    "mapped": "client/minecraft/ClientPlayerController",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "k(Lnet/minecraft/util/h;Lnet/minecraft/util/QW;)Z",
+      "H(Lnet/minecraft/entity/player/s;Lnet/minecraft/world/e;Lnet/minecraft/item/aM;)Z",
+      "C(Lnet/minecraft/client/entity/a;Lnet/minecraft/client/multiplayer/R;Lnet/minecraft/item/aM;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/T;Lnet/minecraft/util/m;)Z"
+    ]
+  },
+  "net/DK": {
+    "mapped": "client/minecraft/optifine/GuiAnimationSettings",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/DS": {
+    "mapped": "client/minecraft/GlDebug",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "N(I)Ljava/lang/String;",
+      "g(I)Ljava/lang/String;",
+      "i(I)Ljava/lang/String;"
+    ]
+  },
+  "net/DV": {
+    "mapped": "client/minecraft/optifine/GuiDetailSettings",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/Da": {
+    "mapped": "client/minecraft/GuiMessageScreen",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/Dd": {
+    "mapped": "client/gui/GuiQualitySettings",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/Dl": {
+    "mapped": "client/gui/GuiShaderOptions",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "f(Lnet/minecraft/client/gui/F;)V"
+    ]
+  },
+  "net/Q": {
+    "mapped": "client/util/BlockRegionCache",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "W(Lnet/minecraft/util/h;)Lnet/minecraft/world/biome/d;"
+    ]
+  },
+  "net/S": {
+    "mapped": "client/minecraft/VertexCallback",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "A(Lnet/T1;)V"
+    ]
+  },
+  "net/TZ": {
+    "mapped": "client/management/DiscordPresenceReloadListener",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "F()Lnet/T8;"
+    ]
+  },
+  "net/Tm": {
+    "mapped": "client/minecraft/ModelTextureBinding",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "b()Ljava/lang/Class;",
+      "r(Ljava/lang/Class;)V",
+      "T()Lnet/minecraft/util/QZ;",
+      "v(Lnet/minecraft/util/QZ;)V"
+    ]
+  },
+  "net/j": {
+    "mapped": "client/util/OptionalFunction",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "q(Lcom/google/common/base/Optional;)Lcom/google/common/base/Optional;"
+    ]
+  },
+  "net/u": {
+    "mapped": "client/minecraft/VertexBuilderCallback",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "C()LyF;"
+    ]
+  },
+  "o": {
+    "mapped": "exhibition/util/security/MineSenseAuthClient",
+    "unmapped_fields": [
+      "M:Ljava/lang/String;",
+      "h:Ljava/lang/String;",
+      "D:I",
+      "S:Ljava/lang/String;",
+      "C:Ljava/lang/String;",
+      "s:Ljava/lang/String;",
+      "E:Ljava/security/PublicKey;",
+      "v:I"
+    ],
+    "unmapped_methods": []
+  },
+  "o2": {
+    "mapped": "client/obf/ReflectionNameResolver",
+    "unmapped_fields": [
+      "k:I",
+      "j:Ljava/lang/String;",
+      "c:Ljava/util/concurrent/ConcurrentHashMap;",
+      "d:Ljava/util/concurrent/ConcurrentHashMap;",
+      "e:Z",
+      "f:Ljava/lang/String;",
+      "h:Ljava/util/concurrent/ConcurrentHashMap;"
+    ],
+    "unmapped_methods": [
+      "a(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "b(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "c(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "d(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "e(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "f(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "g(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "h(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "i(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "j(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "k(Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "a(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)V",
+      "a(Ljava/lang/String;)Ljava/lang/String;",
+      "b(Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Class;)Ljava/lang/String;",
+      "c(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;",
+      "b(Ljava/lang/String;)Ljava/lang/String;",
+      "a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+      "a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;",
+      "a(Ljava/lang/Class;)Ljava/lang/String;",
+      "b(Ljava/lang/Class;)Ljava/util/ArrayList;",
+      "b(Ljava/lang/Class;Ljava/util/ArrayList;Ljava/util/concurrent/ConcurrentHashMap;)V",
+      "c(Ljava/lang/Class;)Ljava/lang/String;"
+    ]
+  },
+  "qE": {
+    "mapped": "client/network/ViaPacketDecoder",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "A(Lio/netty/channel/ChannelHandlerContext;Lio/netty/buffer/ByteBuf;Ljava/util/List;)V"
+    ]
+  },
+  "rD": {
+    "mapped": "exhibition/management/ChatOutput",
+    "unmapped_fields": [
+      "m:LrD;",
+      "C:Ljava/util/List;",
+      "T:LeB;"
+    ],
+    "unmapped_methods": []
+  },
+  "rb": {
+    "mapped": "exhibition/management/OnlineUsersManager",
+    "unmapped_fields": [
+      "J:Lrb;",
+      "j:Ljava/util/Map;"
+    ],
+    "unmapped_methods": []
+  },
+  "t4": {
+    "mapped": "client/network/ViaVersionAPI",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "j(Lcom/viaversion/viaversion/api/connection/UserConnection;)Lcom/viaversion/viaversion/api/protocol/version/ProtocolVersion;",
+      "H(Lcom/viaversion/viaversion/api/connection/UserConnection;Lio/netty/buffer/ByteBuf;)V"
+    ]
+  },
+  "yP": {
+    "mapped": "client/misc/PlatformTaskWrapper",
+    "unmapped_fields": [],
+    "unmapped_methods": [
+      "i()Lcom/viaversion/viaversion/api/scheduler/Task;",
+      "U()Lcom/viaversion/viaversion/api/scheduler/TaskStatus;"
+    ]
+  },
+  "yb": {
+    "mapped": "exhibition/util/security/AuthenticatedUser",
+    "unmapped_fields": [
+      "u:Z",
+      "R:Ljava/lang/String;",
+      "K:Ljava/lang/String;",
+      "S:Ljava/lang/String;",
+      "f:Ljava/util/List;",
+      "X:Ljava/util/List;",
+      "A:Ljava/util/List;",
+      "o:Ljava/lang/Object;",
+      "c:J"
+    ],
+    "unmapped_methods": []
+  }
+}

@@ -1,0 +1,400 @@
+{
+ "t7": {
+  "fields": {
+   "c:Ljava/lang/String;": "USAGE"
+  },
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tA": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute",
+   "Z()V": "savePalette",
+   "x()V": "loadPalette"
+  }
+ },
+ "tG": {
+  "fields": {
+   "a:Ljava/lang/String;": "description",
+   "O:Ljava/lang/String;": "PREFIX"
+  },
+  "methods": {
+   "H()V": "showDescription",
+   "Z(Ljava/lang/String;)Z": "matchesAlias",
+   "f()V": "showUsage",
+   "c(Ljava/lang/String;)V": "sendMessage",
+   "y()Ljava/lang/String;": "getAlias"
+  }
+ },
+ "tp": {
+  "fields": {
+   "c:Ljava/lang/String;": "COPIED_MESSAGE"
+  },
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "yS": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tH": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tx": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tl": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tP": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tZ": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "ta": {
+  "fields": {
+   "B:Z": "isListening",
+   "d:J": "SCAN_TIMEOUT_MS"
+  },
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tq": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tb": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tN": {
+  "fields": {
+   "c:Ljava/lang/String;": "USAGE"
+  },
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "tX": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute",
+   "p(Ljava/lang/String;)V": "setClientSecret",
+   "m(Ljava/lang/String;)V": "setClientId",
+   "e()V": "showStatus",
+   "Q()V": "resetConfig",
+   "M(Ljava/lang/String;)Ljava/lang/String;": "maskSecret"
+  }
+ },
+ "t6": {
+  "fields": {},
+  "methods": {
+   "O([Ljava/lang/String;)V": "execute"
+  }
+ },
+ "HY": {
+  "fields": {
+   "A:Z": "cancelled"
+  },
+  "methods": {
+   "N()V": "fire",
+   "w()Z": "isCancelled",
+   "y(Z)V": "setCancelled"
+  }
+ },
+ "U2": {
+  "fields": {},
+  "methods": {
+   "u()I": "getPriority"
+  }
+ },
+ "y1": {
+  "fields": {
+   "G:Ljava/util/List;": "listeners"
+  },
+  "methods": {
+   "w(LHY;)V": "dispatchEvent",
+   "d()Ljava/util/List;": "getListeners"
+  }
+ },
+ "HW": {
+  "fields": {
+   "Q:F": "yaw",
+   "C:F": "pitch",
+   "J:F": "prevYaw",
+   "y:F": "prevPitch"
+  },
+  "methods": {
+   "e(FFFF)V": "fire"
+  }
+ },
+ "HJ": {
+  "fields": {
+   "S:Z": "preAttack"
+  },
+  "methods": {
+   "m()Z": "isPreAttack",
+   "K(Lnet/minecraft/entity/t;Z)V": "fire",
+   "I()Z": "isPostAttack"
+  }
+ },
+ "He": {
+  "fields": {
+   "W:Z": "active",
+   "b:F": "partialTicks"
+  },
+  "methods": {
+   "Q()Z": "isActive",
+   "L(ZF)V": "fire"
+  }
+ },
+ "Ha": {
+  "fields": {},
+  "methods": {
+   "U(Lnet/minecraft/block/x;Lnet/minecraft/util/h;Lnet/minecraft/util/Qm;)V": "fire"
+  }
+ },
+ "HT": {
+  "fields": {},
+  "methods": {
+   "D(Lnet/minecraft/block/x;Lnet/minecraft/util/h;Lnet/minecraft/util/Qm;)V": "fire"
+  }
+ },
+ "Hb": {
+  "fields": {
+   "L:F": "damage"
+  },
+  "methods": {
+   "w(Lnet/minecraft/util/h;Lnet/minecraft/util/QW;F)V": "fire"
+  }
+ },
+ "Hz": {
+  "fields": {},
+  "methods": {
+   "N()V": "fire"
+  }
+ },
+ "CV": {
+  "fields": {
+   "a:Z": "value"
+  },
+  "methods": {
+   "z(Z)V": "fire",
+   "d(Z)V": "setValue",
+   "o()Z": "isValue"
+  }
+ },
+ "HC": {
+  "fields": {
+   "u:Z": "value"
+  },
+  "methods": {
+   "n(Z)V": "setValue",
+   "P()Z": "isValue",
+   "J(Z)V": "fire"
+  }
+ },
+ "Hq": {
+  "fields": {
+   "n:Ljava/lang/String;": "message"
+  },
+  "methods": {
+   "Q(Ljava/lang/String;)V": "fire"
+  }
+ },
+ "HR": {
+  "fields": {
+   "y:D": "distance"
+  },
+  "methods": {
+   "u(D)V": "fire"
+  }
+ },
+ "HF": {
+  "fields": {
+   "w:D": "x",
+   "G:D": "y",
+   "P:D": "z"
+  },
+  "methods": {
+   "C(Lnet/minecraft/entity/t;DDD)V": "fire"
+  }
+ },
+ "Cy": {
+  "fields": {
+   "G:Z": "preTick"
+  },
+  "methods": {
+   "O()Z": "isPreTick",
+   "r(Ljava/lang/Boolean;)V": "fire"
+  }
+ },
+ "HD": {
+  "fields": {
+   "X:I": "keyCode"
+  },
+  "methods": {
+   "O(I)V": "setKeyCode",
+   "S(I)V": "fire",
+   "J()I": "getKeyCode"
+  }
+ },
+ "CG": {
+  "fields": {
+   "f:Z": "pre"
+  },
+  "methods": {
+   "j()Z": "isPost",
+   "b()Z": "isPre",
+   "I(Z)V": "fire"
+  }
+ },
+ "H2": {
+  "fields": {
+   "m:I": "button",
+   "s:Z": "pressed"
+  },
+  "methods": {
+   "v()I": "getButton",
+   "s(IZ)V": "fire",
+   "t()Z": "isNoButton",
+   "c()Z": "isPressed",
+   "Z(I)V": "setButton",
+   "D(Z)V": "setPressed"
+  }
+ },
+ "CE": {
+  "fields": {
+   "I:I": "slotOverride",
+   "z:I": "scrollDelta"
+  },
+  "methods": {
+   "F(I)I": "computeSlot",
+   "H(II)V": "fire",
+   "B()I": "getSlotOverride"
+  }
+ },
+ "H4": {
+  "fields": {
+   "Y:D": "x",
+   "m:D": "y",
+   "w:D": "z"
+  },
+  "methods": {
+   "m(DDD)V": "fire"
+  }
+ },
+ "C9": {
+  "fields": {
+   "H:D": "motionY",
+   "h:D": "motionDelta",
+   "E:Z": "modified",
+   "F:Z": "preMove"
+  },
+  "methods": {
+   "F(Z)V": "setModified",
+   "E(ZDD)V": "fire",
+   "h()Z": "isModified",
+   "m(ZD)V": "fire",
+   "t()Z": "isPreMove"
+  }
+ },
+ "Hn": {
+  "fields": {
+   "h:F": "moveForward",
+   "I:F": "moveStrafe",
+   "Z:Z": "jump",
+   "g:Z": "sneak",
+   "V:D": "slowdown"
+  },
+  "methods": {
+   "R(Z)V": "setJump",
+   "o()Z": "isSneak",
+   "z()Z": "isJump",
+   "d(Z)V": "setSneak",
+   "c(FFZZD)V": "fire"
+  }
+ },
+ "HS": {
+  "fields": {
+   "g:Z": "outbound"
+  },
+  "methods": {
+   "D()Z": "isOutbound",
+   "i(Lnet/minecraft/network/y;Z)V": "fire",
+   "l()Z": "isInbound"
+  }
+ },
+ "H6": {
+  "fields": {
+   "C:Z": "pre",
+   "p:F": "yaw",
+   "N:F": "pitch",
+   "P:D": "y",
+   "k:Z": "onGround",
+   "Z:Z": "forcePosition",
+   "t:Z": "forceUpdate"
+  },
+  "methods": {
+   "R()Z": "isForceUpdate",
+   "h(DFFZ)V": "fire",
+   "n()Z": "isOnGround",
+   "N()V": "fire",
+   "k()Z": "isPost",
+   "l()Z": "isPre",
+   "Q()Z": "isForcePosition"
+  }
+ },
+ "HL": {
+  "fields": {},
+  "methods": {
+   "N()V": "fire"
+  }
+ },
+ "H8": {
+  "fields": {},
+  "methods": {
+   "N()V": "fire"
+  }
+ },
+ "Hi": {
+  "fields": {
+   "L:D": "distance"
+  },
+  "methods": {
+   "J(D)V": "fire"
+  }
+ },
+ "HM": {
+  "fields": {
+   "U:F": "partialTicks"
+  },
+  "methods": {}
+ }
+}

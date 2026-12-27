@@ -1,0 +1,617 @@
+{
+ "q4": {
+  "mapped": "exhibition/module/impl/hud/ArmorStatus",
+  "generic_fields": {},
+  "generic_methods": {
+   "s(I)Ljava/lang/String;": "computeString",
+   "b(Ljava/lang/String;II)V": "update"
+  }
+ },
+ "qS": {
+  "mapped": "exhibition/module/impl/hud/HUD",
+  "generic_fields": {
+   "_I:Ljava/lang/String;": "text",
+   "_V:Ljava/lang/String;": "text_2",
+   "_2:Ljava/lang/String;": "text_3",
+   "_H:I": "value",
+   "E:Z": "flag",
+   "_T:D": "val",
+   "W:D": "val_2",
+   "_7:D": "val_3",
+   "_X:D": "val_4",
+   "_s:I": "value_2",
+   "_C:Z": "flag_2"
+  },
+  "generic_methods": {
+   "o()Z": "checkFlag",
+   "j()Z": "checkFlag_2",
+   "I()Z": "checkFlag_3",
+   "X()Z": "checkFlag_4",
+   "h()I": "getInt",
+   "J()Z": "checkFlag_5",
+   "X()Ljava/lang/String;": "getString",
+   "x()V": "update",
+   "K()Z": "checkFlag_6",
+   "w()Ljava/lang/String;": "getString_2"
+  }
+ },
+ "qR": {
+  "mapped": "exhibition/module/impl/hud/Indicators",
+  "generic_fields": {
+   "m:Ljava/util/Map;": "map",
+   "Kk:Ljava/lang/String;": "text",
+   "Kj:Ljava/lang/String;": "text_2",
+   "W:Z": "flag"
+  },
+  "generic_methods": {
+   "x()V": "update",
+   "G(DDDD)F": "computeFloat"
+  }
+ },
+ "q8": {
+  "mapped": "exhibition/module/impl/hud/Radar",
+  "generic_fields": {
+   "W:Ljava/lang/String;": "text",
+   "v:Ljava/lang/String;": "text_2",
+   "_Q:Ljava/lang/String;": "text_3",
+   "m:Ljava/lang/String;": "text_4",
+   "D:Z": "flag",
+   "_Y:F": "amount"
+  },
+  "generic_methods": {}
+ },
+ "qd": {
+  "mapped": "exhibition/module/impl/hud/TargetHUD",
+  "generic_fields": {
+   "kj:Z": "flag",
+   "kV:Z": "flag_2",
+   "W:D": "val",
+   "kE:D": "val_2",
+   "kw:D": "val_3",
+   "kL:D": "val_4",
+   "kp:D": "val_5",
+   "kd:D": "val_6",
+   "D:F": "amount",
+   "m:F": "amount_2"
+  },
+  "generic_methods": {
+   "k(FFFFFFFFFF)V": "render",
+   "S(DDDDDII)V": "update",
+   "h(DDDDI)V": "update",
+   "N(Lnet/minecraft/entity/player/s;II)V": "render",
+   "G(Lnet/minecraft/entity/player/s;II)V": "render_2",
+   "T(Lnet/minecraft/entity/player/s;II)V": "render_3",
+   "D(Lnet/minecraft/entity/player/s;II)V": "render_4",
+   "T(IF)I": "computeInt",
+   "y(IIIFFLnet/minecraft/entity/z;)V": "update",
+   "G(Lnet/minecraft/entity/z;FFIIZ)V": "update"
+  }
+ },
+ "qr": {
+  "mapped": "exhibition/module/impl/movement/AntiFall",
+  "generic_fields": {
+   "D:Z": "flag",
+   "m:Ljava/lang/String;": "text",
+   "W:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "t()Z": "checkFlag",
+   "m()Z": "checkFlag_2"
+  }
+ },
+ "qM": {
+  "mapped": "exhibition/module/impl/movement/Blink",
+  "generic_fields": {
+   "v:Ljava/util/List;": "list",
+   "D:I": "value"
+  },
+  "generic_methods": {
+   "H()V": "update",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "G()V": "update_2"
+  }
+ },
+ "qz": {
+  "mapped": "exhibition/module/impl/movement/Fly",
+  "generic_fields": {
+   "tj:Ljava/lang/String;": "text",
+   "tU:Ljava/lang/String;": "text_2",
+   "t1:Ljava/lang/String;": "text_3",
+   "E:Ljava/lang/String;": "text_4",
+   "tM:D": "val",
+   "t9:D": "val_2",
+   "tX:D": "val_3",
+   "t_:Z": "flag",
+   "D:Z": "flag_2",
+   "tp:Z": "flag_3",
+   "t5:Z": "flag_4",
+   "v:I": "value",
+   "tD:I": "value_2",
+   "ts:I": "value_3",
+   "W:I": "value_4",
+   "tE:I": "value_5",
+   "tK:I": "value_6",
+   "tN:D": "val_4",
+   "th:D": "val_5",
+   "tB:Z": "flag_5",
+   "tc:Z": "flag_6",
+   "tk:Z": "flag_7",
+   "t0:Z": "flag_8",
+   "m:Z": "flag_9",
+   "td:Z": "flag_10"
+  },
+  "generic_methods": {
+   "e()V": "update",
+   "D()V": "update_2",
+   "R()Z": "checkFlag",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "f()V": "update_5",
+   "a()V": "update_6",
+   "V()D": "getDouble",
+   "S()V": "update_7",
+   "S()D": "getDouble_2",
+   "l()Z": "checkFlag_2",
+   "M(LH4;D)V": "update"
+  }
+ },
+ "WV": {
+  "mapped": "exhibition/module/impl/movement/FreecamTP",
+  "generic_fields": {
+   "D:Ljava/util/List;": "list",
+   "E:I": "value",
+   "W:I": "value_2"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ },
+ "Wm": {
+  "mapped": "exhibition/module/impl/movement/LongJump",
+  "generic_fields": {
+   "xE:Lql;": "mode",
+   "v:I": "value",
+   "W:Z": "flag",
+   "D:I": "value_2"
+  },
+  "generic_methods": {
+   "R()Z": "checkFlag",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "N()Z": "checkFlag_2",
+   "C()I": "getInt",
+   "M()I": "getInt_2",
+   "x()I": "getInt_3",
+   "s(FFF)F": "computeFloat"
+  }
+ },
+ "WE": {
+  "mapped": "exhibition/module/impl/movement/Phase",
+  "generic_fields": {
+   "D:I": "value",
+   "m:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "R()Z": "checkFlag"
+  }
+ },
+ "Wy": {
+  "mapped": "exhibition/module/impl/movement/Speed",
+  "generic_fields": {
+   "sj:Ljava/lang/String;": "text",
+   "W:Z": "flag",
+   "sJ:D": "val",
+   "sB:D": "val_2",
+   "s9:D": "val_3",
+   "E:I": "value",
+   "s1:I": "value_2",
+   "sc:I": "value_3",
+   "so:Z": "flag_2",
+   "s6:F": "amount",
+   "sk:Z": "flag_3",
+   "s4:I": "value_4",
+   "m:I": "value_5",
+   "hb:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "f()D": "getDouble",
+   "Y(LH4;D)V": "update"
+  }
+ },
+ "W7": {
+  "mapped": "exhibition/module/impl/movement/Step",
+  "generic_fields": {
+   "E:I": "value"
+  },
+  "generic_methods": {
+   "M()V": "update_4"
+  }
+ },
+ "Wc": {
+  "mapped": "exhibition/module/impl/movement/TargetStrafe",
+  "generic_fields": {
+   "W:Z": "flag",
+   "db:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "L(FD)F": "computeFloat",
+   "N(Lnet/minecraft/entity/z;DD)F": "computeFloat",
+   "x()Z": "checkFlag",
+   "L()Z": "checkFlag_2"
+  }
+ },
+ "WA": {
+  "mapped": "exhibition/module/impl/other/Animations",
+  "generic_fields": {},
+  "generic_methods": {
+   "b()Ljava/lang/String;": "getString",
+   "t()V": "update_7"
+  }
+ },
+ "Wf": {
+  "mapped": "exhibition/module/impl/other/AntiVanish",
+  "generic_fields": {
+   "E:Ljava/util/List;": "list",
+   "W:I": "value",
+   "D:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "Wk": {
+  "mapped": "exhibition/module/impl/other/AutoGG",
+  "generic_fields": {
+   "W:J": "TIME"
+  },
+  "generic_methods": {
+   "I()V": "update"
+  }
+ },
+ "Wg": {
+  "mapped": "exhibition/module/impl/other/AutoMath",
+  "generic_fields": {
+   "cb:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "W_": {
+  "mapped": "exhibition/module/impl/other/AutoOOF",
+  "generic_fields": {
+   "E:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "Ww": {
+  "mapped": "exhibition/module/impl/other/AutoPlay",
+  "generic_fields": {},
+  "generic_methods": {
+   "p()V": "update"
+  }
+ },
+ "WI": {
+  "mapped": "exhibition/module/impl/other/AutoSay",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text",
+   "m:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "_F": {
+  "mapped": "exhibition/module/impl/other/BanStats",
+  "generic_fields": {
+   "G:Z": "flag",
+   "I:J": "time"
+  },
+  "generic_methods": {
+   "d()V": "update"
+  }
+ },
+ "WU": {
+  "mapped": "exhibition/module/impl/other/BedFucker",
+  "generic_fields": {
+   "D:Z": "flag",
+   "v:Z": "flag_2",
+   "W:J": "time"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ },
+ "Wp": {
+  "mapped": "exhibition/module/impl/other/ChatCommands",
+  "generic_fields": {
+   "W:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "We": {
+  "mapped": "exhibition/module/impl/other/ChestStealer",
+  "generic_fields": {
+   "ea:LyO;": "mode",
+   "eN:Z": "flag",
+   "eA:Z": "flag_2",
+   "m:Z": "flag_3",
+   "eE:Ljava/util/List;": "list",
+   "D:Z": "FLAG"
+  },
+  "generic_methods": {
+   "E()Z": "checkFlag",
+   "d(Ljava/util/List;Ljava/util/Set;Ltm;)V": "update",
+   "z(Ljava/util/List;Ljava/util/Set;IFI)V": "update",
+   "Q(Lnet/minecraft/client/gui/inventory/t;I)V": "update",
+   "S()Z": "checkFlag_2",
+   "h()V": "update",
+   "A()F": "getFloat"
+  }
+ },
+ "WJ": {
+  "mapped": "exhibition/module/impl/other/DeathClip",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text",
+   "W:Ljava/lang/String;": "text_2",
+   "E:Ljava/lang/String;": "text_3",
+   "D:Z": "flag",
+   "v:I": "value"
+  },
+  "generic_methods": {}
+ },
+ "Wb": {
+  "mapped": "exhibition/module/impl/other/HackerDetect",
+  "generic_fields": {
+   "vK:Z": "flag",
+   "v:Z": "flag_2",
+   "vC:D": "val"
+  },
+  "generic_methods": {
+   "T()V": "update"
+  }
+ },
+ "WW": {
+  "mapped": "exhibition/module/impl/other/KillSults",
+  "generic_fields": {
+   "E:Ljava/util/List;": "list",
+   "cb:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "u()V": "update",
+   "B(Ljava/lang/String;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "WX": {
+  "mapped": "exhibition/module/impl/other/LightningLog",
+  "generic_fields": {
+   "W:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "O()V": "update_6"
+  }
+ },
+ "WT": {
+  "mapped": "exhibition/module/impl/other/NickDetector",
+  "generic_fields": {
+   "vu:Ljava/util/List;": "list",
+   "vb:I": "value",
+   "v3:Ljava/util/List;": "list_2",
+   "D:Ljava/util/List;": "list_3",
+   "vx:Ljava/util/List;": "list_4",
+   "vc:Ljava/util/List;": "list_5",
+   "v:Ljava/util/List;": "list_6",
+   "vh:Ljava/util/List;": "list_7",
+   "vQ:Z": "flag",
+   "E:I": "value_2",
+   "W:Z": "flag_2",
+   "vD:I": "value_3",
+   "vn:Z": "flag_3"
+  },
+  "generic_methods": {
+   "Q()V": "update",
+   "O()V": "update_6",
+   "t()V": "update_7"
+  }
+ },
+ "W2": {
+  "mapped": "exhibition/module/impl/other/PingSpoof",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "m:I": "value"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "z()Ljava/util/Set;": "getSet",
+   "z()V": "update",
+   "d()V": "update_2"
+  }
+ },
+ "W4": {
+  "mapped": "exhibition/module/impl/other/PitNotifications",
+  "generic_fields": {
+   "m:Ljava/util/List;": "list",
+   "W:Ljava/util/List;": "list_2"
+  },
+  "generic_methods": {}
+ },
+ "Wo": {
+  "mapped": "exhibition/module/impl/other/Spotify",
+  "generic_fields": {
+   "fY:Ljava/lang/String;": "MODE",
+   "fS:Ljava/lang/String;": "text",
+   "fJ:Ljava/lang/String;": "text_2",
+   "fE:I": "value",
+   "v:I": "value_2",
+   "fw:Ljava/lang/String;": "text_3",
+   "fj:I": "value_3",
+   "f5:I": "value_4",
+   "fz:Ljava/lang/String;": "text_4",
+   "fN:Z": "flag",
+   "fx:D": "val",
+   "fT:D": "val_2",
+   "f6:D": "val_3",
+   "W:D": "val_4"
+  },
+  "generic_methods": {
+   "F()I": "getInt",
+   "D(J)Ljava/lang/String;": "computeString",
+   "R()I": "getInt_2",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "p(FFLnet/minecraft/client/gui/Z;)V": "update",
+   "i()Z": "checkFlag",
+   "P()Z": "checkFlag_2",
+   "W()Ljava/lang/String;": "getString",
+   "g()Z": "checkFlag_3",
+   "n(Ljava/lang/String;)Z": "isString",
+   "b()V": "update",
+   "g()V": "update_2",
+   "v(FFLnet/minecraft/client/gui/Z;II)V": "update",
+   "Z(FFLnet/minecraft/client/gui/Z;)V": "render",
+   "A(FFLnet/minecraft/client/gui/Z;)V": "update_2",
+   "d()V": "update_5",
+   "L(I)V": "update",
+   "l()V": "update_6",
+   "j(FFILGN;)V": "render",
+   "R(Ljava/lang/String;FFILnet/minecraft/client/gui/Z;)V": "update",
+   "V(Ljava/lang/String;FFILnet/minecraft/client/gui/Z;)V": "update_2",
+   "K(FFFIIZZJJZ)V": "update",
+   "x(FFIIZD)V": "update",
+   "Q(FFIIZLeY;)V": "update",
+   "C(DDIIZIIZLyp;)V": "update",
+   "G(DDIIZIIZZLyp;)V": "render",
+   "u(DDIIZZIILyp;)V": "render",
+   "U(Ljava/lang/String;FFIF)V": "update"
+  }
+ },
+ "WF": {
+  "mapped": "exhibition/module/impl/other/StaffAlert",
+  "generic_fields": {
+   "m:Ljava/util/List;": "list",
+   "D:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3"
+  }
+ },
+ "WS": {
+  "mapped": "exhibition/module/impl/other/StreamerMode",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text",
+   "D:Ljava/lang/String;": "text_2",
+   "W:Ljava/lang/String;": "text_3",
+   "E:Ljava/lang/String;": "text_4",
+   "m:Z": "flag",
+   "g6:Z": "flag_2",
+   "g4:Z": "flag_3"
+  },
+  "generic_methods": {
+   "c()V": "update"
+  }
+ },
+ "WR": {
+  "mapped": "exhibition/module/impl/other/SurvivalNuker",
+  "generic_fields": {
+   "E:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "U(Ljava/util/List;)V": "processList"
+  }
+ },
+ "WL": {
+  "mapped": "exhibition/module/impl/other/Timer",
+  "generic_fields": {
+   "E:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "L()F": "getFloat",
+   "M()Z": "checkFlag"
+  }
+ },
+ "Vj": {
+  "mapped": "exhibition/module/impl/player/FastPlace",
+  "generic_fields": {
+   "UQ:J": "time"
+  },
+  "generic_methods": {
+   "M()V": "update_4",
+   "M()Z": "checkFlag",
+   "j()Z": "checkFlag_2"
+  }
+ },
+ "Vv": {
+  "mapped": "exhibition/module/impl/player/FastUse",
+  "generic_fields": {
+   "m:Z": "flag",
+   "D:Ljava/lang/String;": "text",
+   "E:Ljava/lang/String;": "text_2",
+   "v:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ },
+ "Vm": {
+  "mapped": "exhibition/module/impl/player/InventoryWalk",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "V0": {
+  "mapped": "exhibition/module/impl/player/MysticSwap",
+  "generic_fields": {
+   "v:Z": "flag",
+   "W:Z": "flag_2",
+   "E:Ljava/util/List;": "list",
+   "Ih:Ljava/util/List;": "list_2",
+   "db:J": "TIME"
+  },
+  "generic_methods": {
+   "x(Ljava/lang/String;)Z": "isString",
+   "r(Ljava/lang/String;)I": "computeInt"
+  }
+ },
+ "VG": {
+  "mapped": "exhibition/module/impl/player/NoRotate",
+  "generic_fields": {
+   "D:I": "value",
+   "v:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "VA": {
+  "mapped": "exhibition/module/impl/player/SpeedMine",
+  "generic_fields": {
+   "m:Z": "flag",
+   "E:Lql;": "mode"
+  },
+  "generic_methods": {
+   "M()V": "update_4"
+  }
+ },
+ "VU": {
+  "mapped": "exhibition/module/impl/render/Box",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text",
+   "D:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {}
+ },
+ "Vk": {
+  "mapped": "exhibition/module/impl/render/Brightness",
+  "generic_fields": {},
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4"
+  }
+ }
+}

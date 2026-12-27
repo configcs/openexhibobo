@@ -1,0 +1,582 @@
+{
+  "Us": {
+    "fields": {},
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "t": {
+    "fields": {},
+    "methods": {
+      "t(L_m;I)V": "onModuleButtonKeyPressed",
+      "x(Lrp;III)V": "onStringSettingFieldMouseClicked",
+      "Q(Lru;Lb;FF)V": "renderToggleOption",
+      "Q(LGV;II)V": "renderPanel",
+      "F(Lb;IIILk;)V": "onOptionPanelMouseClicked",
+      "q(LGV;III)V": "onPanelMouseClicked",
+      "h(LrI;FF)V": "renderGuiSlider",
+      "S(Lrp;I)V": "onStringSettingFieldKeyPressed",
+      "v(LrK;FF)V": "initPanelEntry",
+      "J(L_m;FFLk;)V": "renderModuleButton",
+      "R(LrK;FFI)V": "onPanelEntryMouseClicked",
+      "d(L_z;IIILk;)V": "onDropdownBoxMouseClicked",
+      "k(LeX;FF)V": "renderColorModeButton",
+      "W(Lk;LyN;FF)V": "initCategoryPanel",
+      "v(LrJ;FFI)V": "onWindowActionMenuMouseClicked",
+      "q(LrV;FF)V": "renderColorPresetButton",
+      "G(Ltd;FFLk;)V": "renderSettingItem",
+      "B(L_m;Lk;)V": "initModuleButton",
+      "M(LyN;III)V": "onCategoryButtonMouseReleased",
+      "R(L_m;IIILk;)V": "onModuleButtonMouseClicked",
+      "w(Lrp;FF)V": "renderStringSettingField",
+      "c(LrK;FF)V": "renderPanelEntry",
+      "w(Lru;Lb;III)V": "onToggleOptionMouseClicked",
+      "A(LGV;I)V": "onPanelKeyPressed",
+      "M(LGV;III)V": "onPanelMouseReleased",
+      "v(LrK;FFI)V": "onPanelEntryMouseReleased",
+      "e(LrI;III)V": "onGuiSliderMouseClicked",
+      "O(LrJ;FF)V": "renderWindowActionMenu",
+      "p(LtL;IIILk;)V": "onSliderSettingMouseClicked",
+      "T(LyN;LGV;)V": "initCategoryButton",
+      "v(LGV;FF)V": "initPanel",
+      "g(L_z;FFLk;)V": "renderDropdownBox",
+      "T(LyN;FF)V": "renderCategoryButton",
+      "Z(Ltd;IIILk;)V": "onSettingItemMouseClicked",
+      "B(LrV;FF)V": "initColorPresetButton",
+      "K(LrI;FF)V": "initGuiSlider",
+      "l(LyN;LGV;III)V": "onCategoryButtonMouseClicked",
+      "i(Lk;FF)V": "renderCategoryPanel",
+      "g(LyK;FFLGV;)V": "renderPanelItem",
+      "O(LtL;FFLk;)V": "renderSliderSetting",
+      "Y(LtL;Lk;)V": "initSliderSetting",
+      "k(Lk;III)V": "onCategoryPanelMouseReleased",
+      "W(Lb;FFLk;)V": "renderOptionPanel",
+      "T(Ltr;L_z;FF)V": "renderDropdownButton",
+      "A(LtL;IIILk;)V": "onSliderSettingMouseReleased",
+      "Y(LyK;FFILGV;)V": "onPanelItemMouseClicked",
+      "T(Lb;FFLk;)V": "initOptionPanel",
+      "q(Ltr;L_z;III)V": "onDropdownButtonMouseClicked",
+      "i(LrI;III)V": "onGuiSliderMouseReleased",
+      "L(Lk;III)V": "onCategoryPanelMouseClicked",
+      "x(L_z;FFLk;)V": "initDropdownBox"
+    }
+  },
+  "Ge": {
+    "fields": {
+      "W:I": "ignoredKeyCode"
+    },
+    "methods": {
+      "R()V": "afterRender",
+      "d()V": "displayMainMenu"
+    }
+  },
+  "Gg": {
+    "fields": {
+      "R:Z": "inputConsumed"
+    },
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "net/Tz": {
+    "fields": {
+      "j:Z": "isChristmas"
+    },
+    "methods": {
+      "J()V": "reload",
+      "I(Lnet/minecraft/client/resources/J;Ljava/util/List;)V": "loadFromResourcePack",
+      "P(Lnet/VZ;Ljava/util/List;)V": "addCustomGuiProperties",
+      "L(Lnet/DI;)V": "updatePlayerController",
+      "O()Z": "isChristmasTime",
+      "g(Ljava/lang/String;)V": "log"
+    }
+  },
+  "X": {
+    "fields": {},
+    "methods": {
+      "R(I)V": "keyTyped",
+      "T(FFI)V": "mouseClicked",
+      "j(FF)V": "render",
+      "r(FFI)V": "mouseReleased"
+    }
+  },
+  "j": {
+    "fields": {
+      "u:Ljava/util/List;": "children"
+    },
+    "methods": {
+      "j()Ljava/util/List;": "getChildren",
+      "R(I)V": "keyTyped",
+      "T(FFI)V": "mouseClicked",
+      "j(FF)V": "render",
+      "r(FFI)V": "mouseReleased"
+    }
+  },
+  "_q": {
+    "fields": {},
+    "methods": {
+      "R(I)V": "keyTyped",
+      "T(FFI)V": "mouseClicked",
+      "j(FF)V": "render",
+      "r(FFI)V": "mouseReleased"
+    }
+  },
+  "net/Dd": {
+    "fields": {
+      "l:Ljava/lang/String;": "title",
+      "c:J": "TITLE_COLOR"
+    },
+    "methods": {}
+  },
+  "net/Dl": {
+    "fields": {
+      "q:Ljava/lang/String;": "title",
+      "y:Ljava/lang/String;": "screenName",
+      "d:Ljava/lang/String;": "screenTitle",
+      "V:Z": "hasChanges",
+      "r:Ljava/lang/String;": "PROFILE",
+      "s:Ljava/lang/String;": "EMPTY",
+      "F:Ljava/lang/String;": "ASTERISK"
+    },
+    "methods": {
+      "M(Lnet/Vj;I)Ljava/lang/String;": "getOptionDisplayString",
+      "N()V": "updateOptionButtons"
+    }
+  },
+  "net/D6": {
+    "fields": {
+      "F:Ljava/lang/String;": "title",
+      "s:I": "updateTimer",
+      "Y:Z": "hasApplied",
+      "x:F": "defaultQualityMul",
+      "t:F": "defaultHandDepth",
+      "z:I": "OS_UNKNOWN",
+      "w:I": "OS_WINDOWS",
+      "S:I": "OS_OSX",
+      "c:I": "OS_SOLARIS",
+      "b:I": "OS_LINUX"
+    },
+    "methods": {
+      "C(Ljava/lang/String;III)V": "drawCenteredText",
+      "u()Z": "isShiftKeyDown",
+      "D()V": "updateButtonStates",
+      "L(Z)Ljava/lang/String;": "getOnOffString",
+      "I(I)Ljava/lang/String;": "getAntialiasingString",
+      "u(F[F[Ljava/lang/String;)Ljava/lang/String;": "getOptionLabel",
+      "A(F[FFZZ)F": "cycleFloatOption",
+      "m(F[F)I": "getOptionIndex",
+      "P(F)Ljava/lang/String;": "getQualityString",
+      "V(F)Ljava/lang/String;": "getHandDepthString",
+      "H()I": "getOSType"
+    }
+  },
+  "eI": {
+    "fields": {},
+    "methods": {
+      "m()Z": "isCustomTheme",
+      "H(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z": "matchesAny",
+      "X(Ljava/lang/String;[Ljava/lang/String;)Z": "matchesAnyIgnoreCase"
+    }
+  },
+  "_p": {
+    "fields": {
+      "v:F": "hue"
+    },
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "g": {
+    "fields": {
+      "b:J": "BACKGROUND_COLOR"
+    },
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "yL": {
+    "fields": {},
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "VK": {
+    "fields": {},
+    "methods": {
+      "M(LqS;LHr;LUJ;)V": "render"
+    }
+  },
+  "yX": {
+    "fields": {
+      "K:Ljava/util/List;": "renderCallbacks"
+    },
+    "methods": {
+      "X()V": "init",
+      "O(I)V": "addInputCharacter",
+      "q()V": "handleMouseWheel",
+      "G(Lnet/minecraft/client/shader/w;F)V": "renderFrame"
+    }
+  },
+  "rx": {
+    "fields": {
+      "n:Z": "initialized"
+    },
+    "methods": {
+      "C()Z": "isInitialized",
+      "h()V": "init",
+      "i(I)V": "addInputCharacter",
+      "t()V": "handleMouseWheel",
+      "o(Lnet/minecraft/client/shader/w;F)V": "renderFrame"
+    }
+  },
+  "e5": {
+    "fields": {},
+    "methods": {
+      "B()V": "render"
+    }
+  },
+  "G1": {
+    "fields": {
+      "H:I": "glVersion",
+      "n:Ljava/lang/String;": "glslVersion",
+      "z:I": "fontTextureId",
+      "W:I": "shaderProgram",
+      "N:I": "vertexShader",
+      "e:I": "fragmentShader",
+      "Q:I": "textureUniform",
+      "q:I": "projMtxUniform",
+      "J:I": "positionAttrib",
+      "x:I": "uvAttrib",
+      "d:I": "colorAttrib",
+      "l:I": "vertexBuffer",
+      "j:I": "indexBuffer",
+      "X:I": "vertexArray",
+      "Z:I": "lastActiveTexture",
+      "w:I": "lastProgram",
+      "M:I": "lastTexture",
+      "p:I": "lastArrayBuffer",
+      "I:I": "lastVertexArray",
+      "t:I": "lastBlendSrcRgb",
+      "P:I": "lastBlendDstRgb",
+      "B:I": "lastBlendSrcAlpha",
+      "K:I": "lastBlendDstAlpha",
+      "S:I": "lastBlendEquationRgb",
+      "R:I": "lastBlendEquationAlpha",
+      "U:Z": "blendEnabled",
+      "E:Z": "cullFaceEnabled",
+      "V:Z": "depthTestEnabled",
+      "r:Z": "alphaTestEnabled",
+      "L:Z": "scissorTestEnabled"
+    },
+    "methods": {
+      "P(Limgui/ImDrawData;)V": "renderDrawData",
+      "L()V": "init",
+      "X()V": "destroy",
+      "y()V": "createFontTexture",
+      "a(Ljava/lang/String;)V": "initRenderer",
+      "B()V": "queryGlVersion",
+      "E()V": "configureBackend",
+      "k()V": "createDeviceObjects",
+      "S()V": "createShaderProgram",
+      "G()I": "getGlslVersion",
+      "j()V": "backupGlState",
+      "x()V": "restoreGlState",
+      "P(II)V": "setupRenderState",
+      "g()V": "destroyVertexArray",
+      "P()V": "setupViewportCallback",
+      "a()V": "destroyPlatformWindows",
+      "y(ILjava/lang/CharSequence;)I": "compileShader",
+      "T()Ljava/lang/String;": "getVertexShaderLegacy",
+      "R()Ljava/lang/String;": "getVertexShaderModern",
+      "f()Ljava/lang/String;": "getVertexShader300",
+      "n()Ljava/lang/String;": "getVertexShader410",
+      "I()Ljava/lang/String;": "getFragmentShaderLegacy",
+      "r()Ljava/lang/String;": "getFragmentShaderModern",
+      "g()Ljava/lang/String;": "getFragmentShader300",
+      "h()Ljava/lang/String;": "getFragmentShader410"
+    }
+  },
+  "yK": {
+    "fields": {
+      "d:F": "x",
+      "v:F": "y",
+      "o:Ljava/lang/String;": "label",
+      "c:Z": "active"
+    },
+    "methods": {
+      "x(III)V": "mouseClicked",
+      "e(FF)V": "render"
+    }
+  },
+  "qV": {
+    "fields": {
+      "a:Ljava/lang/String;": "PVN_PREFIX"
+    },
+    "methods": {}
+  },
+  "tj": {
+    "fields": {
+      "w:Ljava/lang/String;": "accountTypeName",
+      "a:Ljava/lang/String;": "AVATAR_URL"
+    },
+    "methods": {
+      "v(Ljava/util/Map;)V": "deserialize",
+      "y()V": "refreshSession",
+      "Y(Ljava/lang/String;)V": "loadHeadResource",
+      "X(Ljava/lang/String;)V": "setUsername",
+      "J(Ljava/util/Map;)V": "serialize"
+    }
+  },
+  "rz": {
+    "fields": {
+      "O:Ljava/lang/String;": "displayName"
+    },
+    "methods": {}
+  },
+  "qc": {
+    "fields": {
+      "u:Ljava/lang/String;": "displayName",
+      "F:Ljava/lang/String;": "username",
+      "W:Ljava/lang/String;": "password",
+      "o:J": "unbanTime",
+      "k:Z": "favorite"
+    },
+    "methods": {
+      "D()Ljava/lang/String;": "getDisplayName",
+      "A()Z": "isNotBanned",
+      "x(Z)V": "setFavorite",
+      "b()Z": "isAltComEmail",
+      "g()Z": "isTempBanExpired",
+      "a()Z": "isCustomEmail",
+      "Z()Z": "isValidForAltService",
+      "H()Z": "isFavorite"
+    }
+  },
+  "rG": {
+    "fields": {
+      "r:Ljava/lang/String;": "password",
+      "d:Ljava/lang/String;": "username"
+    },
+    "methods": {
+      "H(Ljava/lang/String;Ljava/lang/String;)V": "authenticate"
+    }
+  },
+  "U9": {
+    "fields": {
+      "y:Ljava/lang/String;": "fileName",
+      "t:Z": "enabled",
+      "b:Ljava/lang/String;": "FILE_EXTENSION"
+    },
+    "methods": {
+      "q()V": "save",
+      "R()Z": "isEnabled"
+    }
+  },
+  "Ht": {
+    "fields": {
+      "x:Ljava/lang/String;": "username",
+      "h:Ljava/lang/String;": "avatar",
+      "J:Ljava/lang/String;": "activePlan",
+      "y:Z": "premium"
+    },
+    "methods": {
+      "v(Z)V": "setPremium",
+      "v()Z": "isPremium"
+    }
+  },
+  "CU": {
+    "fields": {
+      "S:Ljava/util/List;": "alts"
+    },
+    "methods": {}
+  },
+  "rf": {
+    "fields": {},
+    "methods": {
+      "X(Ltj;)Ljava/util/Map;": "serialize"
+    }
+  },
+  "eE": {
+    "fields": {
+      "y:Ljava/lang/String;": "displayName"
+    },
+    "methods": {}
+  },
+  "yQ": {
+    "fields": {
+      "p:Ljava/lang/String;": "displayName"
+    },
+    "methods": {}
+  },
+  "m": {
+    "fields": {
+      "J:Ljava/lang/String;": "username",
+      "i:Z": "hasLicense",
+      "o:Ljava/lang/String;": "licenseType",
+      "F:Ljava/lang/String;": "expires",
+      "g:Z": "limitReached"
+    },
+    "methods": {
+      "E()Z": "isLimitReached",
+      "K()V": "markLimitReached",
+      "o()Z": "hasValidLicense"
+    }
+  },
+  "tv": {
+    "fields": {
+      "F:Ljava/lang/String;": "name"
+    },
+    "methods": {
+      "v(Ljava/util/Map;)V": "deserialize",
+      "y()V": "refreshSession",
+      "X(Ljava/lang/String;)V": "setUsername",
+      "J(Ljava/util/Map;)V": "serialize"
+    }
+  },
+  "th": {
+    "fields": {
+      "r:Ljava/lang/String;": "username",
+      "c:Ljava/lang/String;": "uuid",
+      "K:Ljava/lang/String;": "accessToken",
+      "s:Ljava/lang/String;": "refreshToken",
+      "M:Ljava/lang/String;": "OAUTH_AUTHORIZE_URL",
+      "C:Ljava/lang/String;": "OAUTH_TOKEN_URL",
+      "q:Ljava/lang/String;": "XBOX_AUTH_URL",
+      "f:Ljava/lang/String;": "XSTS_AUTH_URL",
+      "H:Ljava/lang/String;": "MINECRAFT_LOGIN_URL",
+      "o:Ljava/lang/String;": "MINECRAFT_PROFILE_URL",
+      "P:Ljava/lang/String;": "AUTH_CODE_BODY_PREFIX",
+      "l:Ljava/lang/String;": "REFRESH_TOKEN_BODY_PREFIX",
+      "T:Ljava/lang/String;": "XBOX_AUTH_PAYLOAD",
+      "W:Ljava/lang/String;": "XSTS_AUTH_PAYLOAD",
+      "D:Ljava/lang/String;": "MINECRAFT_LOGIN_PAYLOAD"
+    },
+    "methods": {
+      "v(Ljava/util/Map;)V": "deserialize",
+      "y()V": "refreshSession",
+      "X(Ljava/lang/String;)V": "setUsername",
+      "J(Ljava/util/Map;)V": "serialize",
+      "U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "extractArgument",
+      "B(Lej;Ljava/lang/String;)Ljava/lang/String;": "applyOAuthConfig"
+    }
+  },
+  "e": {
+    "fields": {},
+    "methods": {
+      "e(Ljava/lang/String;)V": "onLoginError",
+      "q(Ljava/lang/String;)V": "openLoginUrl"
+    }
+  },
+  "_r": {
+    "fields": {
+      "p:Ljava/util/List;": "settings"
+    },
+    "methods": {}
+  },
+  "Gp": {
+    "fields": {},
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "Gb": {
+    "fields": {
+      "Q:F": "PADDING",
+      "s:D": "ITEM_SPACING",
+      "X:D": "HANDLE_WIDTH_OFFSET"
+    },
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "t(DD[D)V": "moveBy",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  },
+  "Ga": {
+    "fields": {
+      "p:I": "COLOR_LIGHT",
+      "k:I": "COLOR_DARK",
+      "f:I": "COLOR_DARKEST",
+      "N:I": "HANDLE_HEIGHT",
+      "A:Ljava/util/List;": "widgets",
+      "T:Z": "expanded",
+      "l:Z": "dragging"
+    },
+    "methods": {
+      "U(Z)V": "setExpanded",
+      "a(Z)V": "setDragging",
+      "u()Z": "isDragging",
+      "N()Ljava/util/List;": "getWidgets",
+      "P()Ljava/lang/Object;": "getObj",
+      "J()Z": "isExpanded",
+      "g(II)V": "render"
+    }
+  },
+  "G_": {
+    "fields": {
+      "B:I": "COLOR_DARK",
+      "e:I": "COLOR_DARKEST",
+      "Y:I": "COLOR_MEDIUM"
+    },
+    "methods": {}
+  },
+  "k": {
+    "fields": {
+      "t:F": "x",
+      "s:F": "y",
+      "o:Z": "open",
+      "K:Ljava/lang/String;": "categoryName",
+      "l:F": "scrollOffset",
+      "B:F": "contentHeight",
+      "D:Z": "scrollbarDragging",
+      "y:F": "scrollbarDragOffset"
+    },
+    "methods": {
+      "u(III)V": "mouseReleased",
+      "F(FF)V": "render",
+      "d(III)V": "mouseClicked"
+    }
+  },
+  "eX": {
+    "fields": {
+      "t:F": "x",
+      "C:F": "y"
+    },
+    "methods": {
+      "p(FF)V": "render",
+      "n(III)V": "mouseClicked"
+    }
+  },
+  "rV": {
+    "fields": {
+      "E:Ljava/lang/String;": "label",
+      "y:F": "x",
+      "W:F": "y"
+    },
+    "methods": {
+      "p(FF)V": "render"
+    }
+  },
+  "GZ": {
+    "fields": {
+      "D:Ljava/lang/String;": "modeName"
+    },
+    "methods": {
+      "o(III)V": "mouseDragged",
+      "C(III)V": "mouseReleased",
+      "x(IC)V": "keyTyped",
+      "L(III)V": "mouseClicked",
+      "g(II)V": "render"
+    }
+  }
+}

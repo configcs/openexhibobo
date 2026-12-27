@@ -1,0 +1,418 @@
+{
+ "net/kf": {
+  "mapped": "client/minecraft/TextureUtil",
+  "generic_fields": {
+   "z:Ljava/lang/String;": "text",
+   "I:I": "value",
+   "D:I": "value_2",
+   "B:Z": "flag"
+  },
+  "generic_methods": {
+   "b(IIII)I": "computeInt",
+   "F(II)I": "computeInt",
+   "s(II)I": "computeInt_2",
+   "v(IILjava/lang/String;)V": "render"
+  }
+ },
+ "net/UB": {
+  "mapped": "client/minecraft/TextureUtils",
+  "generic_fields": {
+   "y:I": "VALUE",
+   "I:I": "VALUE_2",
+   "u:I": "VALUE_3",
+   "K:I": "VALUE_4",
+   "n:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "W(I)I": "computeInt",
+   "j(I)I": "computeInt_2",
+   "M(Lnet/minecraft/client/renderer/texture/f;I)V": "update",
+   "D(II)V": "update",
+   "q(III)V": "update",
+   "v(I)V": "update",
+   "C(IIILnet/minecraft/client/renderer/texture/j;)V": "update",
+   "Z(I[IIILnet/minecraft/client/renderer/texture/j;)V": "update",
+   "i([IIIIII)V": "render",
+   "I(IIIILnet/minecraft/client/renderer/texture/M;Lnet/minecraft/client/renderer/texture/R;)V": "update",
+   "M(Lnet/minecraft/client/renderer/texture/R;Ljava/lang/String;[[IIIIIZZ)V": "update",
+   "L([[IIIIII)V": "render",
+   "d(IIII)I": "computeInt",
+   "v(IIII)I": "computeInt_2",
+   "c([IIII)V": "update",
+   "K([IIII)V": "update_2",
+   "c([IIIII)V": "render",
+   "M(Lnet/T8;[IIIZZ)V": "render",
+   "R(Lnet/T8;[IIIIIZZ)V": "render",
+   "Z(Lnet/minecraft/client/resources/P;Lnet/minecraft/util/QZ;II[I)V": "update",
+   "x(Lnet/minecraft/client/resources/P;Lnet/minecraft/util/QZ;II[III)V": "update",
+   "b(ILjava/awt/image/BufferedImage;ZZLnet/minecraft/client/resources/P;Lnet/minecraft/util/QZ;Lnet/T8;)I": "computeInt",
+   "x([IIII)V": "update_3",
+   "T(III)I": "computeInt",
+   "o(Lnet/minecraft/client/renderer/texture/C;Lnet/minecraft/client/resources/P;Ljava/util/List;)V": "update",
+   "v()V": "render",
+   "B(Lnet/minecraft/client/renderer/texture/L;[I)V": "update"
+  }
+ },
+ "net/kp": {
+  "mapped": "client/minecraft/TileEntityData",
+  "generic_fields": {},
+  "generic_methods": {
+   "Q()I": "getInt",
+   "l()I": "getInt_2",
+   "s()I": "getInt_3",
+   "S()Ljava/lang/String;": "getString"
+  }
+ },
+ "net/VW": {
+  "mapped": "client/minecraft/TileEntityNameHelper",
+  "generic_fields": {},
+  "generic_methods": {
+   "J(Lnet/minecraft/world/w;Lnet/minecraft/util/h;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "net/k9": {
+  "mapped": "client/minecraft/ToggleIntBuffer",
+  "generic_fields": {
+   "P:I": "value"
+  },
+  "generic_methods": {
+   "b(I)I": "computeInt",
+   "u(I)I": "computeInt_2",
+   "Z()V": "update",
+   "C(I)V": "update",
+   "r(IZ)I": "computeInt"
+  }
+ },
+ "net/k": {
+  "mapped": "client/minecraft/TooltipManager",
+  "generic_fields": {
+   "x:I": "value",
+   "V:I": "value_2",
+   "l:J": "time",
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "d(IILjava/util/List;)V": "update",
+   "y(IIIII)V": "update"
+  }
+ },
+ "net/Dw": {
+  "mapped": "client/minecraft/TooltipProvider",
+  "generic_fields": {},
+  "generic_methods": {
+   "i()Z": "checkFlag"
+  }
+ },
+ "net/V4": {
+  "mapped": "client/minecraft/VboBuffer",
+  "generic_fields": {
+   "t:I": "value",
+   "Y:I": "value_2",
+   "c:I": "value_3",
+   "P:I": "value_4",
+   "x:I": "value_5",
+   "U:I": "value_6"
+  },
+  "generic_methods": {
+   "s()V": "update",
+   "n(Ljava/nio/ByteBuffer;Lnet/D5;)V": "update",
+   "C()I": "getValue_3",
+   "p()V": "update_2",
+   "Z()V": "update_3",
+   "b(ILnet/D5;)V": "update",
+   "X(I)V": "update",
+   "v()V": "update_4",
+   "I(I)V": "update_2",
+   "u(III)V": "update",
+   "N(I)V": "update_3",
+   "A(I)J": "computeLong",
+   "i(J)I": "computeInt"
+  }
+ },
+ "net/Ve": {
+  "mapped": "client/minecraft/VertexBounds",
+  "generic_fields": {
+   "s:F": "amount",
+   "L:F": "amount_2",
+   "U:F": "amount_3",
+   "m:F": "amount_4",
+   "D:F": "amount_5",
+   "Z:F": "amount_6"
+  },
+  "generic_methods": {}
+ },
+ "net/T1": {
+  "mapped": "client/minecraft/VertexBuilder",
+  "generic_fields": {},
+  "generic_methods": {
+   "J()V": "update",
+   "q(I)V": "update",
+   "y(I[F)V": "update"
+  }
+ },
+ "GB": {
+  "mapped": "client/minecraft/ViaBackwards1203LoginFix",
+  "generic_fields": {},
+  "generic_methods": {
+   "p(Lcom/viaversion/viabackwards/protocol/v1_20_3to1_20_2/Protocol1_20_3To1_20_2;)V": "update"
+  }
+ },
+ "Hs": {
+  "mapped": "client/minecraft/ViaLoadingBase",
+  "generic_fields": {
+   "Q:Ljava/lang/String;": "text",
+   "G:Ljava/util/List;": "list",
+   "S:I": "value",
+   "d:J": "TIME"
+  },
+  "generic_methods": {
+   "f()I": "getValue",
+   "p()Ljava/util/List;": "getList",
+   "n()V": "update",
+   "a(Ljava/lang/String;)Z": "isString",
+   "F()Ljava/util/List;": "getList_2"
+  }
+ },
+ "s": {
+  "mapped": "client/minecraft/ViaMCP",
+  "generic_fields": {
+   "s:I": "VALUE"
+  },
+  "generic_methods": {
+   "U()V": "update",
+   "a(IIII)V": "update",
+   "a()V": "update_2",
+   "E()V": "update_3",
+   "L()I": "getInt"
+  }
+ },
+ "net/UE": {
+  "mapped": "client/minecraft/optifine/ChunkBrightness",
+  "generic_fields": {},
+  "generic_methods": {
+   "k(I)D": "computeDouble"
+  }
+ },
+ "net/V": {
+  "mapped": "client/minecraft/optifine/CrashReportWriter",
+  "generic_fields": {
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "o(Lnet/minecraft/crash/Z;Lnet/minecraft/crash/U;)V": "update"
+  }
+ },
+ "net/I": {
+  "mapped": "client/minecraft/optifine/CustomLoadingScreenManager",
+  "generic_fields": {
+   "q:I": "value"
+  },
+  "generic_methods": {
+   "s()V": "update",
+   "l(Ljava/lang/String;)V": "processString",
+   "P(Ljava/lang/String;)V": "processString_2"
+  }
+ },
+ "net/d": {
+  "mapped": "client/minecraft/optifine/CustomTextureManager",
+  "generic_fields": {
+   "C:Ljava/lang/String;": "text",
+   "Zo:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "s()V": "update",
+   "C(I)I": "computeInt",
+   "i(I)I": "computeInt_2",
+   "E(I)I": "computeInt_3",
+   "a()V": "update_2",
+   "c(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "D(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "j()V": "render",
+   "u(I)V": "update",
+   "L(II)I": "computeInt",
+   "R(II)I": "computeInt_2",
+   "R(Ljava/lang/String;IIII)V": "render",
+   "e(Lnet/minecraft/client/renderer/texture/L;I)V": "update",
+   "n()I": "getInt"
+  }
+ },
+ "net/TQ": {
+  "mapped": "client/minecraft/optifine/EntityChunkSet",
+  "generic_fields": {
+   "M:I": "value",
+   "Y:I": "value_2",
+   "S:I": "value_3",
+   "D:I": "value_4",
+   "c:I": "VALUE"
+  },
+  "generic_methods": {
+   "I(IIII)V": "update",
+   "V()V": "update",
+   "E(Lnet/minecraft/world/z;Z)Ljava/util/Set;": "computeSet",
+   "f(IIZ)Ljava/util/Set;": "computeSet"
+  }
+ },
+ "net/Uf": {
+  "mapped": "client/minecraft/optifine/FoliageColorizer",
+  "generic_fields": {},
+  "generic_methods": {
+   "v()Z": "checkFlag",
+   "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "computeInt"
+  }
+ },
+ "net/kS": {
+  "mapped": "client/minecraft/optifine/GrassColorizer",
+  "generic_fields": {},
+  "generic_methods": {
+   "v()Z": "checkFlag",
+   "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "computeInt"
+  }
+ },
+ "net/DK": {
+  "mapped": "client/minecraft/optifine/GuiAnimationSettings",
+  "generic_fields": {
+   "K:Ljava/lang/String;": "text",
+   "c:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "net/DV": {
+  "mapped": "client/minecraft/optifine/GuiDetailSettings",
+  "generic_fields": {
+   "z:Ljava/lang/String;": "text",
+   "c:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "net/DH": {
+  "mapped": "client/minecraft/optifine/GuiPerformanceSettings",
+  "generic_fields": {
+   "Q:Ljava/lang/String;": "text",
+   "c:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "net/T": {
+  "mapped": "client/minecraft/optifine/ModelJsonParser",
+  "generic_fields": {
+   "j:Ljava/lang/String;": "TYPE",
+   "B:Ljava/lang/String;": "ID",
+   "D:Ljava/lang/String;": "TYPE_2"
+  },
+  "generic_methods": {
+   "U(Ljava/lang/Object;Ljava/lang/String;)V": "update",
+   "P(Ljava/lang/String;)I": "computeInt"
+  }
+ },
+ "net/VC": {
+  "mapped": "client/minecraft/optifine/ModelRegistry",
+  "generic_fields": {
+   "n:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "y()Ljava/util/Map;": "getMap",
+   "D(Ljava/util/Map;Lnet/kk;)V": "update",
+   "Q(Ljava/util/Map;Lnet/kk;Ljava/lang/String;)V": "update"
+  }
+ },
+ "net/Gn": {
+  "mapped": "client/minecraft/optifine/PlayerConfigCallback",
+  "generic_fields": {},
+  "generic_methods": {
+   "C(Ljava/lang/String;[BLjava/lang/Throwable;)V": "update"
+  }
+ },
+ "net/Vh": {
+  "mapped": "client/minecraft/optifine/PlayerItemsLayer",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "R(Lnet/minecraft/entity/z;FF)V": "update",
+   "i(Ljava/util/Map;)V": "processMap"
+  }
+ },
+ "net/TG": {
+  "mapped": "client/minecraft/optifine/PlayerModelHttpClient",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text",
+   "X:Ljava/lang/String;": "text_2",
+   "Z:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "l(Ljava/lang/String;Ljava/util/Map;[B)Ljava/lang/String;": "computeString",
+   "M()Ljava/lang/String;": "getString"
+  }
+ },
+ "net/DY": {
+  "mapped": "client/minecraft/optifine/ShaderOptionButton",
+  "generic_fields": {
+   "b:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "B()V": "update"
+  }
+ },
+ "net/TB": {
+  "mapped": "client/minecraft/optifine/ShaderPackListProvider",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "i()Z": "checkFlag"
+  }
+ },
+ "net/U9": {
+  "mapped": "client/minecraft/optifine/ShaderPreprocessor",
+  "generic_fields": {
+   "A:Z": "flag",
+   "S:Ljava/util/Map;": "map",
+   "w:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "b(Ljava/lang/String;)Z": "isString",
+   "d(Ljava/lang/String;)Z": "isString_2",
+   "q(Ljava/lang/String;Ljava/lang/String;)V": "update",
+   "L(Ljava/lang/String;)Z": "isString_3"
+  }
+ },
+ "net/Uv": {
+  "mapped": "client/minecraft/optifine/ShaderSetting",
+  "generic_fields": {
+   "J:Ljava/lang/String;": "text",
+   "z:Ljava/lang/String;": "text_2",
+   "P:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {}
+ },
+ "net/Tp": {
+  "mapped": "client/minecraft/optifine/ShaderUniformRegistry",
+  "generic_fields": {
+   "c:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "v()V": "update",
+   "B(I)V": "update"
+  }
+ },
+ "net/Vu": {
+  "mapped": "client/minecraft/optifine/TranslatedShaderOption",
+  "generic_fields": {},
+  "generic_methods": {
+   "s()Ljava/lang/String;": "getString",
+   "y()Ljava/lang/String;": "getString_2"
+  }
+ },
+ "net/VI": {
+  "mapped": "client/minecraft/optifine/UniformIntTracker",
+  "generic_fields": {
+   "f:I": "VALUE"
+  },
+  "generic_methods": {
+   "D()I": "getInt",
+   "N(I)V": "update",
+   "X(I)V": "update_2",
+   "Y()V": "update_2"
+  }
+ }
+}

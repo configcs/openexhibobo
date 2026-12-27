@@ -1,0 +1,3906 @@
+{
+  "CA": {
+    "mapped": "client/util/MouseUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "g()I": "getInt",
+      "I()I": "getInt_2"
+    }
+  },
+  "Cf": {
+    "mapped": "client/util/GlyphMetrics",
+    "generic_fields": {
+      "G:I": "value",
+      "p:I": "value_2",
+      "n:I": "value_3",
+      "V:I": "value_4"
+    },
+    "generic_methods": {}
+  },
+  "Ck": {
+    "mapped": "client/util/Pathfinder",
+    "generic_fields": {
+      "R:Z": "flag",
+      "I:D": "val",
+      "g:D": "val_2",
+      "B:D": "val_3",
+      "v:D": "val_4",
+      "n:D": "val_5",
+      "q:D": "val_6",
+      "P:D": "val_7",
+      "L:D": "val_8",
+      "d:D": "val_9"
+    },
+    "generic_methods": {
+      "b(Lnet/minecraft/entity/t;Lnet/minecraft/entity/t;)F": "computeFloat",
+      "V(Lnet/minecraft/util/T;Lnet/minecraft/util/T;D)V": "update",
+      "m(Ljava/lang/Object;)Z": "isObject",
+      "y(DDD)F": "computeFloat",
+      "x(FFF)F": "computeFloat",
+      "M(FFF)F": "computeFloat_2",
+      "R(D)D": "computeDouble",
+      "M(F)F": "computeFloat",
+      "W(I)I": "computeInt",
+      "C()V": "update",
+      "A(Lnet/minecraft/util/T;Lnet/minecraft/util/T;)D": "computeDouble",
+      "k()Z": "checkFlag"
+    }
+  },
+  "E": {
+    "mapped": "client/util/FontManager",
+    "generic_fields": {},
+    "generic_methods": {
+      "k(Ljava/lang/String;DDI)V": "update",
+      "E(Ljava/lang/String;DDI)V": "update_2",
+      "H(Ljava/lang/String;DDII)V": "update",
+      "k(Ljava/lang/String;)F": "computeFloat",
+      "u(Ljava/lang/String;)F": "computeFloat_2",
+      "o(Ljava/lang/String;DDI)V": "update_3"
+    }
+  },
+  "G0": {
+    "mapped": "client/util/ListCallback",
+    "generic_fields": {},
+    "generic_methods": {
+      "x(Ljava/util/List;)V": "processList"
+    }
+  },
+  "G9": {
+    "mapped": "client/util/WeaponProfile",
+    "generic_fields": {
+      "R:I": "value",
+      "s:I": "value_2",
+      "x:I": "value_3",
+      "d:F": "amount",
+      "k:F": "amount_2",
+      "f:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "L()I": "getValue",
+      "g()I": "getValue_3",
+      "D()I": "getValue_2"
+    }
+  },
+  "GC": {
+    "mapped": "client/util/render/BlurRenderer",
+    "generic_fields": {
+      "s:I": "value",
+      "B:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "H(I)V": "render",
+      "C(III)V": "update",
+      "C(Lnet/minecraft/client/shader/w;ILyH;F)V": "update"
+    }
+  },
+  "GG": {
+    "mapped": "exhibition/management/keybinding/KeyHandler",
+    "generic_fields": {
+      "M:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "K(Z)V": "update",
+      "W(Z)V": "update_2",
+      "S(IZ)V": "update",
+      "v(LUe;LUx;LUx;)V": "update",
+      "a(LUe;LUx;)V": "update"
+    }
+  },
+  "GN": {
+    "mapped": "exhibition/management/spotify/Base64Renderer",
+    "generic_fields": {
+      "v:Ljava/lang/String;": "text",
+      "t:Z": "flag",
+      "T:I": "value",
+      "g:I": "value_2",
+      "O:I": "value_3",
+      "m:I": "value_4",
+      "f:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "b(IIIIFFFF)V": "update",
+      "T()I": "getValue_4",
+      "s(I)V": "update",
+      "m(IIII)V": "update",
+      "N()V": "update",
+      "R(Ljava/lang/Object;)V": "update",
+      "Y(Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "H(Ljava/lang/Object;Ljava/awt/image/BufferedImage;)V": "update",
+      "s(Ljava/lang/String;Lnet/minecraft/util/QZ;)V": "update",
+      "V(I)V": "setValue_3",
+      "A()I": "getValue_2",
+      "F()I": "getValue_3",
+      "r()I": "getValue",
+      "g()Z": "isFlag",
+      "I(I)V": "setValue_4",
+      "T(Ljava/lang/Object;)V": "update_2",
+      "T(I)V": "setValue",
+      "W(Ljava/lang/String;Ljava/lang/String;)V": "update",
+      "r(Z)V": "setFlag",
+      "Z(I)V": "setValue_2",
+      "c()V": "update_2",
+      "f(Ljava/lang/Object;II)Ljava/lang/Object;": "computeObject",
+      "m(IIIILnet/minecraft/util/QZ;FFFF)V": "render",
+      "L()V": "update_3",
+      "w(Ljava/awt/image/BufferedImage;Ljava/lang/String;)V": "update"
+    }
+  },
+  "GW": {
+    "mapped": "client/util/PositionSampleBuffer",
+    "generic_fields": {
+      "z:I": "value"
+    },
+    "generic_methods": {
+      "v(DDI)V": "update"
+    }
+  },
+  "GX": {
+    "mapped": "exhibition/management/config/ConfigManager",
+    "generic_fields": {},
+    "generic_methods": {
+      "T(Ljava/lang/String;)V": "processString",
+      "w()Ljava/util/List;": "getList",
+      "w(Ljava/lang/String;)V": "processString_2",
+      "h(Ljava/lang/String;)V": "processString_3",
+      "n(Ljava/lang/String;)V": "processString_4",
+      "n()Ljava/util/List;": "getList_2",
+      "N()Ljava/util/List;": "getList_3",
+      "D()Ljava/util/List;": "getList_4",
+      "i(Ljava/util/List;)V": "processList",
+      "J(Ljava/util/List;)V": "processList_2",
+      "X(Ljava/util/List;)V": "processList_3"
+    }
+  },
+  "Gl": {
+    "mapped": "client/util/FieldAccessUtil",
+    "generic_fields": {
+      "Y:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "a(Ljava/lang/String;Ljava/lang/Object;)V": "update"
+    }
+  },
+  "H0": {
+    "mapped": "client/misc/SilentRotationHandler",
+    "generic_fields": {
+      "H:Z": "flag",
+      "p:I": "value",
+      "b:J": "TIME"
+    },
+    "generic_methods": {
+      "c([FI)V": "update",
+      "Q()V": "update",
+      "r([F)V": "update",
+      "y()I": "getInt",
+      "B()I": "getInt_2",
+      "e(FFF)F": "computeFloat",
+      "a(LHn;F)V": "update"
+    }
+  },
+  "HB": {
+    "mapped": "client/util/ColorRGBA",
+    "generic_fields": {
+      "G:I": "value",
+      "o:I": "value_2",
+      "P:I": "value_3",
+      "D:I": "value_4"
+    },
+    "generic_methods": {
+      "v(I)V": "setValue_2",
+      "s()I": "getValue_3",
+      "i(I)V": "setValue_3",
+      "Y()I": "getValue_2",
+      "o()I": "getValue_4",
+      "y(I)V": "setValue",
+      "w()I": "getValue",
+      "z(I)V": "setValue_4",
+      "U()I": "getInt",
+      "W(IIII)V": "update"
+    }
+  },
+  "HH": {
+    "mapped": "client/util/FontRenderCallback",
+    "generic_fields": {},
+    "generic_methods": {
+      "m(LeC;Ljava/lang/String;FFI)V": "update",
+      "W(LeC;Ljava/lang/String;FFI)V": "update_2",
+      "L(LeC;Ljava/lang/String;FFI)V": "update_3",
+      "k(LeC;Ljava/lang/String;FFI)V": "update_4",
+      "q(LeC;Ljava/lang/String;FFIZZ)V": "update",
+      "q(LeC;Ljava/lang/String;FFI)V": "update_5",
+      "v(LeC;Ljava/lang/String;FFIZZ)V": "update_2"
+    }
+  },
+  "HU": {
+    "mapped": "client/misc/TextReplacementResult",
+    "generic_fields": {
+      "o:Z": "flag"
+    },
+    "generic_methods": {}
+  },
+  "HV": {
+    "mapped": "exhibition/ProgressScreen",
+    "generic_fields": {
+      "A:I": "value",
+      "h:I": "value_2",
+      "a:Ljava/lang/String;": "text",
+      "b:J": "TIME"
+    },
+    "generic_methods": {
+      "r()V": "update",
+      "X()V": "update_2"
+    }
+  },
+  "H_": {
+    "mapped": "client/util/TextDrawCommand",
+    "generic_fields": {
+      "n:Ljava/lang/String;": "text",
+      "i:F": "amount",
+      "D:F": "amount_2",
+      "o:I": "value",
+      "M:Z": "flag",
+      "G:Z": "flag_2"
+    },
+    "generic_methods": {}
+  },
+  "Hc": {
+    "mapped": "client/util/RawInputManager",
+    "generic_fields": {
+      "q:Z": "flag",
+      "T:I": "VALUE",
+      "C:I": "VALUE_2",
+      "S:I": "VALUE_3",
+      "z:I": "VALUE_4"
+    },
+    "generic_methods": {
+      "b()V": "update",
+      "F()V": "update_2",
+      "G()V": "update_3",
+      "R()V": "update_4",
+      "a()V": "update_5",
+      "m(I)V": "update"
+    }
+  },
+  "Hf": {
+    "mapped": "client/util/FontRenderCollector",
+    "generic_fields": {
+      "l:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "q(LeC;Ljava/lang/String;FFIZZ)V": "update"
+    }
+  },
+  "Hg": {
+    "mapped": "client/misc/HttpMethod",
+    "generic_fields": {
+      "f:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "Hh": {
+    "mapped": "client/misc/IntConstant",
+    "generic_fields": {
+      "a:J": "TIME"
+    },
+    "generic_methods": {
+      "A()I": "getInt"
+    }
+  },
+  "Hk": {
+    "mapped": "client/util/SmoothValue",
+    "generic_fields": {
+      "t:D": "val",
+      "D:D": "val_2",
+      "s:J": "time",
+      "E:Z": "flag",
+      "d:D": "val_3",
+      "b:D": "val_4",
+      "C:D": "val_5",
+      "G:D": "val_6",
+      "A:D": "val_7",
+      "J:J": "time_2"
+    },
+    "generic_methods": {
+      "m()F": "getFloat",
+      "e(DDD)V": "update",
+      "G()F": "getFloat_2",
+      "O(DDD)V": "update_2",
+      "w(DDF)V": "update"
+    }
+  },
+  "Hp": {
+    "mapped": "client/util/ScissorUtil",
+    "generic_fields": {
+      "s:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "Y()V": "update",
+      "P()V": "render",
+      "q()V": "update_2",
+      "v(I)V": "update",
+      "M()V": "update_3"
+    }
+  },
+  "Hv": {
+    "mapped": "exhibition/management/command/CommandManager",
+    "generic_fields": {},
+    "generic_methods": {
+      "U(Ljava/lang/String;LtG;)V": "update",
+      "c()V": "update"
+    }
+  },
+  "Hy": {
+    "mapped": "exhibition/util/security/BruhKeyPartB",
+    "generic_fields": {},
+    "generic_methods": {
+      "I()Ljava/lang/String;": "getString",
+      "g()Ljava/lang/String;": "getString_2",
+      "c()Ljava/lang/String;": "getString_3",
+      "y()Ljava/lang/String;": "getString_4",
+      "J()Ljava/lang/String;": "getString_5",
+      "X()Ljava/lang/String;": "getString_6"
+    }
+  },
+  "K": {
+    "mapped": "exhibition/util/security/LibraryIntegrityChecker",
+    "generic_fields": {
+      "d:Ljava/lang/Object;": "obj"
+    },
+    "generic_methods": {
+      "F()Ljava/lang/Object;": "getObject"
+    }
+  },
+  "L": {
+    "mapped": "client/util/RenderUtil",
+    "generic_fields": {
+      "v:Z": "flag"
+    },
+    "generic_methods": {
+      "j(IF)I": "computeInt",
+      "k(DDDLVL;)V": "render",
+      "B(DDDFLnet/minecraft/util/Qm;LeF;)V": "update",
+      "j(DDDLnet/minecraft/util/Qm;LeF;)V": "update",
+      "u(Ljava/lang/String;FFI)V": "update",
+      "T(Z)V": "render",
+      "Q(DDDDI)V": "render",
+      "P(DDDDII)V": "render",
+      "n(DDDDII)V": "render_2",
+      "R(DDDDI)V": "render_2",
+      "i(DDDDI)V": "render_3",
+      "d(DDFFDDFF)V": "update",
+      "H(DDDDDII)V": "update",
+      "t(Lnet/minecraft/util/Qm;IZ)V": "update",
+      "R(Lnet/minecraft/util/Qm;)V": "render",
+      "C(Lnet/minecraft/util/Qm;)V": "render_2",
+      "b(Lnet/minecraft/util/Qm;)V": "render_3",
+      "D(DDDDDDI)V": "render",
+      "l(DDDI)V": "render",
+      "O()V": "render",
+      "N()V": "render_2",
+      "m(FIII)V": "render",
+      "p(FFFF)V": "render",
+      "Q(I)V": "render",
+      "S(FFFFI)V": "update",
+      "n(FFFI)V": "update",
+      "u(FFFIFI)V": "render",
+      "X()V": "render_3",
+      "U()V": "render_4",
+      "j()V": "render_5",
+      "h()V": "render_6",
+      "x(FFFII)V": "render",
+      "x(IIDDII)V": "update",
+      "M(FFFI)V": "update_2",
+      "S(IIDI)V": "render",
+      "j(DDDDDDDDI)V": "render",
+      "p(DDDDDI)V": "update",
+      "r(FFFFFIFI)V": "render",
+      "D(FFFFI)V": "update_2",
+      "s(I)V": "render_2",
+      "j(DDD)D": "computeDouble",
+      "m(Lnet/minecraft/util/Qm;IIII)V": "update"
+    }
+  },
+  "O": {
+    "mapped": "client/util/FontGlyph",
+    "generic_fields": {
+      "p:F": "amount",
+      "v:F": "amount_2",
+      "z:I": "value"
+    },
+    "generic_methods": {
+      "Q()V": "render"
+    }
+  },
+  "P": {
+    "mapped": "client/misc/NoopRenderListener",
+    "generic_fields": {},
+    "generic_methods": {
+      "R(I)V": "update",
+      "T(FFI)V": "update",
+      "j(FF)V": "render",
+      "r(FFI)V": "update_2"
+    }
+  },
+  "Q": {
+    "mapped": "client/util/NoOpRenderListener",
+    "generic_fields": {},
+    "generic_methods": {
+      "R(I)V": "update",
+      "T(FFI)V": "update",
+      "j(FF)V": "render",
+      "r(FFI)V": "update_2"
+    }
+  },
+  "R": {
+    "mapped": "client/util/StencilState",
+    "generic_fields": {
+      "N:I": "value",
+      "X:I": "value_2",
+      "W:I": "value_3",
+      "Z:I": "value_4",
+      "K:I": "value_5",
+      "F:I": "value_6"
+    },
+    "generic_methods": {
+      "Q()V": "render"
+    }
+  },
+  "T": {
+    "mapped": "client/util/EntityDistanceComparator",
+    "generic_fields": {},
+    "generic_methods": {
+      "n(Lnet/minecraft/entity/t;Lnet/minecraft/entity/t;)I": "computeInt"
+    }
+  },
+  "U": {
+    "mapped": "exhibition/management/UUIDResolver",
+    "generic_fields": {},
+    "generic_methods": {
+      "W()V": "update"
+    }
+  },
+  "U1": {
+    "mapped": "exhibition/management/ModuleManager",
+    "generic_fields": {
+      "Q:Z": "flag"
+    },
+    "generic_methods": {
+      "T()Z": "isFlag",
+      "h()V": "update",
+      "a()V": "update_2",
+      "T()V": "update_3",
+      "M()V": "update_4",
+      "d()V": "update_5"
+    }
+  },
+  "U4": {
+    "mapped": "client/util/PlayerUtil",
+    "generic_fields": {
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "N()Z": "checkFlag",
+      "v()Z": "checkFlag_2",
+      "F()Z": "checkFlag_3",
+      "s()Z": "checkFlag_4",
+      "C()Z": "checkFlag_5"
+    }
+  },
+  "U6": {
+    "mapped": "client/util/ValueParser",
+    "generic_fields": {},
+    "generic_methods": {
+      "h(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "u(Ljava/lang/String;)Z": "isString"
+    }
+  },
+  "U7": {
+    "mapped": "client/util/EntityHealthComparator",
+    "generic_fields": {},
+    "generic_methods": {
+      "r(Lnet/minecraft/entity/z;Lnet/minecraft/entity/z;)I": "computeInt"
+    }
+  },
+  "UD": {
+    "mapped": "client/util/MovementUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "s(LH4;LWy;)V": "update",
+      "P(LH4;LWy;)V": "update_2",
+      "j(LH6;Lnet/minecraft/entity/player/s;)V": "update",
+      "K(LH6;Lnet/minecraft/client/entity/a;)V": "update"
+    }
+  },
+  "UI": {
+    "mapped": "client/util/HttpUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "j(Ljava/lang/String;)V": "processString"
+    }
+  },
+  "UL": {
+    "mapped": "exhibition/util/security/RuntimeVerification",
+    "generic_fields": {},
+    "generic_methods": {
+      "Z()Ljava/util/List;": "getList",
+      "a(Ljava/lang/String;)Ljava/lang/Object;": "computeObject"
+    }
+  },
+  "UP": {
+    "mapped": "client/util/PathResult",
+    "generic_fields": {
+      "I:Z": "flag"
+    },
+    "generic_methods": {}
+  },
+  "UQ": {
+    "mapped": "exhibition/util/security/SSLConnector",
+    "generic_fields": {
+      "v:I": "value",
+      "b:J": "TIME"
+    },
+    "generic_methods": {
+      "w(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+      "d(LrF;LHg;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "UR": {
+    "mapped": "client/util/ProjectedPoint",
+    "generic_fields": {
+      "n:D": "val"
+    },
+    "generic_methods": {}
+  },
+  "UT": {
+    "mapped": "client/util/TimeoutCondition",
+    "generic_fields": {
+      "t:J": "time",
+      "v:J": "time_2"
+    },
+    "generic_methods": {
+      "d()Z": "checkFlag_2"
+    }
+  },
+  "UW": {
+    "mapped": "client/util/BlockList",
+    "generic_fields": {
+      "S:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "A(Ljava/lang/String;)Z": "isString",
+      "K([I)V": "update",
+      "r(I)V": "update"
+    }
+  },
+  "UX": {
+    "mapped": "client/util/StencilUtil",
+    "generic_fields": {
+      "O:I": "value",
+      "h:Z": "flag"
+    },
+    "generic_methods": {
+      "C()V": "update",
+      "c()I": "getInt",
+      "x(LR;)V": "render",
+      "i()V": "render",
+      "t()V": "render_2",
+      "H()V": "render_3",
+      "V(Z)V": "update",
+      "F()V": "update_2",
+      "Y(DDDD)V": "render",
+      "a()I": "getInt_2",
+      "w()I": "getValue",
+      "A(DDD)V": "render",
+      "m()V": "update_3",
+      "J(Z)V": "setFlag",
+      "o()V": "update_4"
+    }
+  },
+  "UZ": {
+    "mapped": "exhibition/util/security/ReflectionUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "g(Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+      "t(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+      "T(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;": "computeObject"
+    }
+  },
+  "Ua": {
+    "mapped": "exhibition/util/security/SystemUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "u()Ljava/lang/String;": "getString",
+      "O()Ljava/lang/String;": "getString_2"
+    }
+  },
+  "Uc": {
+    "mapped": "client/misc/DelayedResetTaskB",
+    "generic_fields": {
+      "a:J": "TIME",
+      "b:J": "TIME_2"
+    },
+    "generic_methods": {}
+  },
+  "Uf": {
+    "mapped": "client/util/PositionRotation",
+    "generic_fields": {
+      "f:D": "val",
+      "T:D": "val_2",
+      "n:D": "val_3",
+      "y:F": "amount",
+      "H:F": "amount_2"
+    },
+    "generic_methods": {}
+  },
+  "Ug": {
+    "mapped": "client/util/SmoothAnimation",
+    "generic_fields": {
+      "e:F": "amount",
+      "C:F": "amount_2",
+      "p:F": "amount_3",
+      "v:F": "amount_4",
+      "R:J": "time"
+    },
+    "generic_methods": {
+      "P(FFI)V": "update"
+    }
+  },
+  "Ui": {
+    "mapped": "client/util/KeyboardUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "C(I)Ljava/lang/String;": "computeString",
+      "T(I)V": "update",
+      "t(IZ)V": "update",
+      "E(I)V": "update_2"
+    }
+  },
+  "Ul": {
+    "mapped": "client/misc/MouseDebug",
+    "generic_fields": {
+      "m:Z": "flag"
+    },
+    "generic_methods": {
+      "E(Z)V": "setFlag",
+      "Z(Ljava/lang/String;)V": "processString",
+      "v(Ljava/lang/String;IZ)V": "update"
+    }
+  },
+  "Uu": {
+    "mapped": "client/util/AngleSmoother",
+    "generic_fields": {
+      "g:F": "amount"
+    },
+    "generic_methods": {
+      "g(F)V": "update"
+    }
+  },
+  "Ux": {
+    "mapped": "client/util/Keybind",
+    "generic_fields": {
+      "M:Z": "flag",
+      "h:Ljava/lang/String;": "text",
+      "K:I": "value"
+    },
+    "generic_methods": {
+      "Q()V": "update",
+      "N()I": "getValue",
+      "u()Z": "checkFlag",
+      "u()V": "update_2",
+      "O()Z": "isFlag",
+      "k(I)V": "setValue",
+      "h(Z)V": "setFlag"
+    }
+  },
+  "Uz": {
+    "mapped": "client/util/MathUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "I(II)I": "computeInt",
+      "k(FFF)F": "computeFloat",
+      "m(DDD)D": "computeDouble",
+      "A(FFF)F": "computeFloat_2",
+      "Z(DI)D": "computeDouble",
+      "D(DD)D": "computeDouble",
+      "B(Ljava/lang/Double;)Z": "isDouble",
+      "y(D)D": "computeDouble",
+      "v(FF)F": "computeFloat"
+    }
+  },
+  "V8": {
+    "mapped": "client/util/PostProcessHelper",
+    "generic_fields": {},
+    "generic_methods": {
+      "h()Z": "checkFlag",
+      "f()Z": "checkFlag_2",
+      "d(Ljava/lang/Runnable;FF)V": "update",
+      "T(Ljava/lang/Runnable;II)V": "update",
+      "G(III)V": "update",
+      "B(III)V": "update_2"
+    }
+  },
+  "VM": {
+    "mapped": "client/util/Render2D",
+    "generic_fields": {
+      "s:Z": "flag",
+      "E:I": "value",
+      "Y:F": "amount",
+      "e:F": "amount_2",
+      "b:F": "amount_3",
+      "H:F": "amount_4"
+    },
+    "generic_methods": {
+      "U(DDFFFFFF)V": "update",
+      "b(FFFF)V": "update",
+      "S(DDDD)V": "render",
+      "p()V": "update",
+      "x(IZ)V": "update",
+      "r()V": "update_2"
+    }
+  },
+  "VO": {
+    "mapped": "client/util/EntityVisibilityUtil",
+    "generic_fields": {
+      "I:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "s()V": "update"
+    }
+  },
+  "Vd": {
+    "mapped": "client/util/AStarPathFinder",
+    "generic_fields": {
+      "G:J": "time",
+      "z:I": "value"
+    },
+    "generic_methods": {
+      "N(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)V": "update",
+      "y(L_s;L_s;)V": "update"
+    }
+  },
+  "Ve": {
+    "mapped": "client/misc/SharedObjectHolder",
+    "generic_fields": {
+      "r:Ljava/lang/Object;": "obj"
+    },
+    "generic_methods": {}
+  },
+  "Vu": {
+    "mapped": "client/util/Render2DBackend",
+    "generic_fields": {},
+    "generic_methods": {
+      "U(DDFFFFFF)V": "update",
+      "b(FFFF)V": "update",
+      "S(DDDD)V": "render",
+      "p()V": "update",
+      "x(IZ)V": "update"
+    }
+  },
+  "Vz": {
+    "mapped": "client/util/AnimationUtil",
+    "generic_fields": {
+      "t:F": "amount",
+      "O:Z": "flag",
+      "a:D": "val"
+    },
+    "generic_methods": {
+      "Q(FFF)F": "computeFloat",
+      "t(FFFF)F": "computeFloat",
+      "W()F": "getFloat",
+      "t(DDJD)D": "computeDouble",
+      "P(FFJF)F": "computeFloat",
+      "A(DDJD)D": "computeDouble_2",
+      "C(F)F": "computeFloat"
+    }
+  },
+  "W": {
+    "mapped": "client/util/RandomUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "v(JJ)J": "computeLong",
+      "O(FF)F": "computeFloat",
+      "g(DD)D": "computeDouble"
+    }
+  },
+  "Y": {
+    "mapped": "client/misc/Macro",
+    "generic_fields": {
+      "e:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "J()V": "update_2",
+      "P()V": "update_5"
+    }
+  },
+  "_1": {
+    "mapped": "exhibition/management/spotify/SpotifyTrack",
+    "generic_fields": {
+      "l:I": "value",
+      "V:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "s()Z": "checkFlag",
+      "y()I": "getValue"
+    }
+  },
+  "_2": {
+    "mapped": "exhibition/management/spotify/SpotifyManager",
+    "generic_fields": {
+      "k:Ljava/lang/String;": "text",
+      "D:Z": "flag",
+      "w:Z": "flag_2",
+      "U:Z": "flag_3",
+      "l:J": "time",
+      "W:I": "value",
+      "c:Ljava/lang/String;": "text_2",
+      "R:Z": "flag_4",
+      "G:Z": "flag_5",
+      "a:Z": "flag_6",
+      "E:Z": "flag_7",
+      "s:J": "time_2",
+      "t:J": "time_3",
+      "e:J": "time_4"
+    },
+    "generic_methods": {
+      "a()V": "update",
+      "V()V": "update_2",
+      "q()V": "update_3",
+      "b()Z": "isFlag",
+      "L()V": "update_4",
+      "A()Z": "checkFlag",
+      "I(J)V": "update",
+      "s()V": "update_5",
+      "R()V": "update_6",
+      "j()V": "update_7",
+      "z(I)V": "update",
+      "z()V": "update_8",
+      "d(Z)V": "setFlag",
+      "e()V": "update_9",
+      "O()V": "update_10",
+      "n(Z)V": "update",
+      "J()I": "getValue",
+      "H()V": "update_11",
+      "p()V": "update_12",
+      "X()V": "update_13"
+    }
+  },
+  "_3": {
+    "mapped": "client/util/PlayerFramebufferRenderer",
+    "generic_fields": {},
+    "generic_methods": {
+      "O()V": "update"
+    }
+  },
+  "_6": {
+    "mapped": "client/util/StencilLayerState",
+    "generic_fields": {
+      "f:I": "value",
+      "R:I": "value_2",
+      "L:I": "value_3",
+      "x:I": "value_4",
+      "Z:I": "value_5",
+      "G:I": "value_6"
+    },
+    "generic_methods": {
+      "p()V": "render"
+    }
+  },
+  "_8": {
+    "mapped": "client/util/ChatRankFormatter",
+    "generic_fields": {
+      "J:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "k(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "D(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "g(Lnet/minecraft/util/n;LyV;)V": "update",
+      "z(Ljava/lang/String;[LyV;)Ljava/lang/String;": "computeString",
+      "K(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "e(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "f(Ljava/lang/String;I)Ljava/lang/String;": "computeString",
+      "X(Ljava/lang/String;I)Ljava/lang/String;": "computeString_2"
+    }
+  },
+  "_A": {
+    "mapped": "client/util/SoundUtil",
+    "generic_fields": {
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "J(Ljava/lang/String;)V": "processString",
+      "h(Lnet/minecraft/util/QZ;F)V": "update",
+      "q(Ljava/io/File;F)V": "update"
+    }
+  },
+  "_B": {
+    "mapped": "exhibition/util/security/Connector",
+    "generic_fields": {
+      "M:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "O(Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;": "computeString",
+      "T(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "_E": {
+    "mapped": "client/util/ShapeDrawUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "Q(DDDDDDDIIF)V": "update",
+      "U(DDDDDDDI)V": "update",
+      "D(DDDDI)V": "update",
+      "i(DDDDDDI)V": "update",
+      "Y(DDDI)V": "update",
+      "m(DDDDDDDIFZ)V": "update",
+      "k(DDDDDDIFZ)V": "update",
+      "Y(DDDDIF)V": "update",
+      "r(DDDIF)V": "update"
+    }
+  },
+  "_G": {
+    "mapped": "client/util/AnimatedFloat",
+    "generic_fields": {
+      "G:F": "amount",
+      "K:F": "amount_2",
+      "C:F": "amount_3",
+      "x:F": "amount_4",
+      "z:J": "time"
+    },
+    "generic_methods": {
+      "f(F)V": "update",
+      "V(F)V": "update_2",
+      "L()V": "update",
+      "m(F)V": "update_3"
+    }
+  },
+  "_H": {
+    "mapped": "client/util/GlFontDrawer",
+    "generic_fields": {},
+    "generic_methods": {
+      "U(DDFFFFFF)V": "update",
+      "b(FFFF)V": "update",
+      "S(DDDD)V": "render",
+      "p()V": "update",
+      "x(IZ)V": "update"
+    }
+  },
+  "_I": {
+    "mapped": "client/util/RotationUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "L(FF)V": "update",
+      "J([F)V": "update",
+      "C()Z": "checkFlag",
+      "y(DD)F": "computeFloat",
+      "b(FF)F": "computeFloat",
+      "R(FF)F": "computeFloat_2",
+      "j(DDDD)F": "computeFloat",
+      "u(FFFF)F": "computeFloat",
+      "U(DD)F": "computeFloat_2",
+      "r(DDF)F": "computeFloat",
+      "d(Lnet/minecraft/entity/t;D)F": "computeFloat",
+      "A(Lnet/minecraft/entity/t;D)F": "computeFloat_2",
+      "I(FF)F": "computeFloat_3",
+      "t(Lnet/minecraft/util/Qm;Lnet/minecraft/util/T;)D": "computeDouble",
+      "F(Lnet/minecraft/entity/t;Lnet/minecraft/util/T;)D": "computeDouble",
+      "n(FF)F": "computeFloat_4",
+      "G(FF)F": "computeFloat_5",
+      "m(F)F": "computeFloat",
+      "D()D": "getDouble",
+      "H(F)F": "computeFloat_2",
+      "d(FFF)F": "computeFloat",
+      "P(FZ)F": "computeFloat",
+      "E(F)F": "computeFloat_3"
+    }
+  },
+  "_J": {
+    "mapped": "exhibition/util/security/AsymmetricalEncryptionUtils",
+    "generic_fields": {
+      "A:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "g([BLjava/security/PublicKey;)Ljava/lang/String;": "computeString",
+      "Z([B)Ljava/lang/String;": "computeString",
+      "G(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "_K": {
+    "mapped": "client/util/security/AuthServer",
+    "generic_fields": {
+      "k:Ljava/lang/String;": "text",
+      "p:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {}
+  },
+  "_L": {
+    "mapped": "exhibition/management/waypoints/WaypointManager",
+    "generic_fields": {
+      "T:Ljava/util/List;": "list",
+      "o:Z": "FLAG"
+    },
+    "generic_methods": {
+      "c()V": "update",
+      "k()V": "update_2",
+      "J(Ljava/lang/String;)Z": "isString",
+      "b()Ljava/util/List;": "getList"
+    }
+  },
+  "_O": {
+    "mapped": "client/misc/IrcMusicResourcePack",
+    "generic_fields": {
+      "D:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "_U": {
+    "mapped": "exhibition/util/security/SilentSnitch",
+    "generic_fields": {
+      "y:Ljava/lang/String;": "text",
+      "L:Ljava/lang/String;": "text_2",
+      "k:Ljava/lang/String;": "text_3",
+      "w:Ljava/lang/String;": "text_4"
+    },
+    "generic_methods": {}
+  },
+  "_Y": {
+    "mapped": "exhibition/util/HypixelUtil",
+    "generic_fields": {
+      "L:Z": "flag",
+      "m:Z": "flag_2",
+      "q:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "r()Z": "checkFlag",
+      "K(Z)V": "setFlag_2",
+      "k()Z": "checkFlag_2",
+      "o(Ljava/lang/String;)Z": "isString",
+      "y()Z": "checkFlag_3",
+      "t()Z": "checkFlag_4",
+      "J(Ljava/lang/String;)Z": "isString_2"
+    }
+  },
+  "_d": {
+    "mapped": "client/util/PlayerPath",
+    "generic_fields": {
+      "i:F": "amount",
+      "d:F": "amount_2",
+      "C:F": "amount_3"
+    },
+    "generic_methods": {
+      "a()V": "update",
+      "l(FF)F": "computeFloat"
+    }
+  },
+  "_e": {
+    "mapped": "exhibition/management/notifications/usernotification/NotificationRenderer",
+    "generic_fields": {},
+    "generic_methods": {
+      "T(Ljava/util/List;)V": "render"
+    }
+  },
+  "_f": {
+    "mapped": "client/misc/StateFlag",
+    "generic_fields": {
+      "s:Ljava/lang/String;": "text",
+      "r:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {}
+  },
+  "_g": {
+    "mapped": "client/util/BlurShader",
+    "generic_fields": {},
+    "generic_methods": {
+      "L()V": "update",
+      "y(FF)V": "update",
+      "j(FFF)V": "update"
+    }
+  },
+  "_i": {
+    "mapped": "client/util/FramebufferRenderer",
+    "generic_fields": {
+      "O:Z": "flag",
+      "h:I": "value",
+      "i:I": "value_2",
+      "s:I": "value_3",
+      "A:F": "amount",
+      "j:F": "amount_2",
+      "I:D": "val",
+      "L:D": "val_2",
+      "D:D": "val_3",
+      "J:Z": "flag_2",
+      "N:Z": "flag_3"
+    },
+    "generic_methods": {
+      "r(I)V": "update",
+      "n(Z)V": "update",
+      "V()I": "getValue_3",
+      "O()V": "update",
+      "a(I)V": "update_2",
+      "E()Z": "isFlag_2",
+      "F()I": "getValue_2",
+      "i()V": "update_2",
+      "T(DDDD)V": "update",
+      "W()Z": "checkFlag",
+      "R()Z": "isFlag",
+      "U(Z)V": "setFlag"
+    }
+  },
+  "_k": {
+    "mapped": "client/util/RgbaColor",
+    "generic_fields": {
+      "R:I": "value",
+      "S:I": "value_2",
+      "m:I": "value_3",
+      "l:I": "value_4"
+    },
+    "generic_methods": {
+      "S(I)V": "update",
+      "f(I)V": "update_2",
+      "S()I": "getValue_4",
+      "U()I": "getValue_3",
+      "O(I)V": "update_3",
+      "w()I": "getValue_2",
+      "g(I)V": "update_4",
+      "A()I": "getInt",
+      "G()I": "getValue",
+      "L(IIII)V": "update"
+    }
+  },
+  "_n": {
+    "mapped": "client/util/security/hwid/BaseboardInfo",
+    "generic_fields": {
+      "o:Ljava/lang/String;": "text",
+      "D:Ljava/lang/String;": "text_2",
+      "X:Ljava/lang/String;": "text_3"
+    },
+    "generic_methods": {}
+  },
+  "_s": {
+    "mapped": "client/util/PathNode",
+    "generic_fields": {
+      "d:Z": "flag",
+      "Y:Z": "flag_2",
+      "I:Z": "flag_3",
+      "V:I": "value",
+      "t:D": "val",
+      "m:D": "val_2",
+      "G:D": "val_3",
+      "u:D": "VAL",
+      "p:D": "VAL_2",
+      "g:D": "VAL_3"
+    },
+    "generic_methods": {
+      "Q(Z)V": "setFlag_3",
+      "R()Z": "checkFlag",
+      "v()Z": "checkFlag_2",
+      "H(Z)V": "setFlag_2",
+      "I()Z": "isFlag",
+      "c(Lnet/minecraft/util/h;Lnet/minecraft/util/h;)D": "computeDouble"
+    }
+  },
+  "_v": {
+    "mapped": "client/util/ItemStackEntry",
+    "generic_fields": {
+      "t:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "_w": {
+    "mapped": "client/util/ImGuiLwjgl2Backend",
+    "generic_fields": {
+      "w:Z": "flag",
+      "H:Z": "flag_2"
+    },
+    "generic_methods": {
+      "P(F)V": "update",
+      "v()Z": "checkFlag",
+      "i()V": "update",
+      "x(I)V": "update",
+      "A(FFF)V": "update",
+      "B()V": "update_2",
+      "V()V": "update_3",
+      "Q()V": "update_4",
+      "X()V": "update_5"
+    }
+  },
+  "_x": {
+    "mapped": "exhibition/util/security/BruhKeyPartA",
+    "generic_fields": {},
+    "generic_methods": {
+      "Y()Ljava/lang/String;": "getString",
+      "k()Ljava/lang/String;": "getString_2",
+      "L()Ljava/lang/String;": "getString_3",
+      "U()Ljava/lang/String;": "getString_4",
+      "q()Ljava/lang/String;": "getString_5"
+    }
+  },
+  "a": {
+    "mapped": "client/util/StencilBufferUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "W()V": "render",
+      "R(I)V": "render",
+      "V()V": "render_2"
+    }
+  },
+  "e1": {
+    "mapped": "client/util/Vec2f",
+    "generic_fields": {
+      "Z:F": "amount",
+      "R:F": "amount_2"
+    },
+    "generic_methods": {
+      "L()F": "getFloat",
+      "D()F": "getFloat_2"
+    }
+  },
+  "e2": {
+    "mapped": "client/misc/InventoryViewThread",
+    "generic_fields": {
+      "a:J": "TIME"
+    },
+    "generic_methods": {}
+  },
+  "e3": {
+    "mapped": "exhibition/util/security/BCrypt",
+    "generic_fields": {
+      "W:I": "VALUE",
+      "q:I": "VALUE_2",
+      "n:I": "VALUE_3"
+    },
+    "generic_methods": {
+      "Z([BI)Ljava/lang/String;": "computeString",
+      "L([II)V": "update",
+      "Y([B[I)I": "computeInt",
+      "r()V": "update",
+      "E([B)V": "update",
+      "A([B[B)V": "update",
+      "n(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "e4": {
+    "mapped": "client/util/PacketActionTracker",
+    "generic_fields": {
+      "T:Z": "flag",
+      "t:Z": "flag_2",
+      "k:Z": "flag_3",
+      "H:Z": "flag_4",
+      "a:Z": "flag_5",
+      "o:Z": "flag_6"
+    },
+    "generic_methods": {
+      "i()Z": "checkFlag"
+    }
+  },
+  "e6": {
+    "mapped": "client/misc/EntityListHolder",
+    "generic_fields": {
+      "q:Ljava/util/List;": "list"
+    },
+    "generic_methods": {}
+  },
+  "e8": {
+    "mapped": "client/util/render/GlowShader",
+    "generic_fields": {
+      "p:I": "value",
+      "r:I": "value_2",
+      "m:I": "value_3",
+      "D:I": "value_4",
+      "L:I": "value_5"
+    },
+    "generic_methods": {
+      "H()V": "update",
+      "G()V": "render",
+      "V()V": "update_2",
+      "J()V": "render_2",
+      "P()V": "update_3",
+      "L(Ljava/lang/String;I)I": "computeInt",
+      "N(I)Ljava/lang/String;": "computeString"
+    }
+  },
+  "e9": {
+    "mapped": "client/misc/PlacementCandidate",
+    "generic_fields": {
+      "i:D": "val"
+    },
+    "generic_methods": {}
+  },
+  "eA": {
+    "mapped": "client/util/PlayerCombatData",
+    "generic_fields": {
+      "N:Z": "flag",
+      "L:I": "value",
+      "t:I": "value_2",
+      "y:I": "value_3",
+      "G:I": "value_4",
+      "o:I": "value_5",
+      "z:I": "value_6",
+      "x:I": "value_7"
+    },
+    "generic_methods": {}
+  },
+  "eC": {
+    "mapped": "client/util/TTFFontRenderer",
+    "generic_fields": {
+      "g:Ljava/lang/String;": "text",
+      "Y:F": "AMOUNT",
+      "Q:I": "value",
+      "s:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "s(FFFFFFFF)V": "render",
+      "O(Ljava/lang/String;I)Ljava/lang/String;": "computeString",
+      "z()Z": "checkFlag",
+      "e(Ljava/lang/String;DFI)V": "update",
+      "I(Ljava/lang/String;FFIZ)I": "computeInt",
+      "A(Ljava/lang/String;DFI)V": "update_2",
+      "m(Ljava/lang/String;DDIZFZ)F": "computeFloat",
+      "e(Ljava/lang/String;FFIFF)F": "computeFloat",
+      "t(Ljava/lang/String;)F": "computeFloat",
+      "r(Ljava/lang/String;IZ)Ljava/lang/String;": "computeString",
+      "l(Ljava/lang/String;F)D": "computeDouble",
+      "l(Ljava/lang/String;FFLjava/awt/Color;)V": "update",
+      "m(Ljava/lang/String;FFF)Ljava/util/List;": "computeList",
+      "z(Ljava/lang/String;FFI)I": "computeInt",
+      "N(Ljava/lang/String;FFLjava/awt/Color;)V": "update_2",
+      "F()I": "getInt",
+      "H(Ljava/lang/String;FFI)I": "computeInt_2",
+      "J(Ljava/lang/String;FFI)V": "update",
+      "J(Ljava/lang/String;FFI)I": "computeInt_3",
+      "J(Ljava/lang/String;FFLjava/awt/Color;)V": "update_3",
+      "A(Ljava/lang/String;FFFIZZLVu;)F": "computeFloat",
+      "r(F)F": "computeFloat",
+      "x()F": "getFloat",
+      "E(Ljava/lang/String;DDFIZZLVu;)F": "computeFloat",
+      "K(DDLr0;ZZCLVu;)V": "update",
+      "k(LVu;IF)V": "update",
+      "r(LVu;IF)V": "update_2",
+      "B(Z)V": "render",
+      "C(C)F": "computeFloat",
+      "A(Ljava/lang/String;FF)V": "update",
+      "u(DDDD)V": "render",
+      "c()V": "update",
+      "h(Lr0;Ljava/awt/Font;Ljava/awt/Graphics2D;)V": "update",
+      "R(Lr0;Ljava/awt/Font;Ljava/awt/Graphics2D;Z)V": "update",
+      "g()V": "update_2",
+      "S(IF)V": "update"
+    }
+  },
+  "eG": {
+    "mapped": "client/util/ArchiveUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "p(Ljava/lang/String;)Z": "isString"
+    }
+  },
+  "eJ": {
+    "mapped": "exhibition/management/font/TTFFontRenderer",
+    "generic_fields": {
+      "T:Z": "flag",
+      "Q:I": "VALUE",
+      "A:I": "value",
+      "r:Z": "flag_2"
+    },
+    "generic_methods": {
+      "p(Ljava/lang/String;)F": "computeFloat",
+      "B(Ljava/lang/String;FZ)Ljava/lang/String;": "computeString",
+      "e(Ljava/lang/String;DDI)V": "update",
+      "b(Ljava/lang/String;DDI)V": "render",
+      "P(Ljava/lang/String;DDI)V": "update_2",
+      "N(Ljava/lang/String;)F": "computeFloat_2",
+      "v(Ljava/lang/String;DDII)V": "update",
+      "f(ILjava/awt/image/BufferedImage;)V": "render",
+      "R(Ljava/lang/String;DDIZ)V": "render",
+      "P(C[LO;DD)V": "render",
+      "H(Lorg/lwjgl/util/vector/Vector2f;Lorg/lwjgl/util/vector/Vector2f;F)V": "render",
+      "n()V": "update"
+    }
+  },
+  "eL": {
+    "mapped": "client/misc/ProfileCacheEntry",
+    "generic_fields": {
+      "R:J": "time",
+      "D:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "eO": {
+    "mapped": "client/misc/GlyphMetrics",
+    "generic_fields": {
+      "h:F": "amount",
+      "M:I": "value",
+      "t:I": "value_2",
+      "w:I": "value_3"
+    },
+    "generic_methods": {}
+  },
+  "eP": {
+    "mapped": "client/util/ShutdownThread",
+    "generic_fields": {
+      "a:J": "TIME"
+    },
+    "generic_methods": {}
+  },
+  "eQ": {
+    "mapped": "exhibition/util/Timer",
+    "generic_fields": {
+      "k:J": "time",
+      "a:J": "TIME"
+    },
+    "generic_methods": {
+      "T()V": "update",
+      "d(J)V": "update",
+      "x()J": "getLong",
+      "M()J": "getLong_2",
+      "Q()J": "getLong_3"
+    }
+  },
+  "eS": {
+    "mapped": "client/util/ChatUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "W(Ljava/lang/String;)V": "processString",
+      "F(Ljava/lang/String;)V": "processString_2",
+      "p(Ljava/lang/String;)V": "processString_3",
+      "l(Ljava/lang/String;)V": "processString_4"
+    }
+  },
+  "eV": {
+    "mapped": "client/util/CustomFontRenderer",
+    "generic_fields": {
+      "B:F": "amount",
+      "o:F": "amount_2",
+      "p:Z": "flag",
+      "c:Z": "flag_2",
+      "a:Z": "flag_3",
+      "D:Z": "flag_4",
+      "e:Z": "flag_5"
+    },
+    "generic_methods": {
+      "W(Ljava/lang/String;)F": "computeFloat",
+      "n(Ljava/lang/String;)F": "computeFloat_2",
+      "r(Ljava/lang/String;FFIF)I": "computeInt",
+      "X(Ljava/lang/String;FFI)I": "computeInt",
+      "k()V": "update",
+      "U()V": "update_2",
+      "Q(Ljava/lang/String;FFIZ)I": "computeInt",
+      "p()V": "update_3",
+      "K(Ljava/lang/String;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "eZ": {
+    "mapped": "client/util/Fonts",
+    "generic_fields": {
+      "U:Ljava/lang/String;": "text",
+      "A:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {
+      "V()Z": "checkFlag",
+      "L()V": "update"
+    }
+  },
+  "e_": {
+    "mapped": "client/util/GlyphFontRenderer",
+    "generic_fields": {
+      "t:I": "value",
+      "b:I": "value_2",
+      "Z:I": "value_3",
+      "H:Z": "flag",
+      "W:I": "value_4",
+      "G:I": "value_5"
+    },
+    "generic_methods": {
+      "v(Ljava/lang/String;)I": "computeInt",
+      "U(Ljava/lang/String;)I": "computeInt_2",
+      "i(Ljava/awt/Color;)V": "render",
+      "R()I": "getValue_4",
+      "d(CFF)V": "update",
+      "c(Ljava/lang/String;DDIZ)V": "render",
+      "G(ZZI)V": "update",
+      "G(FFFFFFFF)V": "render",
+      "H(I)V": "render"
+    }
+  },
+  "ea": {
+    "mapped": "client/util/BlockUtils",
+    "generic_fields": {},
+    "generic_methods": {
+      "T()Z": "checkFlag",
+      "Q()Z": "checkFlag_2"
+    }
+  },
+  "eb": {
+    "mapped": "client/util/PlayerNameComparator",
+    "generic_fields": {},
+    "generic_methods": {
+      "j(LyV;LyV;)I": "computeInt"
+    }
+  },
+  "ec": {
+    "mapped": "client/misc/AimDeltaBuffer",
+    "generic_fields": {
+      "K:I": "value",
+      "Y:F": "amount"
+    },
+    "generic_methods": {
+      "Z(DDI)V": "update"
+    }
+  },
+  "ed": {
+    "mapped": "client/util/CombatUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "Y()Z": "checkFlag",
+      "H()Z": "checkFlag_2",
+      "U()Z": "checkFlag_3",
+      "A()Z": "checkFlag_4",
+      "t()Z": "checkFlag_5",
+      "p()Z": "checkFlag_6",
+      "D()Z": "checkFlag_7",
+      "Z()Z": "checkFlag_8"
+    }
+  },
+  "ee": {
+    "mapped": "client/util/FontRendererWrapper",
+    "generic_fields": {
+      "l:Z": "flag"
+    },
+    "generic_methods": {
+      "R(Ljava/lang/String;DDI)V": "update",
+      "B(Ljava/lang/String;)F": "computeFloat",
+      "a(Ljava/lang/String;FFII)V": "update",
+      "J(Ljava/lang/String;)F": "computeFloat_2",
+      "f(Ljava/lang/String;DDI)V": "update_2"
+    }
+  },
+  "ef": {
+    "mapped": "client/misc/ObjectWrapper",
+    "generic_fields": {
+      "I:Ljava/lang/Object;": "obj"
+    },
+    "generic_methods": {}
+  },
+  "eg": {
+    "mapped": "client/util/ModuleCondition",
+    "generic_fields": {
+      "K:Z": "flag"
+    },
+    "generic_methods": {
+      "E()Z": "checkFlag",
+      "H(I)V": "update"
+    }
+  },
+  "eh": {
+    "mapped": "client/util/NamedThreadFactory",
+    "generic_fields": {
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "el": {
+    "mapped": "client/util/EntitySnapshot",
+    "generic_fields": {
+      "c:D": "val",
+      "Y:D": "val_2",
+      "y:D": "val_3"
+    },
+    "generic_methods": {}
+  },
+  "eu": {
+    "mapped": "client/util/FloatAnimation",
+    "generic_fields": {
+      "D:F": "amount",
+      "H:F": "amount_2",
+      "a:F": "amount_3",
+      "Z:F": "amount_4",
+      "E:J": "time"
+    },
+    "generic_methods": {
+      "R(F)V": "update",
+      "i()V": "update",
+      "a(F)V": "update_2",
+      "V(F)V": "update_3"
+    }
+  },
+  "ev": {
+    "mapped": "client/misc/ListPair",
+    "generic_fields": {
+      "c:Ljava/util/List;": "list",
+      "p:Ljava/util/List;": "list_2"
+    },
+    "generic_methods": {}
+  },
+  "f": {
+    "mapped": "client/misc/FloatTuple",
+    "generic_fields": {
+      "d:Z": "flag",
+      "T:F": "amount",
+      "o:F": "amount_2",
+      "b:F": "amount_3",
+      "J:F": "amount_4",
+      "e:F": "amount_5",
+      "G:F": "amount_6",
+      "h:F": "amount_7"
+    },
+    "generic_methods": {}
+  },
+  "net/D0": {
+    "mapped": "client/util/TextureUnit",
+    "generic_fields": {},
+    "generic_methods": {
+      "f()I": "getValue_2",
+      "w()V": "render",
+      "l()I": "getInt",
+      "c()I": "getValue_3"
+    }
+  },
+  "net/D4": {
+    "mapped": "client/util/PositionInterpolator",
+    "generic_fields": {
+      "L:J": "time"
+    },
+    "generic_methods": {}
+  },
+  "net/D5": {
+    "mapped": "client/util/StartEndRange",
+    "generic_fields": {
+      "T:I": "value",
+      "m:I": "value_2"
+    },
+    "generic_methods": {
+      "J()I": "getValue",
+      "Y(I)V": "setValue_2",
+      "t()I": "getInt",
+      "H()I": "getValue_2",
+      "n(I)V": "setValue"
+    }
+  },
+  "net/D7": {
+    "mapped": "client/util/ShaderUniformMatrix4",
+    "generic_fields": {
+      "q:Z": "flag"
+    },
+    "generic_methods": {
+      "F(ZLjava/nio/FloatBuffer;)V": "update",
+      "X(I)V": "update_2",
+      "Y()V": "update_2",
+      "K(II)F": "computeFloat"
+    }
+  },
+  "net/DD": {
+    "mapped": "client/util/RenderChunkIterator",
+    "generic_fields": {
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "net/DF": {
+    "mapped": "client/util/KeybindUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "P([Lnet/minecraft/client/settings/t;[Lnet/minecraft/client/settings/t;)V": "update"
+    }
+  },
+  "net/DL": {
+    "mapped": "client/util/ResourcePackUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "P(Ljava/lang/String;)Z": "isString"
+    }
+  },
+  "net/DM": {
+    "mapped": "client/util/ShaderUniformVec3",
+    "generic_fields": {
+      "o:F": "AMOUNT"
+    },
+    "generic_methods": {
+      "R(FFF)V": "update",
+      "X(I)V": "update_2",
+      "Y()V": "update_2"
+    }
+  },
+  "net/DN": {
+    "mapped": "client/util/BlockColorResolver",
+    "generic_fields": {},
+    "generic_methods": {
+      "v()Z": "checkFlag",
+      "r(Lnet/minecraft/block/state/j;Lnet/minecraft/world/w;Lnet/minecraft/util/h;)I": "computeInt"
+    }
+  },
+  "net/DP": {
+    "mapped": "client/misc/TrigTest",
+    "generic_fields": {},
+    "generic_methods": {
+      "K(Lnet/VD;Z)V": "update",
+      "r(Ljava/lang/String;)V": "processString"
+    }
+  },
+  "net/DW": {
+    "mapped": "client/util/SmoothFloat",
+    "generic_fields": {
+      "t:F": "amount",
+      "K:F": "amount_2",
+      "P:F": "amount_3",
+      "E:J": "time"
+    },
+    "generic_methods": {
+      "A(FFF)F": "computeFloat",
+      "g(F)F": "computeFloat",
+      "V(FFFF)F": "computeFloat"
+    }
+  },
+  "net/Di": {
+    "mapped": "client/util/ReflectorField",
+    "generic_fields": {
+      "G:Z": "flag",
+      "M:Ljava/lang/reflect/Field;": "field"
+    },
+    "generic_methods": {
+      "o()V": "update",
+      "R(Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+      "g()Ljava/lang/Object;": "getObject",
+      "H(Ljava/lang/Object;)V": "update",
+      "W()Z": "checkFlag"
+    }
+  },
+  "net/Dj": {
+    "mapped": "client/misc/ForgeDummy",
+    "generic_fields": {
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "net/Do": {
+    "mapped": "client/misc/Base62Chars",
+    "generic_fields": {
+      "D:Ljava/lang/String;": "text",
+      "B:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {}
+  },
+  "net/Dp": {
+    "mapped": "client/util/ShaderUniform2i",
+    "generic_fields": {
+      "x:I": "VALUE"
+    },
+    "generic_methods": {
+      "X(I)V": "update_2",
+      "q(II)V": "update",
+      "Y()V": "update_2"
+    }
+  },
+  "net/Dt": {
+    "mapped": "client/util/VertexFormatFactory",
+    "generic_fields": {
+      "p:I": "VALUE",
+      "k:I": "VALUE_2",
+      "r:I": "VALUE_3",
+      "O:I": "VALUE_4"
+    },
+    "generic_methods": {
+      "G(Lnet/minecraft/client/renderer/vertex/m;Lnet/minecraft/client/renderer/vertex/m;)V": "update"
+    }
+  },
+  "net/Dy": {
+    "mapped": "client/util/DirectMemoryAccess",
+    "generic_fields": {},
+    "generic_methods": {
+      "k()J": "getLong",
+      "j()J": "getLong_2"
+    }
+  },
+  "net/F": {
+    "mapped": "client/util/AlphaTestState",
+    "generic_fields": {
+      "u:Z": "flag",
+      "U:I": "value",
+      "s:F": "amount"
+    },
+    "generic_methods": {
+      "c()V": "update",
+      "n()Z": "isFlag",
+      "z()V": "update_2",
+      "v(ZIF)V": "update",
+      "U()I": "getValue",
+      "x(IF)V": "update",
+      "z(Z)V": "setFlag"
+    }
+  },
+  "net/G2": {
+    "mapped": "client/misc/ShaderUniformConstraints",
+    "generic_fields": {
+      "v:I": "value"
+    },
+    "generic_methods": {
+      "t()I": "getInt"
+    }
+  },
+  "net/G6": {
+    "mapped": "client/util/OptiFineLogTask",
+    "generic_fields": {
+      "R:Ljava/lang/String;": "text",
+      "a:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {
+      "o()V": "update"
+    }
+  },
+  "net/GO": {
+    "mapped": "client/util/JsonUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "i(Lcom/google/gson/JsonObject;Ljava/lang/String;F)F": "computeFloat",
+      "Q(Lcom/google/gson/JsonObject;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "Q(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "net/Gi": {
+    "mapped": "client/util/LanguageFileLoader",
+    "generic_fields": {},
+    "generic_methods": {
+      "c()V": "update",
+      "j(Lnet/minecraft/client/resources/J;[Ljava/lang/String;Ljava/util/Map;)V": "update",
+      "Q(Ljava/io/InputStream;Ljava/util/Map;)V": "update",
+      "H(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "O(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "k()Ljava/lang/String;": "getString",
+      "H()Ljava/lang/String;": "getString_2",
+      "p()Ljava/lang/String;": "getString_3",
+      "Q()Ljava/lang/String;": "getString_4",
+      "g()Ljava/lang/String;": "getString_5"
+    }
+  },
+  "net/Gs": {
+    "mapped": "client/util/SmartLeaves",
+    "generic_fields": {
+      "H:Ljava/util/List;": "list",
+      "h:Ljava/util/List;": "list_2",
+      "J:Ljava/util/List;": "list_3",
+      "n:Ljava/util/List;": "list_4",
+      "Q:Ljava/util/List;": "list_5",
+      "p:Ljava/util/List;": "list_6"
+    },
+    "generic_methods": {
+      "E()V": "update"
+    }
+  },
+  "net/Gt": {
+    "mapped": "client/util/NodeList",
+    "generic_fields": {
+      "I:I": "value"
+    },
+    "generic_methods": {
+      "T()Z": "checkFlag",
+      "u()I": "getValue",
+      "c(Lnet/G5;Lnet/G5;)V": "update",
+      "p(Lnet/G5;Lnet/G5;)V": "update_2"
+    }
+  },
+  "net/Gx": {
+    "mapped": "client/util/BooleanShaderOption",
+    "generic_fields": {},
+    "generic_methods": {
+      "m()Z": "checkFlag",
+      "g()Z": "checkFlag_2",
+      "t()Z": "checkFlag_3",
+      "x()Ljava/lang/String;": "getString"
+    }
+  },
+  "net/H": {
+    "mapped": "client/misc/SimpleCallback",
+    "generic_fields": {},
+    "generic_methods": {
+      "J()V": "update"
+    }
+  },
+  "net/J": {
+    "mapped": "client/util/ChunkUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "n(Lnet/minecraft/world/chunk/l;Lnet/minecraft/util/h;)I": "computeInt"
+    }
+  },
+  "net/K": {
+    "mapped": "client/util/ShaderPackZip",
+    "generic_fields": {
+      "m:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "q()V": "update",
+      "u(Ljava/lang/String;)Z": "isString",
+      "E(Ljava/lang/String;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "net/N": {
+    "mapped": "client/util/RateLimiter",
+    "generic_fields": {
+      "F:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "K(Ljava/lang/String;J)Z": "isString"
+    }
+  },
+  "net/Q": {
+    "mapped": "client/util/BlockRegionCache",
+    "generic_fields": {
+      "q:I": "value",
+      "O:I": "value_2",
+      "p:I": "value_3",
+      "y:I": "value_4",
+      "G:I": "value_5",
+      "t:I": "value_6",
+      "R:I": "value_7",
+      "f:I": "value_8",
+      "Z:Z": "flag"
+    },
+    "generic_methods": {
+      "R()V": "update",
+      "j()V": "update_2",
+      "o(Lnet/minecraft/util/h;I)I": "computeInt"
+    }
+  },
+  "net/T2": {
+    "mapped": "client/util/ReflectionFieldGroup",
+    "generic_fields": {
+      "m:I": "value"
+    },
+    "generic_methods": {
+      "h()I": "getValue"
+    }
+  },
+  "net/T4": {
+    "mapped": "client/util/RandomEntityRule",
+    "generic_fields": {
+      "L:Ljava/lang/String;": "text",
+      "N:I": "value",
+      "c:Z": "flag",
+      "A:I": "value_2"
+    },
+    "generic_methods": {
+      "K(Ljava/lang/String;)Z": "isString"
+    }
+  },
+  "net/T7": {
+    "mapped": "client/util/ArrayPool",
+    "generic_fields": {
+      "W:I": "value",
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "Z(I)Ljava/lang/Object;": "computeObject",
+      "Z(Ljava/lang/Object;)V": "update"
+    }
+  },
+  "net/TE": {
+    "mapped": "client/util/ShaderUniforms",
+    "generic_fields": {
+      "K:I": "value",
+      "vj:I": "value_2",
+      "u:I": "value_3",
+      "L:I": "value_4",
+      "t:I": "value_5",
+      "a:I": "value_6",
+      "Z:I": "value_7",
+      "J:I": "value_8",
+      "R:I": "value_9",
+      "vQ:I": "value_10",
+      "f:I": "value_11",
+      "M:I": "value_12",
+      "v2:I": "value_13",
+      "q:I": "value_14",
+      "B:I": "value_15",
+      "Q:I": "value_16",
+      "I:I": "value_17",
+      "b:I": "value_18",
+      "vX:I": "value_19",
+      "D:I": "value_20",
+      "vg:I": "value_21",
+      "o:I": "value_22",
+      "w:I": "value_23",
+      "vV:I": "value_24",
+      "O:I": "value_25",
+      "x:I": "value_26",
+      "g:I": "value_27",
+      "vn:I": "value_28",
+      "N:I": "value_29",
+      "Y:I": "value_30",
+      "r:I": "value_31",
+      "A:I": "value_32",
+      "k:I": "value_33",
+      "h:I": "value_34",
+      "vk:I": "value_35",
+      "vx:I": "value_36",
+      "S:I": "value_37",
+      "z:I": "value_38",
+      "X:I": "value_39",
+      "V:I": "value_40",
+      "va:I": "value_41",
+      "v7:I": "value_42",
+      "v:I": "value_43",
+      "P:I": "value_44",
+      "s:I": "value_45",
+      "C:I": "value_46",
+      "i:I": "value_47",
+      "l:I": "value_48",
+      "n:I": "value_49",
+      "p:I": "value_50",
+      "T:I": "value_51",
+      "vO:I": "value_52",
+      "vf:I": "value_53",
+      "c:I": "value_54",
+      "F:I": "value_55",
+      "j:I": "value_56",
+      "vs:I": "value_57",
+      "vD:I": "value_58",
+      "y:I": "value_59",
+      "e:I": "value_60",
+      "H:I": "value_61",
+      "G:I": "value_62",
+      "vm:I": "value_63",
+      "vw:I": "value_64",
+      "m:I": "value_65",
+      "W:I": "value_66",
+      "v4:I": "value_67",
+      "E:I": "value_68",
+      "v9:I": "value_69",
+      "d:I": "value_70",
+      "v0:I": "value_71",
+      "vr:I": "value_72",
+      "U:I": "value_73",
+      "vy:I": "value_74",
+      "ve:I": "value_75"
+    },
+    "generic_methods": {}
+  },
+  "net/TF": {
+    "mapped": "client/util/ShaderPackSource",
+    "generic_fields": {},
+    "generic_methods": {
+      "q()V": "update",
+      "u(Ljava/lang/String;)Z": "isString"
+    }
+  },
+  "net/TJ": {
+    "mapped": "client/util/DisplayListCache",
+    "generic_fields": {
+      "I:Z": "flag",
+      "j:Z": "flag_2",
+      "R:I": "value",
+      "B:F": "amount",
+      "p:Z": "flag_3",
+      "F:I": "value_2",
+      "Z:D": "val",
+      "E:D": "val_2",
+      "M:D": "val_3",
+      "J:I": "value_3"
+    },
+    "generic_methods": {
+      "a()Z": "checkFlag",
+      "y()V": "render",
+      "B(ZIFLnet/minecraft/util/T;)V": "update",
+      "z()V": "update",
+      "u()V": "render_2",
+      "j()V": "update_2"
+    }
+  },
+  "net/TK": {
+    "mapped": "client/misc/FloatTriple",
+    "generic_fields": {
+      "s:F": "amount",
+      "j:F": "amount_2",
+      "u:F": "amount_3"
+    },
+    "generic_methods": {}
+  },
+  "net/TN": {
+    "mapped": "client/util/ExpressionParser",
+    "generic_fields": {},
+    "generic_methods": {
+      "j(Ljava/util/List;Ljava/util/List;I)V": "update",
+      "C(Ljava/lang/Object;Ljava/lang/String;)V": "update"
+    }
+  },
+  "net/TO": {
+    "mapped": "client/util/ObjectFormatter",
+    "generic_fields": {},
+    "generic_methods": {
+      "g(Ljava/lang/Object;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "net/TR": {
+    "mapped": "client/util/NaturalProperties",
+    "generic_fields": {
+      "y:I": "value",
+      "n:Z": "flag"
+    },
+    "generic_methods": {
+      "q()Z": "checkFlag"
+    }
+  },
+  "net/TS": {
+    "mapped": "client/misc/GlPixelType",
+    "generic_fields": {
+      "i:I": "value"
+    },
+    "generic_methods": {
+      "Q()I": "getValue"
+    }
+  },
+  "net/TT": {
+    "mapped": "client/util/OptiFineLogger",
+    "generic_fields": {
+      "g:Z": "FLAG"
+    },
+    "generic_methods": {
+      "l(Ljava/lang/String;)V": "processString",
+      "x(Ljava/lang/String;)V": "processString_2",
+      "m(Ljava/lang/String;)V": "processString_3",
+      "t(Ljava/lang/String;Ljava/lang/Throwable;)V": "update",
+      "X(Ljava/lang/String;)V": "processString_4",
+      "r(Ljava/lang/String;Ljava/lang/Throwable;)V": "update_2",
+      "e(Ljava/lang/String;)V": "processString_5"
+    }
+  },
+  "net/TX": {
+    "mapped": "client/misc/GlInternalFormat",
+    "generic_fields": {
+      "h:I": "value"
+    },
+    "generic_methods": {
+      "A()I": "getValue"
+    }
+  },
+  "net/TY": {
+    "mapped": "client/util/CustomItemModelLoader",
+    "generic_fields": {
+      "s:Ljava/lang/String;": "text",
+      "w:Ljava/lang/String;": "text_2",
+      "k:I": "value",
+      "A:Ljava/lang/String;": "text_3",
+      "D:Ljava/util/Map;": "map",
+      "O:Ljava/lang/String;": "text_4",
+      "L:Ljava/util/Map;": "map_2",
+      "x:Z": "flag",
+      "X:I": "value_2",
+      "t:I": "value_3",
+      "f:I": "value_4",
+      "P:F": "amount",
+      "F:F": "amount_2",
+      "Q:I": "value_5",
+      "o:F": "amount_3",
+      "V:I": "value_6",
+      "q:Ljava/util/Map;": "map_3",
+      "E:Ljava/util/Map;": "map_4",
+      "c:Ljava/util/Map;": "map_5",
+      "l:Ljava/util/Map;": "map_6",
+      "B:I": "value_7",
+      "a:I": "value_8",
+      "b:I": "VALUE",
+      "S:I": "VALUE_2",
+      "M:I": "VALUE_3",
+      "v:I": "VALUE_4",
+      "G:I": "VALUE_5",
+      "p:I": "VALUE_6",
+      "K:I": "VALUE_7"
+    },
+    "generic_methods": {
+      "a(Lnet/minecraft/client/renderer/texture/R;Lnet/minecraft/client/renderer/block/model/z;)V": "update",
+      "x()V": "update",
+      "I(Ljava/lang/String;)Z": "isString",
+      "N(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "x(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "e(Ljava/lang/String;)I": "computeInt",
+      "I(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/Map;Z)Ljava/lang/String;": "computeString",
+      "P(Ljava/util/Properties;Ljava/lang/String;)Ljava/util/Map;": "computeMap",
+      "C(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/util/Map;)Ljava/lang/String;": "computeString",
+      "d(Ljava/util/Properties;Ljava/lang/String;)Ljava/util/Map;": "computeMap_2",
+      "V(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "V(Ljava/lang/String;I)I": "computeInt",
+      "k(Ljava/lang/String;F)F": "computeFloat",
+      "w(Ljava/util/Properties;Ljava/lang/String;)Ljava/util/Map;": "computeMap_3",
+      "U(Ljava/lang/String;)I": "computeInt_2",
+      "l()Z": "checkFlag",
+      "e(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "M(Lnet/minecraft/client/resources/model/Y;Ljava/lang/String;)V": "update",
+      "n(Ljava/lang/Object;Ljava/lang/String;)V": "update"
+    }
+  },
+  "net/Ta": {
+    "mapped": "client/misc/ShaderUniformType",
+    "generic_fields": {},
+    "generic_methods": {
+      "d(Lnet/f;Lnet/Vs;)V": "update",
+      "o(Lnet/Tc;Lnet/VI;)V": "update",
+      "D(Lnet/p;Lnet/VI;)V": "update",
+      "d(Lnet/p;Lnet/VJ;)V": "update",
+      "e(Lnet/D_;Lnet/VL;)V": "update",
+      "H(Lnet/D_;Lnet/DM;)V": "update",
+      "U(Lnet/D_;Lnet/Dv;)V": "update"
+    }
+  },
+  "net/Tc": {
+    "mapped": "client/util/BooleanExpression",
+    "generic_fields": {},
+    "generic_methods": {
+      "j()Z": "checkFlag"
+    }
+  },
+  "net/Tf": {
+    "mapped": "client/util/MathUtils",
+    "generic_fields": {
+      "I:F": "AMOUNT",
+      "M:F": "AMOUNT_2",
+      "e:F": "AMOUNT_3"
+    },
+    "generic_methods": {
+      "o(F)F": "computeFloat",
+      "y(F)F": "computeFloat_2",
+      "j([I)I": "computeInt",
+      "I([I)I": "computeInt_2",
+      "J(I)I": "computeInt",
+      "k(F)F": "computeFloat_3",
+      "w(F)F": "computeFloat_4",
+      "F(D)F": "computeFloat"
+    }
+  },
+  "net/Ti": {
+    "mapped": "client/util/ReflectorConstructor",
+    "generic_fields": {
+      "Y:Z": "flag"
+    },
+    "generic_methods": {
+      "o()V": "update",
+      "N()V": "update_2",
+      "p([Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "M()Z": "checkFlag"
+    }
+  },
+  "net/Tk": {
+    "mapped": "client/util/LockCounter",
+    "generic_fields": {
+      "h:I": "value",
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "o()Z": "checkFlag",
+      "l()Z": "checkFlag_2",
+      "w()I": "getValue",
+      "b()Z": "checkFlag_3"
+    }
+  },
+  "net/Tn": {
+    "mapped": "client/util/ReflectTypeDescriptor",
+    "generic_fields": {},
+    "generic_methods": {
+      "x(Ljava/lang/Object;)Ljava/lang/String;": "computeString",
+      "E(Ljava/lang/Object;)Z": "isObject",
+      "l()Ljava/lang/String;": "getString"
+    }
+  },
+  "net/Tt": {
+    "mapped": "client/util/ShaderPackParser",
+    "generic_fields": {
+      "r:Ljava/util/Set;": "set",
+      "e:Ljava/util/Map;": "map",
+      "u:Ljava/util/Map;": "map_2"
+    },
+    "generic_methods": {
+      "X(Lnet/TF;Ljava/lang/String;[Ljava/lang/String;Ljava/util/Map;)V": "update",
+      "m(Lnet/TF;Ljava/lang/String;Ljava/util/Map;)V": "update",
+      "y()Ljava/util/Set;": "getSet",
+      "e(Ljava/util/Properties;[Lnet/Vj;)Ljava/util/Map;": "computeMap",
+      "o(Ljava/util/Properties;[Lnet/Vj;)Ljava/util/Set;": "computeSet",
+      "j(Ljava/util/Properties;[Lnet/Vm;[Lnet/Vj;)Ljava/util/Map;": "computeMap",
+      "D(Ljava/lang/String;Ljava/util/Properties;Ljava/util/Map;[Lnet/Vm;[Lnet/Vj;)Z": "isString",
+      "O(Ljava/lang/String;Lnet/TF;ILjava/util/List;I)Ljava/lang/String;": "computeString",
+      "U()Ljava/util/Map;": "getMap",
+      "n()Ljava/util/Map;": "getMap_2"
+    }
+  },
+  "net/Tx": {
+    "mapped": "client/util/ShaderPreprocessor",
+    "generic_fields": {},
+    "generic_methods": {
+      "S(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "f(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "T()Ljava/util/List;": "getList"
+    }
+  },
+  "net/U6": {
+    "mapped": "client/util/BlendUtil",
+    "generic_fields": {
+      "p:I": "VALUE",
+      "H:I": "VALUE_2",
+      "n:I": "VALUE_3",
+      "h:I": "VALUE_4",
+      "U:I": "VALUE_5",
+      "X:I": "VALUE_6",
+      "l:I": "VALUE_7",
+      "Z:I": "VALUE_8",
+      "O:I": "VALUE_9",
+      "Q:I": "VALUE_10"
+    },
+    "generic_methods": {
+      "Z(Ljava/lang/String;)I": "computeInt",
+      "k(IF)V": "update",
+      "z(F)V": "update"
+    }
+  },
+  "net/UC": {
+    "mapped": "client/util/EntityOcclusionTracker",
+    "generic_fields": {
+      "O:D": "val",
+      "P:D": "val_2",
+      "z:D": "val_3",
+      "Z:D": "val_4",
+      "c:I": "value",
+      "k:Z": "flag",
+      "y:J": "time",
+      "I:Ljava/util/Set;": "set",
+      "b:J": "TIME"
+    },
+    "generic_methods": {
+      "M()Z": "isFlag",
+      "J()I": "getValue",
+      "T(Lnet/minecraft/client/renderer/chunk/O;Ljava/util/Set;Ljava/util/Set;)V": "update"
+    }
+  },
+  "net/UD": {
+    "mapped": "client/util/ShaderMacro",
+    "generic_fields": {
+      "g:Ljava/lang/String;": "text",
+      "M:Ljava/lang/String;": "text_2",
+      "a:Ljava/lang/String;": "text_3"
+    },
+    "generic_methods": {
+      "A()Ljava/lang/String;": "getString"
+    }
+  },
+  "net/UH": {
+    "mapped": "client/util/TextureAnimation",
+    "generic_fields": {
+      "y:I": "value",
+      "J:I": "value_2"
+    },
+    "generic_methods": {
+      "w()V": "update",
+      "M()V": "update_2",
+      "Z()V": "update_3",
+      "I()I": "getInt",
+      "w()I": "getValue"
+    }
+  },
+  "net/UP": {
+    "mapped": "client/util/TupleKey",
+    "generic_fields": {
+      "m:I": "value",
+      "a:J": "TIME"
+    },
+    "generic_methods": {
+      "P(Ljava/lang/Object;Ljava/lang/Object;)Z": "isObject"
+    }
+  },
+  "net/UQ": {
+    "mapped": "client/util/SparseObjectList",
+    "generic_fields": {
+      "G:I": "value",
+      "t:F": "amount",
+      "d:I": "value_2"
+    },
+    "generic_methods": {
+      "o()V": "update",
+      "B(Ljava/lang/Object;)Z": "isObject",
+      "u()V": "update_2",
+      "X(ILjava/lang/Object;)V": "update",
+      "w(I)Ljava/lang/Object;": "computeObject",
+      "I(I)Ljava/lang/Object;": "computeObject_2",
+      "D()Z": "checkFlag",
+      "n(Ljava/lang/Object;)Z": "isObject_2",
+      "R()I": "getValue_2",
+      "b(ILjava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "y()I": "getInt"
+    }
+  },
+  "net/UW": {
+    "mapped": "client/util/TexturedQuadRenderer",
+    "generic_fields": {
+      "w:I": "value",
+      "X:I": "value_2",
+      "d:F": "amount",
+      "S:F": "amount_2",
+      "U:F": "amount_3",
+      "b:I": "value_3",
+      "E:I": "value_4",
+      "i:I": "value_5",
+      "N:F": "amount_4",
+      "G:F": "amount_5",
+      "k:F": "amount_6",
+      "v:F": "amount_7",
+      "P:F": "amount_8"
+    },
+    "generic_methods": {
+      "D(Lnet/minecraft/client/renderer/sp;F)V": "update",
+      "m(Lnet/minecraft/client/renderer/sp;FFFFIIFFF)V": "render"
+    }
+  },
+  "net/Uc": {
+    "mapped": "client/util/VersionCounter",
+    "generic_fields": {
+      "P:I": "value",
+      "Z:I": "value_2"
+    },
+    "generic_methods": {
+      "Q()V": "update",
+      "X()I": "getInt",
+      "U()I": "getValue_2"
+    }
+  },
+  "net/Ug": {
+    "mapped": "client/util/ReflectionUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "a(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/Object;": "computeObject",
+      "q(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;I)Ljava/lang/Object;": "computeObject",
+      "g(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)Z": "isObject",
+      "u(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/Class;ILjava/lang/Object;)Z": "isObject"
+    }
+  },
+  "net/Ut": {
+    "mapped": "client/util/ReusableListIterator",
+    "generic_fields": {
+      "k:Ljava/util/List;": "list",
+      "C:I": "value",
+      "Q:Z": "flag"
+    },
+    "generic_methods": {
+      "a(Ljava/util/List;)V": "processList"
+    }
+  },
+  "net/Uy": {
+    "mapped": "client/util/ReflectorFieldLocator",
+    "generic_fields": {
+      "L:Ljava/lang/reflect/Field;": "field"
+    },
+    "generic_methods": {}
+  },
+  "net/V1": {
+    "mapped": "client/misc/ShaderFloatValue",
+    "generic_fields": {
+      "X:F": "amount"
+    },
+    "generic_methods": {}
+  },
+  "net/V5": {
+    "mapped": "client/util/EntityStatePredicate",
+    "generic_fields": {
+      "o:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "j()Z": "checkFlag"
+    }
+  },
+  "net/V6": {
+    "mapped": "client/util/ResettableIterator",
+    "generic_fields": {},
+    "generic_methods": {
+      "a(Ljava/util/List;)V": "processList"
+    }
+  },
+  "net/VA": {
+    "mapped": "client/util/ShaderOptionBoolean",
+    "generic_fields": {},
+    "generic_methods": {
+      "L()Z": "checkFlag",
+      "k(Ljava/lang/String;)Z": "isString_2",
+      "M()Ljava/lang/String;": "getString_3"
+    }
+  },
+  "net/VB": {
+    "mapped": "client/util/TextureFormat",
+    "generic_fields": {
+      "v:I": "value"
+    },
+    "generic_methods": {
+      "B()I": "getValue"
+    }
+  },
+  "net/VE": {
+    "mapped": "client/util/ReflectionCleanupManager",
+    "generic_fields": {
+      "A:Ljava/util/List;": "list",
+      "H:Z": "flag"
+    },
+    "generic_methods": {
+      "K()V": "update"
+    }
+  },
+  "net/VF": {
+    "mapped": "client/util/ReflectorLongMethod",
+    "generic_fields": {
+      "W:Z": "flag",
+      "G:Ljava/lang/Object;": "obj",
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "S()J": "getLong"
+    }
+  },
+  "net/VK": {
+    "mapped": "client/util/ReflectorMethod",
+    "generic_fields": {
+      "O:Ljava/lang/String;": "text",
+      "s:Z": "flag"
+    },
+    "generic_methods": {
+      "o()V": "update",
+      "d([Ljava/lang/Object;)Ljava/lang/String;": "computeString",
+      "Q(Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "X()V": "update_2",
+      "M([Ljava/lang/Object;)F": "computeFloat",
+      "s([Ljava/lang/Object;)V": "update",
+      "o(Ljava/lang/Object;)F": "computeFloat",
+      "z([Ljava/lang/Object;)D": "computeDouble",
+      "f(Ljava/lang/Object;)Ljava/lang/String;": "computeString",
+      "Q()Z": "checkFlag",
+      "y([Ljava/lang/Object;)I": "computeInt",
+      "V(Ljava/lang/Object;)D": "computeDouble",
+      "s(Ljava/lang/Object;)Z": "isObject",
+      "G([Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "P(Ljava/lang/Object;)I": "computeInt"
+    }
+  },
+  "net/VM": {
+    "mapped": "client/misc/CustomEntityModelManager",
+    "generic_fields": {
+      "Y:Ljava/lang/String;": "TYPE",
+      "e:Ljava/lang/String;": "ID",
+      "k:Ljava/lang/String;": "TYPE_2"
+    },
+    "generic_methods": {
+      "X(Lcom/google/gson/JsonObject;Ljava/util/Map;)V": "update",
+      "h(Lcom/google/gson/JsonObject;Ljava/util/Map;Ljava/lang/String;)V": "update",
+      "x(Lcom/google/gson/JsonObject;Lcom/google/gson/JsonObject;)V": "update",
+      "h(Lcom/google/gson/JsonObject;Ljava/util/Map;)V": "update_2",
+      "W(Ljava/lang/Object;Ljava/lang/String;)V": "update"
+    }
+  },
+  "net/VP": {
+    "mapped": "client/util/ModelLoader",
+    "generic_fields": {
+      "N:F": "AMOUNT"
+    },
+    "generic_methods": {
+      "u(Ljava/util/List;Lnet/minecraft/client/renderer/texture/L;Lnet/minecraft/client/renderer/texture/L;)V": "update",
+      "y(F)F": "computeFloat"
+    }
+  },
+  "net/VQ": {
+    "mapped": "client/util/BlockRegionIterator",
+    "generic_fields": {
+      "I:I": "value",
+      "g:I": "value_2",
+      "L:I": "value_3",
+      "c:I": "value_4",
+      "r:I": "VALUE",
+      "J:I": "VALUE_2",
+      "X:I": "VALUE_3",
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "net/VR": {
+    "mapped": "client/util/BlockGridCache",
+    "generic_fields": {
+      "c:I": "value",
+      "x:I": "value_2",
+      "b:I": "value_3",
+      "V:I": "value_4",
+      "F:I": "value_5",
+      "U:I": "value_6",
+      "C:I": "value_7"
+    },
+    "generic_methods": {
+      "E()V": "update",
+      "h(III)V": "update",
+      "Y(III)I": "computeInt",
+      "h(I)V": "update"
+    }
+  },
+  "net/VU": {
+    "mapped": "client/util/ReflectorFieldType",
+    "generic_fields": {
+      "Q:I": "value"
+    },
+    "generic_methods": {}
+  },
+  "net/V_": {
+    "mapped": "client/util/BlockSearchComparator",
+    "generic_fields": {
+      "E:I": "value",
+      "c:I": "value_2",
+      "m:D": "val",
+      "p:D": "val_2"
+    },
+    "generic_methods": {
+      "K(Lnet/minecraft/world/K;Lnet/minecraft/world/K;)I": "computeInt",
+      "M(Lnet/minecraft/world/K;)I": "computeInt"
+    }
+  },
+  "net/Vn": {
+    "mapped": "client/util/ExpressionTokenType",
+    "generic_fields": {
+      "C:Ljava/lang/String;": "text",
+      "U:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {}
+  },
+  "net/Vo": {
+    "mapped": "client/util/Version",
+    "generic_fields": {
+      "E:I": "value",
+      "T:I": "value_2",
+      "P:I": "value_3",
+      "w:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "s()I": "getInt",
+      "r()I": "getValue_2",
+      "V()I": "getValue",
+      "o()I": "getValue_3"
+    }
+  },
+  "net/Vp": {
+    "mapped": "client/util/CustomEntityModelLoader",
+    "generic_fields": {
+      "u:Z": "flag",
+      "T:Ljava/util/Map;": "map",
+      "x:Ljava/util/Map;": "map_2"
+    },
+    "generic_methods": {
+      "W()V": "update",
+      "k()Ljava/util/Map;": "getMap",
+      "N()Ljava/util/Map;": "getMap_2",
+      "S(Ljava/lang/Object;Ljava/lang/String;)V": "update",
+      "t()Z": "isFlag"
+    }
+  },
+  "net/Vr": {
+    "mapped": "client/util/ArrayUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "h([ZLjava/lang/String;)Ljava/lang/String;": "computeString",
+      "r([F)Ljava/lang/String;": "computeString",
+      "y([FLjava/lang/String;)Ljava/lang/String;": "computeString",
+      "i([FLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "m([I)Ljava/lang/String;": "computeString",
+      "n([ILjava/lang/String;)Ljava/lang/String;": "computeString",
+      "J([ILjava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "D([Ljava/lang/Object;)Ljava/lang/String;": "computeString",
+      "u([Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "L(Ljava/lang/Object;[Ljava/lang/Object;)Z": "isObject",
+      "g(Ljava/lang/Object;Ljava/lang/Object;)Z": "isObject",
+      "h(Ljava/lang/Object;[Ljava/lang/Object;)Z": "isObject_2"
+    }
+  },
+  "net/Vt": {
+    "mapped": "client/util/GlTextureTarget",
+    "generic_fields": {
+      "K:I": "value"
+    },
+    "generic_methods": {
+      "I()I": "getValue"
+    }
+  },
+  "net/Vw": {
+    "mapped": "client/util/NaturalTextures",
+    "generic_fields": {},
+    "generic_methods": {
+      "V()V": "update"
+    }
+  },
+  "net/g": {
+    "mapped": "client/util/MemoryMonitor",
+    "generic_fields": {
+      "I:J": "time",
+      "d:J": "time_2",
+      "X:J": "time_3",
+      "b:J": "time_4",
+      "s:Z": "flag",
+      "t:I": "value",
+      "F:J": "TIME"
+    },
+    "generic_methods": {
+      "O()V": "update",
+      "q()J": "getLong",
+      "m()J": "getLong_2",
+      "F()Z": "isFlag",
+      "K()J": "getLong_3"
+    }
+  },
+  "net/k3": {
+    "mapped": "client/util/RenderVertexData",
+    "generic_fields": {
+      "y:I": "value",
+      "Y:I": "value_2",
+      "m:I": "value_3"
+    },
+    "generic_methods": {}
+  },
+  "net/kB": {
+    "mapped": "client/util/ReflectionFieldResolver",
+    "generic_fields": {
+      "O:Ljava/lang/String;": "text",
+      "a:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {}
+  },
+  "net/kC": {
+    "mapped": "client/util/Cooldown",
+    "generic_fields": {
+      "M:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "o(Ljava/lang/String;I)Z": "isString"
+    }
+  },
+  "net/kH": {
+    "mapped": "client/util/ShaderPackProfile",
+    "generic_fields": {
+      "b:Ljava/lang/String;": "text",
+      "B:I": "value"
+    },
+    "generic_methods": {
+      "e()I": "getValue"
+    }
+  },
+  "net/kY": {
+    "mapped": "client/misc/AllocationBenchmark",
+    "generic_fields": {
+      "x:I": "VALUE"
+    },
+    "generic_methods": {
+      "W([I)V": "update",
+      "h(II)J": "computeLong",
+      "o(II)J": "computeLong_2",
+      "d(II)J": "computeLong_3",
+      "Y(II)J": "computeLong_4",
+      "Y(Ljava/lang/Class;II)J": "computeLong"
+    }
+  },
+  "net/kc": {
+    "mapped": "client/util/BlendState",
+    "generic_fields": {
+      "d:Z": "flag",
+      "U:I": "value",
+      "P:I": "value_2",
+      "F:I": "value_3",
+      "Y:I": "value_4"
+    },
+    "generic_methods": {
+      "W()I": "getValue_4",
+      "p(IIII)V": "update",
+      "V()Z": "checkFlag",
+      "f()Z": "isFlag",
+      "u()I": "getValue",
+      "w(Z)V": "setFlag",
+      "S(ZIIII)V": "update",
+      "T(II)V": "update",
+      "t()V": "update",
+      "H()I": "getValue_3",
+      "M()I": "getValue_2",
+      "X()V": "update_2"
+    }
+  },
+  "net/kg": {
+    "mapped": "client/util/ResourceProvider",
+    "generic_fields": {},
+    "generic_methods": {
+      "U()Ljava/lang/Object;": "getObject"
+    }
+  },
+  "net/kk": {
+    "mapped": "client/misc/CustomEntityModel",
+    "generic_fields": {
+      "I:Ljava/lang/String;": "text",
+      "W:F": "amount"
+    },
+    "generic_methods": {}
+  },
+  "net/kl": {
+    "mapped": "client/util/ShaderProgramType",
+    "generic_fields": {
+      "Y:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "net/ko": {
+    "mapped": "client/util/MathHelper",
+    "generic_fields": {},
+    "generic_methods": {
+      "Y(FFF)F": "computeFloat",
+      "m(II)I": "computeInt"
+    }
+  },
+  "net/kt": {
+    "mapped": "client/util/EntityLightCalculator",
+    "generic_fields": {
+      "x:I": "VALUE",
+      "j:I": "value",
+      "r:I": "value_2",
+      "y:I": "value_3",
+      "F:I": "value_4",
+      "V:I": "value_5"
+    },
+    "generic_methods": {
+      "s(Lnet/minecraft/world/e;Lnet/minecraft/entity/t;I)I": "computeInt",
+      "z()Z": "checkFlag",
+      "N()V": "update"
+    }
+  },
+  "net/kx": {
+    "mapped": "client/util/ShaderPackParserHelper",
+    "generic_fields": {},
+    "generic_methods": {
+      "k(Ljava/lang/String;Ljava/lang/String;II)I": "computeInt",
+      "K(Ljava/lang/String;)I": "computeInt",
+      "e(Ljava/lang/String;)I": "computeInt_2",
+      "t(Ljava/lang/String;)I": "computeInt_3",
+      "A(Ljava/lang/String;)I": "computeInt_4",
+      "Z(Ljava/lang/String;)Z": "isString",
+      "f(Ljava/lang/String;)Z": "isString_2",
+      "v(Ljava/lang/String;)Z": "isString_3",
+      "C(Ljava/lang/String;)Z": "isString_4"
+    }
+  },
+  "net/r": {
+    "mapped": "client/util/TimeProvider",
+    "generic_fields": {},
+    "generic_methods": {
+      "S()J": "getLong"
+    }
+  },
+  "net/w": {
+    "mapped": "client/util/ByteGrid3D",
+    "generic_fields": {
+      "l:I": "value",
+      "b:I": "value_2",
+      "o:I": "value_3",
+      "q:I": "value_4",
+      "Y:I": "value_5",
+      "I:I": "value_6",
+      "D:I": "value_7"
+    },
+    "generic_methods": {
+      "a(B)V": "update",
+      "k()V": "update",
+      "X(III)V": "update"
+    }
+  },
+  "net/x": {
+    "mapped": "client/util/SmoothedValueCache",
+    "generic_fields": {
+      "f:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "u(IFFF)F": "computeFloat",
+      "c()I": "getInt",
+      "p()V": "update"
+    }
+  },
+  "net/y": {
+    "mapped": "client/util/StringPathUtils",
+    "generic_fields": {},
+    "generic_methods": {
+      "D(Ljava/lang/String;Ljava/lang/String;CC)Z": "isString",
+      "s(Ljava/lang/String;Ljava/lang/String;C)Z": "isString",
+      "p(Ljava/lang/String;Ljava/lang/String;IC)I": "computeInt",
+      "l(Ljava/lang/String;Ljava/lang/String;C)Z": "isString_2",
+      "C(Ljava/lang/String;Ljava/lang/String;C)Z": "isString_3",
+      "I(Ljava/lang/String;[Ljava/lang/String;C)Z": "isString",
+      "U(Ljava/lang/String;Ljava/lang/String;C)Z": "isString_4",
+      "x(Ljava/lang/String;Ljava/lang/String;)Z": "isString",
+      "G(Ljava/lang/String;)Z": "isString",
+      "J(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "A(Ljava/lang/String;I)I": "computeInt",
+      "o(Ljava/lang/String;)Z": "isString_2",
+      "S(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "b(Ljava/lang/String;IC)Ljava/lang/String;": "computeString",
+      "Z(Ljava/lang/String;IC)Ljava/lang/String;": "computeString_2",
+      "O(Ljava/lang/Object;Ljava/lang/Object;)Z": "isObject",
+      "S(Ljava/lang/String;[Ljava/lang/String;)Z": "isString",
+      "N(Ljava/lang/String;[Ljava/lang/String;)Z": "isString_2",
+      "F(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "G(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_3",
+      "Q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "B(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "O([Ljava/lang/String;Ljava/lang/String;)I": "computeInt",
+      "k([Ljava/lang/String;Ljava/lang/String;)I": "computeInt_2",
+      "X(Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "j(Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "f(Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "C(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_3",
+      "u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_4",
+      "n(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_4",
+      "E(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_5",
+      "r(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_6",
+      "U(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_7",
+      "h(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString_8"
+    }
+  },
+  "net/z": {
+    "mapped": "client/misc/NoOpErrorHandler",
+    "generic_fields": {},
+    "generic_methods": {
+      "o(Ljava/lang/String;[BLjava/lang/Throwable;)V": "update"
+    }
+  },
+  "net/zzzzGkCustomizer": {
+    "mapped": "client/util/BlockModelCustomizer",
+    "generic_fields": {
+      "y:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "O(Ljava/util/List;Lnet/minecraft/world/w;Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/util/QW;Lnet/minecraft/util/Qq;JLnet/U7;)Ljava/util/List;": "computeList"
+    }
+  },
+  "p": {
+    "mapped": "client/util/GsonHelpers",
+    "generic_fields": {},
+    "generic_methods": {
+      "I(Lcom/google/gson/JsonObject;Ljava/lang/String;Lcom/google/gson/JsonElement;)V": "update",
+      "C(Lcom/google/gson/JsonObject;Ljava/lang/String;C)V": "update",
+      "m(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/Number;)V": "update",
+      "f(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)V": "update",
+      "o(Lcom/google/gson/JsonObject;Ljava/lang/String;Z)V": "update",
+      "v(Lcom/google/gson/JsonObject;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "s(Lcom/google/gson/JsonArray;I)Ljava/lang/String;": "computeString"
+    }
+  },
+  "q": {
+    "mapped": "client/util/ThreadPool",
+    "generic_fields": {},
+    "generic_methods": {
+      "C(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)V": "update",
+      "m()I": "getInt"
+    }
+  },
+  "q1": {
+    "mapped": "exhibition/util/security/InstrumentationCheck",
+    "generic_fields": {},
+    "generic_methods": {
+      "k()Ljava/lang/Object;": "getObject"
+    }
+  },
+  "q7": {
+    "mapped": "client/util/Stopwatch",
+    "generic_fields": {
+      "K:J": "time",
+      "a:J": "TIME"
+    },
+    "generic_methods": {
+      "f()D": "getDouble",
+      "x()V": "update",
+      "s()D": "getDouble_2",
+      "y()J": "getLong"
+    }
+  },
+  "q9": {
+    "mapped": "client/util/render/BlurShader",
+    "generic_fields": {
+      "Z:Ljava/lang/String;": "text",
+      "M:Ljava/lang/String;": "text_2",
+      "u:Ljava/lang/String;": "text_3",
+      "H:Ljava/lang/String;": "text_4",
+      "N:Ljava/lang/String;": "text_5",
+      "y:Ljava/lang/String;": "text_6",
+      "T:I": "value"
+    },
+    "generic_methods": {
+      "y()I": "getInt",
+      "S(ILjava/lang/String;)I": "computeInt",
+      "h(I)I": "computeInt"
+    }
+  },
+  "ql": {
+    "mapped": "client/util/ModeSetting",
+    "generic_fields": {
+      "T:Ljava/lang/String;": "text",
+      "y:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {
+      "c(Ljava/lang/String;)V": "processString"
+    }
+  },
+  "qv": {
+    "mapped": "client/util/FontLoader",
+    "generic_fields": {
+      "s:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "w(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "U()V": "update"
+    }
+  },
+  "r": {
+    "mapped": "exhibition/util/security/BruhClass",
+    "generic_fields": {},
+    "generic_methods": {
+      "y()Ljava/lang/String;": "getString",
+      "Q()Ljava/lang/String;": "getString_2",
+      "b()Ljava/lang/String;": "getString_3",
+      "M()Ljava/lang/String;": "getString_4",
+      "P()Ljava/lang/String;": "getString_5",
+      "H()Ljava/lang/String;": "getString_6",
+      "u()Ljava/lang/String;": "getString_7"
+    }
+  },
+  "r0": {
+    "mapped": "client/util/FontGlyphPage",
+    "generic_fields": {
+      "y:I": "value",
+      "x:I": "value_2",
+      "K:I": "value_3",
+      "a:J": "TIME"
+    },
+    "generic_methods": {}
+  },
+  "r5": {
+    "mapped": "client/util/RenderUtils",
+    "generic_fields": {},
+    "generic_methods": {
+      "s(IF)I": "computeInt",
+      "C(FFFFI)V": "update",
+      "Q(DDDDFII)V": "render",
+      "z(I)V": "render",
+      "X(DDDD)V": "render"
+    }
+  },
+  "rA": {
+    "mapped": "client/util/StencilLayerUtil",
+    "generic_fields": {
+      "W:I": "value",
+      "h:Z": "flag"
+    },
+    "generic_methods": {
+      "W()V": "render",
+      "y(DDD)V": "render",
+      "L(L_6;)V": "render",
+      "q()V": "update",
+      "I()V": "render_2",
+      "z(Z)V": "setFlag",
+      "N()I": "getInt",
+      "o()V": "update_2",
+      "d()V": "update_3",
+      "N(DDDD)V": "render",
+      "S()V": "render_3",
+      "B()I": "getInt_2",
+      "c()I": "getValue",
+      "O(Z)V": "update",
+      "V()V": "update_4"
+    }
+  },
+  "rF": {
+    "mapped": "exhibition/util/security/Connection",
+    "generic_fields": {
+      "m:Ljava/lang/String;": "text",
+      "i:Ljava/lang/String;": "text_2",
+      "X:Ljava/lang/String;": "text_3",
+      "u:Ljava/util/Map;": "map",
+      "W:Ljava/util/Map;": "map_2"
+    },
+    "generic_methods": {
+      "H()Ljava/util/Map;": "getMap_2",
+      "a()Ljava/lang/String;": "getString",
+      "V()Ljava/util/Map;": "getMap"
+    }
+  },
+  "rH": {
+    "mapped": "client/util/IFontRenderer",
+    "generic_fields": {},
+    "generic_methods": {
+      "O(Ljava/lang/String;I)Ljava/lang/String;": "computeString",
+      "I(Ljava/lang/String;FFIZ)I": "computeInt",
+      "t(Ljava/lang/String;)F": "computeFloat",
+      "r(Ljava/lang/String;IZ)Ljava/lang/String;": "computeString",
+      "l(Ljava/lang/String;FFLjava/awt/Color;)V": "update",
+      "z(Ljava/lang/String;FFI)I": "computeInt",
+      "N(Ljava/lang/String;FFLjava/awt/Color;)V": "update_2",
+      "F()I": "getInt",
+      "H(Ljava/lang/String;FFI)I": "computeInt_2",
+      "J(Ljava/lang/String;FFI)V": "update",
+      "J(Ljava/lang/String;FFI)I": "computeInt_3",
+      "J(Ljava/lang/String;FFLjava/awt/Color;)V": "update_3",
+      "r(F)F": "computeFloat"
+    }
+  },
+  "rN": {
+    "mapped": "client/util/GlStateCache",
+    "generic_fields": {
+      "E:Ljava/util/Map;": "map"
+    },
+    "generic_methods": {
+      "F(I)V": "render",
+      "c()V": "update",
+      "k(IZ)V": "render"
+    }
+  },
+  "rO": {
+    "mapped": "client/misc/MagicConstant",
+    "generic_fields": {
+      "M:D": "VAL"
+    },
+    "generic_methods": {}
+  },
+  "rZ": {
+    "mapped": "client/util/StringPredicate",
+    "generic_fields": {},
+    "generic_methods": {
+      "P(Ljava/lang/String;)Z": "isString"
+    }
+  },
+  "r_": {
+    "mapped": "client/util/security/hwid/NetworkAdapterInfo",
+    "generic_fields": {
+      "q:Z": "flag",
+      "a:Ljava/lang/String;": "text",
+      "z:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {
+      "y()Z": "isFlag"
+    }
+  },
+  "ra": {
+    "mapped": "exhibition/management/IrcManager",
+    "generic_fields": {
+      "d:I": "VALUE",
+      "N:J": "TIME",
+      "I:J": "TIME_2",
+      "U:J": "TIME_3",
+      "K:J": "TIME_4",
+      "g:J": "TIME_5",
+      "X:Ljava/lang/String;": "text",
+      "L:Ljava/lang/String;": "text_2",
+      "k:Z": "flag",
+      "u:Z": "flag_2",
+      "i:J": "time",
+      "m:J": "time_2"
+    },
+    "generic_methods": {
+      "b(Ljava/lang/String;)V": "processString",
+      "p()V": "update",
+      "u()Ljava/lang/String;": "getString",
+      "k()Ljava/lang/String;": "getString_2",
+      "K()V": "update_2",
+      "s()V": "update_3",
+      "G()I": "getInt",
+      "D(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V": "update",
+      "Q()Z": "checkFlag",
+      "k(Ljava/lang/String;Ljava/lang/String;)V": "update",
+      "i()V": "update_4",
+      "o(Ljava/lang/String;)Z": "isString",
+      "v()V": "update_5",
+      "m(Z)V": "update",
+      "G()Ljava/lang/String;": "getString_3",
+      "I()Ljava/lang/String;": "getString_4",
+      "E(Ljava/lang/String;Ljava/lang/String;)V": "update_2",
+      "e()V": "update_6",
+      "E(Ljava/lang/String;)V": "processString_2",
+      "G(Ljava/lang/String;Z)V": "update",
+      "E()V": "update_7",
+      "w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "w(Ljava/lang/String;Lnet/minecraft/util/v;)V": "update",
+      "h()V": "update_8"
+    }
+  },
+  "rj": {
+    "mapped": "exhibition/util/security/hwid/HardwareIdentification",
+    "generic_fields": {
+      "N:Ljava/lang/String;": "text",
+      "d:J": "TIME"
+    },
+    "generic_methods": {
+      "D()Ljava/lang/String;": "getString",
+      "S()Ljava/lang/String;": "getString_2"
+    }
+  },
+  "rl": {
+    "mapped": "exhibition/util/security/Crypto",
+    "generic_fields": {},
+    "generic_methods": {
+      "z(Ljava/security/Key;Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "R(Ljava/security/Key;Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+      "K(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+      "o(Ljava/lang/String;)Ljava/lang/String;": "computeString_2"
+    }
+  },
+  "rm": {
+    "mapped": "client/util/PlayerSnapshot",
+    "generic_fields": {
+      "N:D": "val",
+      "L:D": "val_2",
+      "S:D": "val_3",
+      "y:F": "amount",
+      "O:J": "time",
+      "T:D": "val_4",
+      "G:D": "val_5",
+      "p:J": "time_2",
+      "k:Z": "flag"
+    },
+    "generic_methods": {}
+  },
+  "rn": {
+    "mapped": "client/util/SmoothTransition",
+    "generic_fields": {
+      "N:F": "amount",
+      "V:J": "time",
+      "j:Z": "flag",
+      "M:F": "amount_2",
+      "v:F": "amount_3",
+      "E:F": "amount_4",
+      "x:J": "time_2"
+    },
+    "generic_methods": {
+      "b(FI)V": "update",
+      "d()F": "getFloat",
+      "R()F": "getFloat_2",
+      "E(FF)V": "update",
+      "H(F)V": "update"
+    }
+  },
+  "ro": {
+    "mapped": "exhibition/util/security/LegacyHardwareID",
+    "generic_fields": {
+      "I:Ljava/lang/String;": "text",
+      "U:Ljava/lang/String;": "text_2",
+      "x:Ljava/lang/String;": "text_3",
+      "q:Ljava/lang/String;": "text_4",
+      "n:Ljava/lang/String;": "text_5",
+      "l:Ljava/lang/String;": "text_6",
+      "P:Ljava/lang/String;": "text_7",
+      "i:Ljava/lang/String;": "text_8",
+      "R:Ljava/lang/String;": "text_9"
+    },
+    "generic_methods": {}
+  },
+  "rq": {
+    "mapped": "client/util/FileCategory",
+    "generic_fields": {
+      "M:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "rs": {
+    "mapped": "client/util/ProtocolVersionUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "O()Z": "checkFlag",
+      "X()Z": "checkFlag_2",
+      "w()Z": "checkFlag_3",
+      "l()Z": "checkFlag_4",
+      "U()Z": "checkFlag_5",
+      "n()Z": "checkFlag_6",
+      "B()Z": "checkFlag_7",
+      "S()Z": "checkFlag_8",
+      "C()Z": "checkFlag_9",
+      "Z()Z": "checkFlag_10",
+      "F()Z": "checkFlag_11",
+      "M()Z": "checkFlag_12",
+      "P()Z": "checkFlag_13",
+      "G()Z": "checkFlag_14",
+      "K()Z": "checkFlag_15",
+      "Y()Z": "checkFlag_16",
+      "E()Z": "checkFlag_17",
+      "b()Z": "checkFlag_18",
+      "T()Z": "checkFlag_19",
+      "e()Z": "checkFlag_20",
+      "J()Z": "checkFlag_21",
+      "z()Z": "checkFlag_22",
+      "d()Z": "checkFlag_23",
+      "y()Z": "checkFlag_24",
+      "t()Z": "checkFlag_25",
+      "x()Z": "checkFlag_26",
+      "c()Z": "checkFlag_27",
+      "u()Z": "checkFlag_28",
+      "H()Z": "checkFlag_29",
+      "k()Z": "checkFlag_30",
+      "N()Z": "checkFlag_31",
+      "W()Z": "checkFlag_32",
+      "q()Z": "checkFlag_33",
+      "v()Z": "checkFlag_34",
+      "f()Z": "checkFlag_35"
+    }
+  },
+  "rt": {
+    "mapped": "client/util/SmoothVec2",
+    "generic_fields": {
+      "E:F": "amount",
+      "Q:F": "amount_2",
+      "m:F": "amount_3",
+      "B:F": "amount_4",
+      "P:J": "time"
+    },
+    "generic_methods": {
+      "l(FFI)V": "update"
+    }
+  },
+  "rv": {
+    "mapped": "client/util/HttpConnectionReader",
+    "generic_fields": {},
+    "generic_methods": {
+      "v(Ljava/io/InputStreamReader;)Ljava/lang/String;": "computeString",
+      "v(Ljava/net/HttpURLConnection;)Ljava/lang/String;": "computeString"
+    }
+  },
+  "t0": {
+    "mapped": "exhibition/util/IPUtil",
+    "generic_fields": {
+      "y:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "V()Ljava/lang/String;": "getString",
+      "f()V": "update",
+      "o()V": "update_2"
+    }
+  },
+  "t2": {
+    "mapped": "client/misc/StringPair",
+    "generic_fields": {
+      "V:Ljava/lang/String;": "text",
+      "X:Ljava/lang/String;": "text_2"
+    },
+    "generic_methods": {}
+  },
+  "t5": {
+    "mapped": "exhibition/management/command/impl/Swap",
+    "generic_fields": {},
+    "generic_methods": {
+      "s(II)V": "update",
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tB": {
+    "mapped": "exhibition/management/command/impl/Bind",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tC": {
+    "mapped": "exhibition/management/command/impl/VClip",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tD": {
+    "mapped": "exhibition/management/command/impl/Target",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tE": {
+    "mapped": "client/util/ScreenTextureRenderer",
+    "generic_fields": {},
+    "generic_methods": {
+      "Z()V": "render",
+      "G(I)V": "update",
+      "Q(F)V": "update",
+      "u()V": "update",
+      "f()V": "update_2"
+    }
+  },
+  "tI": {
+    "mapped": "exhibition/management/command/impl/Insult",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tJ": {
+    "mapped": "exhibition/management/command/impl/NotificationTest",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tK": {
+    "mapped": "client/misc/DelayedResetTaskA",
+    "generic_fields": {
+      "a:J": "TIME",
+      "b:J": "TIME_2"
+    },
+    "generic_methods": {}
+  },
+  "tR": {
+    "mapped": "exhibition/util/security/AESCipher",
+    "generic_fields": {
+      "l:I": "VALUE",
+      "R:Ljava/lang/String;": "text",
+      "V:Ljava/lang/String;": "text_2",
+      "d:Ljava/lang/String;": "text_3"
+    },
+    "generic_methods": {
+      "y()Z": "checkFlag",
+      "s(Ljava/lang/String;)Z": "isString",
+      "M([B)Ljava/lang/String;": "computeString"
+    }
+  },
+  "tT": {
+    "mapped": "exhibition/management/command/impl/Toggle",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tU": {
+    "mapped": "exhibition/management/command/impl/Damage",
+    "generic_fields": {
+      "c:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update",
+      "W()V": "update"
+    }
+  },
+  "tW": {
+    "mapped": "exhibition/management/command/impl/Settings",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tY": {
+    "mapped": "exhibition/management/command/impl/Nicks",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "t_": {
+    "mapped": "exhibition/management/command/impl/Help",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tc": {
+    "mapped": "exhibition/management/command/impl/Clear",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tf": {
+    "mapped": "exhibition/management/command/impl/Config",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tg": {
+    "mapped": "exhibition/management/command/impl/Friend",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tk": {
+    "mapped": "exhibition/management/command/impl/FixEvents",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tm": {
+    "mapped": "client/misc/InventoryItemScores",
+    "generic_fields": {
+      "X:I": "value",
+      "v:D": "val",
+      "Y:I": "value_2",
+      "s:F": "amount",
+      "O:I": "value_3",
+      "K:F": "amount_2",
+      "o:I": "value_4",
+      "N:F": "amount_3"
+    },
+    "generic_methods": {}
+  },
+  "tn": {
+    "mapped": "client/misc/OperationResult",
+    "generic_fields": {
+      "N:Ljava/util/List;": "list",
+      "p:Z": "flag"
+    },
+    "generic_methods": {
+      "Y()Ljava/lang/Object;": "getObject",
+      "Z()Z": "isFlag"
+    }
+  },
+  "to": {
+    "mapped": "exhibition/management/command/impl/Teleport",
+    "generic_fields": {
+      "o:Z": "flag",
+      "u:Z": "flag_2",
+      "B:Z": "flag_3",
+      "h:D": "val",
+      "D:D": "val_2",
+      "Y:D": "val_3",
+      "R:I": "value",
+      "m:I": "value_2"
+    },
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "ts": {
+    "mapped": "exhibition/management/command/impl/HelpIAmmUsingABlatantClientAndNeedToPanic",
+    "generic_fields": {
+      "c:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tt": {
+    "mapped": "exhibition/management/command/impl/Macro",
+    "generic_fields": {},
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "tw": {
+    "mapped": "exhibition/management/command/impl/Hide",
+    "generic_fields": {
+      "N:Z": "flag",
+      "D:Z": "flag_2",
+      "g:Z": "flag_3",
+      "E:Z": "flag_4",
+      "C:Z": "flag_5",
+      "I:Z": "flag_6"
+    },
+    "generic_methods": {
+      "O([Ljava/lang/String;)V": "update"
+    }
+  },
+  "ty": {
+    "mapped": "exhibition/util/security/HWIDCheck",
+    "generic_fields": {
+      "S:Ljava/lang/Object;": "obj"
+    },
+    "generic_methods": {
+      "Y([Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+      "I()Ljava/lang/String;": "getString",
+      "U()Ljava/lang/String;": "getString_2",
+      "l()Ljava/lang/String;": "getString_3",
+      "g()Ljava/lang/String;": "getString_4",
+      "L()Ljava/lang/String;": "getString_5",
+      "B()Ljava/lang/String;": "getString_6",
+      "d()Ljava/lang/String;": "getString_7",
+      "H()Ljava/lang/String;": "getString_8"
+    }
+  },
+  "u": {
+    "mapped": "client/util/SessionData",
+    "generic_fields": {
+      "k:Ljava/lang/String;": "text",
+      "s:Ljava/lang/String;": "text_2",
+      "Q:Ljava/lang/String;": "text_3",
+      "d:Ljava/lang/String;": "text_4"
+    },
+    "generic_methods": {}
+  },
+  "x": {
+    "mapped": "client/util/HttpMethod",
+    "generic_fields": {
+      "c:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "y": {
+    "mapped": "client/util/MouseSmoothing",
+    "generic_fields": {
+      "i:I": "value",
+      "S:F": "amount"
+    },
+    "generic_methods": {
+      "Y(DDI)V": "update"
+    }
+  },
+  "y0": {
+    "mapped": "client/util/PoolThreadFactory",
+    "generic_fields": {
+      "a:Ljava/lang/String;": "text"
+    },
+    "generic_methods": {}
+  },
+  "y3": {
+    "mapped": "exhibition/util/security/mtls/CFKeyManagerFactory",
+    "generic_fields": {},
+    "generic_methods": {
+      "k()Ljava/lang/Object;": "getObject"
+    }
+  },
+  "y6": {
+    "mapped": "client/misc/ViaLoadingBaseBuilder",
+    "generic_fields": {},
+    "generic_methods": {
+      "R()V": "update"
+    }
+  },
+  "y7": {
+    "mapped": "client/util/GlowEffect",
+    "generic_fields": {
+      "U:I": "value",
+      "o:Ljava/util/List;": "list"
+    },
+    "generic_methods": {
+      "D(I)V": "render",
+      "c(III)V": "render",
+      "C(Lnet/minecraft/client/shader/w;ILyH;F)V": "update"
+    }
+  },
+  "y8": {
+    "mapped": "client/util/ThemeColors",
+    "generic_fields": {
+      "X:I": "VALUE",
+      "M:I": "VALUE_2",
+      "d:J": "TIME"
+    },
+    "generic_methods": {
+      "P(IID)I": "computeInt",
+      "E(IZ)I": "computeInt",
+      "r(I)I": "computeInt",
+      "e(Ljava/lang/String;FIIZ)I": "computeInt",
+      "N(Ljava/lang/String;FIIZI)I": "computeInt"
+    }
+  },
+  "yD": {
+    "mapped": "client/util/VelocitySampleBuffer",
+    "generic_fields": {
+      "B:I": "value"
+    },
+    "generic_methods": {
+      "G(DDI)V": "update"
+    }
+  },
+  "yE": {
+    "mapped": "client/misc/TimedEntry",
+    "generic_fields": {
+      "c:J": "time"
+    },
+    "generic_methods": {}
+  },
+  "yG": {
+    "mapped": "client/util/ColorUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "o(Ljava/awt/Color;I)I": "computeInt",
+      "y(I)I": "computeInt",
+      "J(II)I": "computeInt",
+      "Z(III)I": "computeInt",
+      "Q(IIII)I": "computeInt",
+      "S(II)I": "computeInt_2"
+    }
+  },
+  "yH": {
+    "mapped": "client/util/ShaderProgram",
+    "generic_fields": {
+      "j:Ljava/lang/String;": "text",
+      "N:I": "value",
+      "R:Ljava/lang/Object;": "obj",
+      "a:J": "TIME"
+    },
+    "generic_methods": {
+      "C()V": "update",
+      "f(Ljava/lang/String;[F)V": "update",
+      "f(Ljava/lang/String;)I": "computeInt",
+      "a(Ljava/lang/String;[I)V": "update",
+      "g()V": "update_2",
+      "T()I": "getInt"
+    }
+  },
+  "yI": {
+    "mapped": "client/util/Render2DUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "C()V": "render",
+      "h()V": "render_2",
+      "J(I)V": "render",
+      "f(FFFFI)V": "render",
+      "t(FFFFFIFI)V": "render"
+    }
+  },
+  "yO": {
+    "mapped": "client/util/Setting",
+    "generic_fields": {
+      "T:Ljava/lang/String;": "text",
+      "b:Ljava/lang/String;": "text_2",
+      "w:Ljava/lang/reflect/Type;": "type",
+      "Z:D": "val",
+      "l:D": "val_2",
+      "r:D": "val_3",
+      "a:Ljava/lang/Object;": "obj"
+    },
+    "generic_methods": {
+      "W()Ljava/lang/Object;": "getObj",
+      "a(Ljava/lang/Object;)V": "setObj",
+      "k()Ljava/lang/String;": "getString"
+    }
+  },
+  "yU": {
+    "mapped": "client/util/ShapeUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "A(DDDDI)V": "render",
+      "i(DDDDDII)V": "update",
+      "J(DDDD[I)V": "render",
+      "i(DDDD[ID)V": "update",
+      "j(DDDD[I[ID)V": "update",
+      "o(IIF)I": "computeInt",
+      "l(IF)I": "computeInt"
+    }
+  },
+  "yY": {
+    "mapped": "client/util/EntityPositionSnapshot",
+    "generic_fields": {
+      "W:D": "val",
+      "M:D": "val_2",
+      "F:D": "val_3",
+      "K:F": "amount",
+      "u:F": "amount_2"
+    },
+    "generic_methods": {}
+  },
+  "y_": {
+    "mapped": "client/util/ItemUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "e(IIZ)V": "update",
+      "x(IZ)V": "update",
+      "z(I)V": "update",
+      "Q()Z": "checkFlag",
+      "K()Z": "checkFlag_2",
+      "j()Z": "checkFlag_3",
+      "t()Z": "checkFlag_4",
+      "U(IZ)I": "computeInt",
+      "Q(IZ)I": "computeInt_2",
+      "P(IZ)I": "computeInt_3",
+      "f(IZ)I": "computeInt_4",
+      "M(ILnet/minecraft/block/x;)I": "computeInt",
+      "y(IZ)I": "computeInt_5",
+      "I(I)I": "computeInt",
+      "G()Z": "checkFlag_5",
+      "M()Z": "checkFlag_6",
+      "d()Z": "checkFlag_7",
+      "D()Z": "checkFlag_8",
+      "h()Z": "checkFlag_9"
+    }
+  },
+  "yd": {
+    "mapped": "client/misc/PathContext",
+    "generic_fields": {
+      "w:Ljava/util/Set;": "set"
+    },
+    "generic_methods": {
+      "I()Ljava/util/Set;": "getSet",
+      "q(I)V": "update"
+    }
+  },
+  "ye": {
+    "mapped": "client/util/MoveHelperUtil",
+    "generic_fields": {},
+    "generic_methods": {
+      "g()F": "getFloat",
+      "b(D)V": "update",
+      "Y(DF)V": "update",
+      "W()Z": "checkFlag",
+      "r()D": "getDouble",
+      "x()D": "getDouble_2",
+      "M(Lnet/minecraft/entity/player/s;FF)V": "update",
+      "R()D": "getDouble_3",
+      "E(DD)D": "computeDouble",
+      "O(FDD)D": "computeDouble",
+      "S()D": "getDouble_4",
+      "o()D": "getDouble_5",
+      "B(LHn;F)V": "update",
+      "f()I": "getInt",
+      "J()I": "getInt_2"
+    }
+  },
+  "yo": {
+    "mapped": "client/util/CollisionUtil",
+    "generic_fields": {
+      "H:D": "VAL"
+    },
+    "generic_methods": {
+      "S(Lnet/minecraft/util/T;DLnet/minecraft/util/T;DDDDDD)D": "computeDouble",
+      "K(DDDDDDDDDDDD)D": "computeDouble"
+    }
+  },
+  "yp": {
+    "mapped": "client/util/RenderCallback",
+    "generic_fields": {},
+    "generic_methods": {
+      "Z()V": "update"
+    }
+  },
+  "yq": {
+    "mapped": "exhibition/Client",
+    "generic_fields": {
+      "Y:Z": "flag",
+      "d:Ljava/lang/String;": "text",
+      "WD:Ljava/lang/String;": "text_2",
+      "s:Ljava/lang/String;": "text_3",
+      "Wf:J": "time",
+      "u:I": "value",
+      "n:Z": "flag_2",
+      "W5:J": "time_2",
+      "g:J": "time_3",
+      "Ws:Z": "flag_3",
+      "W8:Ljava/lang/String;": "text_4",
+      "k:Ljava/lang/String;": "text_5",
+      "WM:I": "value_2",
+      "WX:Z": "flag_4",
+      "C:Z": "flag_5",
+      "H:Z": "flag_6",
+      "S:Ljava/lang/String;": "text_6",
+      "Wc:Z": "flag_7",
+      "WK:Z": "flag_8",
+      "J:Z": "flag_9",
+      "Wg:Z": "flag_10",
+      "T:Z": "flag_11",
+      "m:D": "val",
+      "Wv:J": "time_4",
+      "WH:Z": "flag_12",
+      "Wa:I": "value_3"
+    },
+    "generic_methods": {
+      "Q()Z": "checkFlag",
+      "K()Z": "checkFlag_2",
+      "w()Z": "checkFlag_3",
+      "z()V": "update",
+      "X()V": "update_2",
+      "N()Z": "checkFlag_4",
+      "s()Z": "checkFlag_5",
+      "m(Ljava/lang/Object;)V": "update",
+      "O()V": "update_3",
+      "T()V": "update_4",
+      "V()Z": "checkFlag_6",
+      "n()Z": "checkFlag_7",
+      "q(Z)V": "update",
+      "p()V": "update_5",
+      "q()Ljava/lang/String;": "getString"
+    }
+  },
+  "yz": {
+    "mapped": "client/util/MouseGrabSetting",
+    "generic_fields": {},
+    "generic_methods": {
+      "a(Ljava/lang/Object;)V": "setObj",
+      "o(Ljava/lang/Boolean;)V": "processBoolean"
+    }
+  }
+}

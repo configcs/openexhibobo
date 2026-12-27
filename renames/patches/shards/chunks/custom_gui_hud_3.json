@@ -1,0 +1,435 @@
+{
+ "_y": {
+  "mapped": "exhibition/gui/altmanager/FileManager",
+  "generic_fields": {},
+  "generic_methods": {
+   "b()V": "update",
+   "F()V": "update_2"
+  }
+ },
+ "Gi": {
+  "mapped": "exhibition/gui/altmanager/GuiAddAlt",
+  "generic_fields": {
+   "H:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "J(LGi;Ljava/lang/String;)V": "update",
+   "e(Ljava/lang/String;)Z": "isString",
+   "C(Ljava/lang/String;Z)Z": "isString"
+  }
+ },
+ "G3": {
+  "mapped": "exhibition/gui/altmanager/GuiAltLogin",
+  "generic_fields": {
+   "n:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "R(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "Gd": {
+  "mapped": "exhibition/gui/altmanager/GuiAltManager",
+  "generic_fields": {
+   "x:I": "value",
+   "t:Ljava/lang/String;": "text",
+   "z:Z": "flag"
+  },
+  "generic_methods": {
+   "w()Ljava/util/List;": "getList",
+   "M(FFFF)V": "render"
+  }
+ },
+ "Gr": {
+  "mapped": "exhibition/gui/altmanager/GuiRenameAlt",
+  "generic_fields": {
+   "H:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "GF": {
+  "mapped": "exhibition/gui/click/ClickGui",
+  "generic_fields": {},
+  "generic_methods": {
+   "k()V": "update",
+   "Y()V": "update_2",
+   "M()V": "update_3",
+   "V(II)V": "update",
+   "q()Z": "checkFlag"
+  }
+ },
+ "qF": {
+  "mapped": "exhibition/gui/click/ui/Menu",
+  "generic_fields": {
+   "tM:I": "value",
+   "D:I": "value_2",
+   "tK:I": "value_3",
+   "ty:I": "value_4",
+   "tC:I": "value_5",
+   "v:I": "value_6",
+   "tL:I": "value_7",
+   "tB:I": "value_8",
+   "tG:I": "value_9",
+   "tk:I": "value_10",
+   "tR:I": "value_11",
+   "tP:I": "value_12",
+   "E:I": "value_13",
+   "tA:I": "value_14",
+   "te:I": "value_15",
+   "t1:I": "value_16",
+   "t6:I": "value_17",
+   "tt:Z": "flag",
+   "t3:Z": "flag_2",
+   "tJ:Z": "flag_3",
+   "m:I": "value_18",
+   "t9:I": "value_19",
+   "t5:Z": "flag_4",
+   "hb:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "f()V": "update",
+   "F(IF)I": "computeInt"
+  }
+ },
+ "H": {
+  "mapped": "exhibition/gui/click/ui/SkeetMenu",
+  "generic_fields": {
+   "h:F": "AMOUNT",
+   "x:F": "AMOUNT_2",
+   "X:F": "AMOUNT_3",
+   "L:I": "VALUE",
+   "l:F": "AMOUNT_4",
+   "f:F": "AMOUNT_5",
+   "W:F": "AMOUNT_6",
+   "D:F": "AMOUNT_7",
+   "d:F": "AMOUNT_8",
+   "G:F": "AMOUNT_9",
+   "v:F": "AMOUNT_10",
+   "w:F": "AMOUNT_11",
+   "y:F": "AMOUNT_12",
+   "E:F": "AMOUNT_13",
+   "H:F": "AMOUNT_14",
+   "Z:F": "AMOUNT_15",
+   "z:F": "AMOUNT_16"
+  },
+  "generic_methods": {
+   "t(L_m;I)V": "update",
+   "x(Lrp;III)V": "update",
+   "Q(Lru;Lb;FF)V": "update",
+   "Q(LGV;II)V": "render",
+   "F(Lb;IIILk;)V": "update",
+   "q(LGV;III)V": "update",
+   "h(LrI;FF)V": "update",
+   "S(Lrp;I)V": "update",
+   "v(LrK;FF)V": "update",
+   "J(L_m;FFLk;)V": "update",
+   "R(LrK;FFI)V": "update",
+   "d(L_z;IIILk;)V": "update",
+   "k(LeX;FF)V": "update",
+   "W(Lk;LyN;FF)V": "update",
+   "v(LrJ;FFI)V": "update",
+   "q(LrV;FF)V": "update",
+   "G(Ltd;FFLk;)V": "update",
+   "B(L_m;Lk;)V": "update",
+   "M(LyN;III)V": "update",
+   "R(L_m;IIILk;)V": "update",
+   "w(Lrp;FF)V": "update",
+   "c(LrK;FF)V": "update_2",
+   "w(Lru;Lb;III)V": "update",
+   "A(LGV;I)V": "update",
+   "M(LGV;III)V": "update_2",
+   "v(LrK;FFI)V": "update_2",
+   "e(LrI;III)V": "update",
+   "O(LrJ;FF)V": "update",
+   "p(LtL;IIILk;)V": "update",
+   "T(LyN;LGV;)V": "update",
+   "v(LGV;FF)V": "update",
+   "g(L_z;FFLk;)V": "update",
+   "T(LyN;FF)V": "update",
+   "Z(Ltd;IIILk;)V": "update",
+   "B(LrV;FF)V": "update_2",
+   "K(LrI;FF)V": "update_2",
+   "l(LyN;LGV;III)V": "update",
+   "i(Lk;FF)V": "render",
+   "g(LyK;FFLGV;)V": "update",
+   "O(LtL;FFLk;)V": "update",
+   "Y(LtL;Lk;)V": "update",
+   "k(Lk;III)V": "update",
+   "W(Lb;FFLk;)V": "update",
+   "T(Ltr;L_z;FF)V": "update",
+   "A(LtL;IIILk;)V": "update_2",
+   "Y(LyK;FFILGV;)V": "update",
+   "T(Lb;FFLk;)V": "update_2",
+   "q(Ltr;L_z;III)V": "update",
+   "i(LrI;III)V": "update_2",
+   "L(Lk;III)V": "update_2",
+   "x(L_z;FFLk;)V": "update_2",
+   "y(DDFFDDFF)V": "update",
+   "U(Lk;LqU;FF)F": "computeFloat",
+   "U(Lk;LyN;LU5;)V": "update",
+   "m(Lk;FLf;)V": "update",
+   "W()Ljava/lang/String;": "getString",
+   "A(Ljava/lang/String;)V": "processString",
+   "k(Lk;FFF)V": "update"
+  }
+ },
+ "GS": {
+  "mapped": "exhibition/gui/click/virtue/VirtueClickGui",
+  "generic_fields": {
+   "n:F": "AMOUNT",
+   "b:Z": "flag"
+  },
+  "generic_methods": {
+   "t()V": "update",
+   "d()V": "update_2",
+   "a()Z": "isFlag",
+   "h(Z)V": "setFlag",
+   "c()V": "update_3"
+  }
+ },
+ "GI": {
+  "mapped": "exhibition/gui/click/virtue/component/slot/option/types/ActivationOptionSlot",
+  "generic_fields": {},
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "Gt": {
+  "mapped": "exhibition/gui/click/virtue/component/slot/option/types/KeybindOptionSlot",
+  "generic_fields": {
+   "N:D": "VAL",
+   "X:D": "VAL_2"
+  },
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "GP": {
+  "mapped": "exhibition/gui/click/virtue/component/slot/option/types/VisibilityOptionSlot",
+  "generic_fields": {},
+  "generic_methods": {
+   "o(III)V": "update",
+   "C(III)V": "update_2",
+   "x(IC)V": "update",
+   "L(III)V": "update_3",
+   "g(II)V": "update"
+  }
+ },
+ "A": {
+  "mapped": "exhibition/gui/console/components/SourceConsolePanel",
+  "generic_fields": {
+   "B:F": "amount",
+   "I:F": "amount_2",
+   "e:F": "amount_3",
+   "h:F": "amount_4",
+   "S:F": "amount_5",
+   "P:F": "amount_6",
+   "F:F": "amount_7",
+   "R:F": "amount_8",
+   "k:F": "amount_9",
+   "A:F": "amount_10",
+   "j:Z": "flag",
+   "g:Z": "flag_2",
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "R(I)V": "update",
+   "T(FFI)V": "update",
+   "j(FF)V": "render",
+   "r(FFI)V": "update_2",
+   "X(FFFF)V": "render"
+  }
+ },
+ "GM": {
+  "mapped": "exhibition/gui/generators/gui/AlteningGeneratorGUI",
+  "generic_fields": {
+   "t:Ljava/lang/String;": "text",
+   "o:J": "TIME"
+  },
+  "generic_methods": {}
+ },
+ "ep": {
+  "mapped": "exhibition/gui/generators/handlers/AltGenHandler",
+  "generic_fields": {
+   "I:Ljava/lang/String;": "text",
+   "c:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "K()Ljava/lang/String;": "getString",
+   "L()Z": "checkFlag"
+  }
+ },
+ "yw": {
+  "mapped": "exhibition/gui/generators/handlers/altening/AlteningGenHandler",
+  "generic_fields": {
+   "u:Ljava/lang/String;": "text",
+   "o:Ljava/lang/String;": "text_2",
+   "c:Ljava/lang/String;": "text_3"
+  },
+  "generic_methods": {
+   "o(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "_t": {
+  "mapped": "exhibition/gui/generators/handlers/altening/stupidaltserviceshit/AltService",
+  "generic_fields": {
+   "b:J": "TIME"
+  },
+  "generic_methods": {
+   "d()Z": "checkFlag",
+   "q()Z": "checkFlag_2",
+   "g(Ljava/lang/String;Ljava/lang/String;)V": "update"
+  }
+ },
+ "U3": {
+  "mapped": "exhibition/gui/generators/handlers/altening/stupidaltserviceshit/SSLVerification",
+  "generic_fields": {
+   "k:Z": "flag"
+  },
+  "generic_methods": {
+   "c()Z": "checkFlag",
+   "J()V": "update",
+   "I()V": "update_2",
+   "v()V": "update_3"
+  }
+ },
+ "rg": {
+  "mapped": "exhibition/gui/generators/handlers/altening/workers/GenAltsThread",
+  "generic_fields": {
+   "r:Z": "flag",
+   "d:I": "value"
+  },
+  "generic_methods": {
+   "U()V": "update",
+   "z()Z": "isFlag"
+  }
+ },
+ "GQ": {
+  "mapped": "exhibition/gui/screen/GuiChangelog",
+  "generic_fields": {
+   "C:I": "value",
+   "F:Z": "flag",
+   "T:Z": "flag_2",
+   "y:Z": "flag_3",
+   "q:Z": "flag_4"
+  },
+  "generic_methods": {
+   "N(FFFF)V": "render"
+  }
+ },
+ "GL": {
+  "mapped": "exhibition/gui/screen/GuiView",
+  "generic_fields": {
+   "z:I": "value",
+   "b:I": "value_2",
+   "W:I": "value_3",
+   "s:I": "value_4",
+   "o:Z": "flag",
+   "R:I": "value_5",
+   "K:I": "value_6",
+   "y:J": "time",
+   "V:Ljava/util/Set;": "set",
+   "w:Z": "flag_2",
+   "H:I": "value_7",
+   "c:I": "value_8",
+   "t:J": "TIME"
+  },
+  "generic_methods": {
+   "F(FII)V": "update",
+   "z(II)V": "update",
+   "k(Lnet/minecraft/item/aM;IILjava/lang/String;)V": "update",
+   "c()V": "update"
+  }
+ },
+ "Gj": {
+  "mapped": "exhibition/gui/screen/LoginScreenState",
+  "generic_fields": {
+   "J:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "G8": {
+  "mapped": "exhibition/gui/screen/PanoramaScreen",
+  "generic_fields": {
+   "Y:I": "value"
+  },
+  "generic_methods": {
+   "t(IIF)V": "update",
+   "i(II)V": "update",
+   "x(IIF)V": "update_2",
+   "t()V": "update",
+   "i(F)V": "render"
+  }
+ },
+ "Gz": {
+  "mapped": "exhibition/gui/screen/impl/mainmenu/GuiLoginMenu",
+  "generic_fields": {
+   "t:Z": "flag",
+   "W:Z": "flag_2",
+   "s:Z": "flag_3",
+   "w:Ljava/lang/String;": "text",
+   "c:J": "TIME"
+  },
+  "generic_methods": {
+   "y(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "B(Z)V": "update",
+   "r()V": "update",
+   "b()V": "update_2",
+   "H(D)V": "update",
+   "n()V": "update_3",
+   "K(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "b()Z": "checkFlag"
+  }
+ },
+ "UV": {
+  "mapped": "exhibition/gui/screen/impl/mainmenu/GuiModdedMainMenu",
+  "generic_fields": {
+   "hE:Z": "flag",
+   "h1:F": "amount",
+   "hp:Z": "flag_2",
+   "h9:Z": "flag_3",
+   "hn:I": "value",
+   "he:I": "value_2",
+   "hx:I": "value_3",
+   "hm:F": "amount_2",
+   "ib:J": "TIME"
+  },
+  "generic_methods": {
+   "J(DDFFDDFF)V": "update"
+  }
+ },
+ "GO": {
+  "mapped": "exhibition/gui/screen/impl/mainmenu/GuiVanillaMainMenu",
+  "generic_fields": {
+   "C:F": "amount",
+   "b:Ljava/lang/String;": "text",
+   "c:Z": "flag",
+   "g:Ljava/lang/Object;": "obj",
+   "H:Ljava/lang/String;": "text_2",
+   "Z:Ljava/lang/String;": "text_3",
+   "s:Ljava/lang/String;": "text_4",
+   "T:Ljava/lang/String;": "text_5",
+   "t:I": "value",
+   "r:I": "value_2",
+   "n:I": "value_3",
+   "Q:I": "value_4",
+   "V:I": "value_5",
+   "y:I": "value_6",
+   "w:J": "TIME",
+   "bb:J": "TIME_2"
+  },
+  "generic_methods": {
+   "b()V": "update",
+   "X(II)V": "update",
+   "A()V": "update_2"
+  }
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "net/Ul": {
+  "mapped": "client/minecraft/Reflector",
+  "generic_fields": {
+   "T9:Z": "FLAG",
+   "Wx:Z": "FLAG_2"
+  },
+  "generic_methods": {
+   "H(Lnet/VK;[Ljava/lang/Object;)V": "update",
+   "h(Lnet/VK;[Ljava/lang/Object;)I": "computeInt",
+   "O(Lnet/VK;[Ljava/lang/Object;)F": "computeFloat",
+   "R(Lnet/VK;[Ljava/lang/Object;)D": "computeDouble",
+   "w(Lnet/VK;[Ljava/lang/Object;)Ljava/lang/String;": "computeString",
+   "o(Lnet/VK;[Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+   "w(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)V": "update",
+   "Q(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)Z": "isObject",
+   "l(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)I": "computeInt",
+   "Z(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)F": "computeFloat",
+   "t(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)D": "computeDouble",
+   "f(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)Ljava/lang/String;": "computeString",
+   "h(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+   "J(Ljava/lang/Object;Lnet/Di;)Ljava/lang/Object;": "computeObject",
+   "l(Ljava/lang/Object;Lnet/Di;Z)Z": "isObject",
+   "l(Lnet/T2;I)Ljava/lang/Object;": "computeObject",
+   "i(Ljava/lang/Object;Lnet/T2;I)Ljava/lang/Object;": "computeObject",
+   "T(Ljava/lang/Object;Lnet/Di;F)F": "computeFloat",
+   "n(Ljava/lang/Object;Lnet/Di;I)I": "computeInt",
+   "w(Ljava/lang/Object;Lnet/Di;J)J": "computeLong",
+   "N(Ljava/lang/Object;Lnet/Di;Ljava/lang/Object;)Z": "isObject",
+   "a(Ljava/lang/Object;Lnet/Di;I)Z": "isObject",
+   "S(Ljava/lang/Object;)Z": "isObject",
+   "u(Lnet/Ti;[Ljava/lang/Object;)Ljava/lang/Object;": "computeObject",
+   "e(ZLjava/lang/String;Lnet/VK;[Ljava/lang/Object;Ljava/lang/Object;)V": "update",
+   "X(ZLjava/lang/String;Lnet/VK;[Ljava/lang/Object;)V": "update",
+   "M(ZLjava/lang/String;Lnet/Di;Ljava/lang/Object;)V": "update",
+   "D(Ljava/lang/Throwable;Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)V": "update",
+   "c(Ljava/lang/Throwable;Lnet/Ti;[Ljava/lang/Object;)V": "update",
+   "m(Ljava/lang/String;)Z": "isString",
+   "N(Ljava/lang/String;)Z": "isString_2"
+  }
+ },
+ "net/GC": {
+  "mapped": "client/minecraft/ReflectorClass",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text",
+   "W:Z": "flag",
+   "a:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "o()V": "update",
+   "Q(Ljava/lang/Object;)Z": "isObject",
+   "c()Z": "checkFlag"
+  }
+ },
+ "net/D1": {
+  "mapped": "client/minecraft/ReflectorFieldLocator",
+  "generic_fields": {
+   "w:Ljava/lang/reflect/Field;": "field"
+  },
+  "generic_methods": {}
+ },
+ "net/V7": {
+  "mapped": "client/minecraft/ReflectorForge",
+  "generic_fields": {
+   "q:Ljava/lang/Object;": "obj",
+   "T:Ljava/lang/Object;": "obj_2",
+   "E:Ljava/lang/Object;": "obj_3"
+  },
+  "generic_methods": {
+   "d(Lnet/minecraft/util/QZ;Ljava/lang/String;)V": "update",
+   "t(Ljava/lang/String;Ljava/lang/Object;)V": "update"
+  }
+ },
+ "net/GA": {
+  "mapped": "client/minecraft/RenderBitsets",
+  "generic_fields": {
+   "P:Z": "flag"
+  },
+  "generic_methods": {
+   "a()Z": "checkFlag",
+   "D()V": "update",
+   "y(I)V": "update",
+   "C()V": "update_2",
+   "G(I)V": "update_2",
+   "b()V": "update_3"
+  }
+ },
+ "net/Gy": {
+  "mapped": "client/minecraft/RenderQualityOption",
+  "generic_fields": {},
+  "generic_methods": {
+   "e()Z": "checkFlag",
+   "U()Z": "checkFlag_2",
+   "X(Ljava/lang/String;)Z": "isString",
+   "V()Z": "checkFlag_3",
+   "M()Z": "checkFlag_4"
+  }
+ },
+ "net/U4": {
+  "mapped": "client/minecraft/SVertexBuilder",
+  "generic_fields": {
+   "t:I": "value",
+   "W:I": "value_2",
+   "A:I": "value_3",
+   "X:I": "value_4",
+   "m:Z": "flag",
+   "I:Z": "flag_2",
+   "r:Z": "flag_3",
+   "K:Z": "flag_4",
+   "d:I": "value_5"
+  },
+  "generic_methods": {
+   "a(J)V": "update",
+   "d()V": "update",
+   "k(Lnet/minecraft/client/renderer/se;I)V": "update",
+   "i(Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/world/w;Lnet/minecraft/client/renderer/se;)V": "update",
+   "W(Lnet/minecraft/client/renderer/se;[I)V": "update",
+   "L(Lnet/minecraft/client/renderer/se;Ljava/nio/ByteBuffer;)V": "update",
+   "C(IIILnet/minecraft/client/renderer/se;)V": "update"
+  }
+ },
+ "rw": {
+  "mapped": "client/minecraft/ServerStateCache",
+  "generic_fields": {
+   "X:I": "value",
+   "E:Z": "flag"
+  },
+  "generic_methods": {
+   "u()Z": "checkFlag",
+   "w(Z)V": "setFlag",
+   "c(Lnet/minecraft/util/h;Lnet/minecraft/block/state/j;Lnet/minecraft/client/entity/a;)V": "update",
+   "F()V": "update",
+   "r()Z": "checkFlag_2",
+   "L()I": "getValue",
+   "o(ILnet/minecraft/client/multiplayer/R;)V": "update",
+   "y(I)V": "setValue"
+  }
+ },
+ "_N": {
+  "mapped": "client/minecraft/ServerboundPlayerActionPacket",
+  "generic_fields": {
+   "l:I": "value"
+  },
+  "generic_methods": {
+   "k(I)V": "setValue",
+   "g(Ljava/lang/Object;)Z": "isObject",
+   "Z(Lnet/minecraft/network/play/Z;)V": "update",
+   "R()I": "getValue"
+  }
+ },
+ "net/Z": {
+  "mapped": "client/minecraft/ShaderExpression",
+  "generic_fields": {
+   "a:I": "value",
+   "U:Ljava/lang/String;": "text",
+   "O:Ljava/lang/String;": "text_2",
+   "Z:Ljava/lang/String;": "text_3",
+   "N:I": "VALUE",
+   "X:I": "VALUE_2",
+   "f:I": "VALUE_3",
+   "j:I": "VALUE_4",
+   "e:I": "VALUE_5",
+   "H:I": "VALUE_6",
+   "k:I": "VALUE_7",
+   "C:I": "VALUE_8"
+  },
+  "generic_methods": {
+   "B()Z": "checkFlag",
+   "a(Ljava/lang/String;)Z": "isString",
+   "h()F": "getFloat",
+   "l(Ljava/lang/String;Z)Z": "isString",
+   "N()Z": "checkFlag_2",
+   "G(Ljava/lang/String;Ljava/lang/String;)Z": "isString",
+   "u(Ljava/lang/String;Ljava/lang/String;)Z": "isString_2",
+   "D()I": "getInt",
+   "Z(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Z": "isString",
+   "i(Ljava/lang/String;)Z": "isString_2",
+   "c(Ljava/lang/String;)Z": "isString_3",
+   "v()Z": "checkFlag_3",
+   "I(Ljava/lang/String;)Z": "isString_4",
+   "s(Ljava/lang/String;)Z": "isString_5",
+   "U()I": "getValue",
+   "T(Ljava/lang/String;)Z": "isString_6",
+   "K()Z": "checkFlag_4",
+   "h(Ljava/lang/String;)Z": "isString_7",
+   "w()Z": "checkFlag_5",
+   "l()Z": "checkFlag_6",
+   "E()Z": "checkFlag_7",
+   "R(Ljava/lang/String;)Z": "isString_8",
+   "R(Ljava/lang/String;Ljava/lang/String;Z)Z": "isString",
+   "Z(Ljava/lang/String;)Z": "isString_9",
+   "y(Ljava/lang/String;Z)Z": "isString_2",
+   "X(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z": "isString",
+   "e(Ljava/lang/String;)Z": "isString_10",
+   "L()Z": "checkFlag_8",
+   "W()Z": "checkFlag_9"
+  }
+ },
+ "net/VY": {
+  "mapped": "client/minecraft/ShaderExpressionFunction",
+  "generic_fields": {
+   "K:I": "value",
+   "w:Ljava/lang/String;": "text",
+   "A:Ljava/util/Map;": "map",
+   "c:J": "TIME_2"
+  },
+  "generic_methods": {
+   "B([Lnet/f;)F": "computeFloat",
+   "a()I": "getValue",
+   "y([Lnet/f;)I": "computeInt",
+   "a([Lnet/f;)F": "computeFloat_2",
+   "e([Lnet/f;)F": "computeFloat_3",
+   "Z([Lnet/f;I)F": "computeFloat"
+  }
+ },
+ "net/E": {
+  "mapped": "client/minecraft/ShaderExpressionSet",
+  "generic_fields": {},
+  "generic_methods": {
+   "S(I)V": "update",
+   "i()V": "update",
+   "S()V": "update_2",
+   "s()V": "update_3"
+  }
+ },
+ "net/Dn": {
+  "mapped": "client/minecraft/ShaderFunctionBool",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "j()Z": "checkFlag"
+  }
+ },
+ "net/o": {
+  "mapped": "client/minecraft/ShaderFunctionCall",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "net/Dz": {
+  "mapped": "client/minecraft/ShaderFunctionFloat",
+  "generic_fields": {
+   "g:I": "value",
+   "a:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "i([Lnet/f;I)F": "computeFloat"
+  }
+ },
+ "net/G1": {
+  "mapped": "client/minecraft/ShaderMacroResolver",
+  "generic_fields": {
+   "J:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {}
+ },
+ "net/A": {
+  "mapped": "client/minecraft/ShaderMacros",
+  "generic_fields": {
+   "T:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "z()Ljava/lang/String;": "getString",
+   "M()Ljava/lang/String;": "getString_2",
+   "E()Ljava/lang/String;": "getString_3",
+   "e()Ljava/lang/String;": "getString_4",
+   "I()Ljava/lang/String;": "getString_5",
+   "i(Ljava/lang/StringBuilder;Ljava/lang/String;I)V": "update",
+   "r(Ljava/lang/StringBuilder;Ljava/lang/String;F)V": "update",
+   "j(Ljava/lang/StringBuilder;Ljava/lang/String;)V": "update"
+  }
+ },
+ "net/Vj": {
+  "mapped": "client/minecraft/ShaderOption",
+  "generic_fields": {
+   "s:Ljava/lang/String;": "text",
+   "m:Ljava/lang/String;": "text_2",
+   "Y:Ljava/lang/String;": "text_3",
+   "C:Ljava/lang/String;": "text_4",
+   "g:Z": "flag",
+   "Z:Z": "flag_2",
+   "w:Ljava/lang/String;": "text_5",
+   "W:Ljava/lang/String;": "text_6",
+   "i:Ljava/lang/String;": "text_7"
+  },
+  "generic_methods": {
+   "s()Ljava/lang/String;": "getString",
+   "J(Z)V": "setFlag_2",
+   "p()V": "update",
+   "E(Z)V": "setFlag",
+   "y()Ljava/lang/String;": "getString_2",
+   "j()V": "update_2",
+   "t([Ljava/lang/String;)V": "update",
+   "L()Z": "checkFlag",
+   "T()V": "update_3",
+   "H(Ljava/lang/String;)Z": "isString",
+   "k(Ljava/lang/String;)Z": "isString_2",
+   "p(F)V": "update",
+   "j(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "x(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "R()Z": "isFlag",
+   "G()Z": "isFlag_2",
+   "h()Z": "checkFlag_2",
+   "s()F": "getFloat",
+   "M()Ljava/lang/String;": "getString_3",
+   "l(Ljava/lang/String;)Z": "isString_3",
+   "Q(Ljava/lang/String;)Z": "isString_4",
+   "r(Ljava/lang/String;[Ljava/lang/String;)I": "computeInt"
+  }
+ },
+ "net/GF": {
+  "mapped": "client/minecraft/ShaderOptionBoolExpression",
+  "generic_fields": {},
+  "generic_methods": {
+   "j()Z": "checkFlag"
+  }
+ },
+ "net/VO": {
+  "mapped": "client/minecraft/ShaderOptionConst",
+  "generic_fields": {
+   "V:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "k(Ljava/lang/String;)Z": "isString_2",
+   "M()Ljava/lang/String;": "getString_3"
+  }
+ },
+ "net/v": {
+  "mapped": "client/minecraft/ShaderOptionFloatExpression",
+  "generic_fields": {
+   "U:I": "value",
+   "B:I": "value_2"
+  },
+  "generic_methods": {}
+ },
+ "net/Vz": {
+  "mapped": "client/minecraft/ShaderOptionProfile",
+  "generic_fields": {
+   "Q:Ljava/lang/String;": "text",
+   "J:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "s()Ljava/lang/String;": "getString",
+   "y()Ljava/lang/String;": "getString_2",
+   "T()V": "update_3",
+   "U()V": "update",
+   "j(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "x(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "k()V": "update_2",
+   "q([Lnet/Vm;[Lnet/Vj;)Ljava/lang/String;": "computeString",
+   "R([Lnet/Vm;[Lnet/Vj;Z)Ljava/lang/String;": "computeString"
+  }
+ },
+ "net/V2": {
+  "mapped": "client/minecraft/ShaderOptionSwitch",
+  "generic_fields": {},
+  "generic_methods": {
+   "L()Z": "checkFlag",
+   "k(Ljava/lang/String;)Z": "isString_2",
+   "j(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "x(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "M()Ljava/lang/String;": "getString_3",
+   "Q(Ljava/lang/String;)Z": "isString_4",
+   "t(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "net/Vq": {
+  "mapped": "client/minecraft/ShaderOptionVariable",
+  "generic_fields": {},
+  "generic_methods": {
+   "k(Ljava/lang/String;)Z": "isString_2",
+   "j(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "x(Ljava/lang/String;)Ljava/lang/String;": "computeString_2",
+   "M()Ljava/lang/String;": "getString_3"
+  }
+ },
+ "net/Vc": {
+  "mapped": "client/minecraft/ShaderPackList",
+  "generic_fields": {
+   "G:I": "value",
+   "O:J": "time",
+   "c:J": "TIME"
+  },
+  "generic_methods": {
+   "E()V": "update",
+   "l()I": "getValue",
+   "n(I)V": "update"
+  }
+ },
+ "net/Gw": {
+  "mapped": "client/minecraft/ShaderPackNone",
+  "generic_fields": {},
+  "generic_methods": {
+   "q()V": "update",
+   "u(Ljava/lang/String;)Z": "isString"
+  }
+ },
+ "net/TV": {
+  "mapped": "client/minecraft/ShaderPackSelectCallback",
+  "generic_fields": {
+   "c:I": "value"
+  },
+  "generic_methods": {}
+ },
+ "net/Vm": {
+  "mapped": "client/minecraft/ShaderProfile",
+  "generic_fields": {
+   "z:Ljava/lang/String;": "text",
+   "g:Ljava/util/Map;": "map",
+   "K:Ljava/util/Set;": "set"
+  },
+  "generic_methods": {
+   "H(Ljava/lang/String;)V": "processString",
+   "v([Lnet/Vj;)V": "update",
+   "j(Ljava/lang/String;)Z": "isString",
+   "B(Ljava/lang/String;)Ljava/lang/String;": "computeString",
+   "p(Ljava/lang/String;)V": "processString_2",
+   "s(Ljava/lang/String;Ljava/lang/String;)V": "update"
+  }
+ },
+ "net/Dx": {
+  "mapped": "client/minecraft/ShaderProgram",
+  "generic_fields": {
+   "O:I": "value",
+   "f:Ljava/lang/String;": "text",
+   "p:I": "value_2",
+   "t:I": "value_3",
+   "I:Ljava/lang/String;": "text_2",
+   "F:I": "value_4",
+   "A:I": "value_5"
+  },
+  "generic_methods": {
+   "O()I": "getValue",
+   "p(I)V": "setValue_3",
+   "g()I": "getValue_4",
+   "W()V": "update",
+   "X(I)V": "setValue_2",
+   "L()Ljava/lang/String;": "getString",
+   "F()V": "update_2",
+   "F(I)V": "setValue_5",
+   "G()V": "update_3",
+   "Y(I)V": "setValue_4",
+   "B()I": "getValue_5",
+   "o()I": "getValue_3",
+   "C()I": "getValue_2"
+  }
+ },
+ "net/k4": {
+  "mapped": "client/minecraft/ShaderProgramRegistry",
+  "generic_fields": {
+   "j:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "P()I": "getInt"
+  }
+ },
+ "net/G_": {
+  "mapped": "client/minecraft/ShaderProperty",
+  "generic_fields": {
+   "H:I": "value",
+   "l:Ljava/lang/String;": "text",
+   "Z:Ljava/lang/String;": "text_2",
+   "I:I": "value_2"
+  },
+  "generic_methods": {
+   "B()V": "update",
+   "w()I": "getValue_2",
+   "x()Ljava/lang/String;": "getString",
+   "h(I)V": "update",
+   "X(Ljava/lang/String;)Z": "isString",
+   "D(Z)V": "update",
+   "E()Ljava/lang/String;": "getString_2"
+  }
+ },
+ "net/Tg": {
+  "mapped": "client/minecraft/ShaderTexture",
+  "generic_fields": {
+   "s:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "net/Vs": {
+  "mapped": "client/minecraft/ShaderUniform",
+  "generic_fields": {
+   "T:Ljava/lang/String;": "text",
+   "m:I": "value",
+   "n:I": "VALUE",
+   "d:I": "VALUE_2"
+  },
+  "generic_methods": {
+   "D()V": "update",
+   "X(I)V": "update_2",
+   "q()Z": "checkFlag",
+   "x(I)V": "update",
+   "Y()V": "update_2",
+   "H()I": "getInt",
+   "X()I": "getValue",
+   "K()V": "update_3",
+   "x()V": "update_4",
+   "I()V": "update_5"
+  }
+ },
+ "net/VJ": {
+  "mapped": "client/minecraft/ShaderUniform1f",
+  "generic_fields": {
+   "P:F": "AMOUNT"
+  },
+  "generic_methods": {
+   "X(I)V": "update_2",
+   "E(F)V": "update",
+   "Y()V": "update_2",
+   "n()F": "getFloat"
+  }
+ },
+ "net/VL": {
+  "mapped": "client/minecraft/ShaderUniform2f",
+  "generic_fields": {
+   "S:F": "AMOUNT"
+  },
+  "generic_methods": {
+   "X(I)V": "update_2",
+   "Y()V": "update_2",
+   "F(FF)V": "update"
+  }
+ },
+ "net/Dv": {
+  "mapped": "client/minecraft/ShaderUniform4f",
+  "generic_fields": {
+   "w:F": "AMOUNT"
+  },
+  "generic_methods": {
+   "X(I)V": "update_2",
+   "Y()V": "update_2",
+   "Z(FFFF)V": "update"
+  }
+ },
+ "net/Dc": {
+  "mapped": "client/minecraft/ShaderUniform4i",
+  "generic_fields": {
+   "W:I": "VALUE"
+  },
+  "generic_methods": {
+   "X(I)V": "update_2",
+   "Y()V": "update_2",
+   "P(IIII)V": "update"
+  }
+ },
+ "net/Ty": {
+  "mapped": "client/minecraft/ShaderVariableMap",
+  "generic_fields": {
+   "v:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {}
+ }
+}

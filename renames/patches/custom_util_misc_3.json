@@ -1,0 +1,505 @@
+{
+ "O": {
+  "fields": {
+   "p:F": "width",
+   "v:F": "height",
+   "z:I": "textureId"
+  },
+  "methods": {
+   "Q()V": "bindTexture"
+  }
+ },
+ "r0": {
+  "fields": {
+   "y:I": "fontStyle",
+   "x:I": "atlasWidth",
+   "K:I": "atlasHeight",
+   "a:J": "ATLAS_WIDTH_SEED"
+  },
+  "methods": {}
+ },
+ "qv": {
+  "fields": {
+   "s:Ljava/util/Map;": "fontCache"
+  },
+  "methods": {
+   "w(Ljava/lang/String;)Ljava/lang/String;": "transformText",
+   "U()V": "reloadFonts"
+  }
+ },
+ "E": {
+  "fields": {},
+  "methods": {
+   "k(Ljava/lang/String;DDI)V": "drawString",
+   "E(Ljava/lang/String;DDI)V": "drawStringWithShadow",
+   "H(Ljava/lang/String;DDII)V": "drawStringWithOutline",
+   "k(Ljava/lang/String;)F": "getStringWidth",
+   "u(Ljava/lang/String;)F": "getStringHeight",
+   "o(Ljava/lang/String;DDI)V": "drawCenteredString"
+  }
+ },
+ "HH": {
+  "fields": {},
+  "methods": {
+   "m(LeC;Ljava/lang/String;FFI)V": "drawCenteredTextWithShadow",
+   "W(LeC;Ljava/lang/String;FFI)V": "drawTextWithShadow",
+   "L(LeC;Ljava/lang/String;FFI)V": "drawPlainText",
+   "k(LeC;Ljava/lang/String;FFI)V": "drawSmoothText",
+   "q(LeC;Ljava/lang/String;FFIZZ)V": "drawText",
+   "q(LeC;Ljava/lang/String;FFI)V": "drawSmoothShadowText",
+   "v(LeC;Ljava/lang/String;FFIZZ)V": "drawCenteredText"
+  }
+ },
+ "Hf": {
+  "fields": {
+   "l:Ljava/util/List;": "drawCommands"
+  },
+  "methods": {
+   "q(LeC;Ljava/lang/String;FFIZZ)V": "drawText"
+  }
+ },
+ "ee": {
+  "fields": {
+   "l:Z": "minecraftFont"
+  },
+  "methods": {
+   "R(Ljava/lang/String;DDI)V": "drawString",
+   "B(Ljava/lang/String;)F": "getStringWidth",
+   "a(Ljava/lang/String;FFII)V": "drawStringWithOutline",
+   "J(Ljava/lang/String;)F": "getFontHeight",
+   "f(Ljava/lang/String;DDI)V": "drawStringWithShadow"
+  }
+ },
+ "eZ": {
+  "fields": {
+   "U:Ljava/lang/String;": "regularFontFile",
+   "A:Ljava/lang/String;": "boldFontFile"
+  },
+  "methods": {
+   "V()Z": "hasBoldFont",
+   "L()V": "loadFonts"
+  }
+ },
+ "_i": {
+  "fields": {
+   "O:Z": "bound",
+   "h:I": "instanceCount",
+   "i:I": "width",
+   "s:I": "height",
+   "A:F": "yaw",
+   "j:F": "pitch",
+   "I:D": "interpolatedX",
+   "L:D": "interpolatedY",
+   "D:D": "interpolatedZ",
+   "J:Z": "ready",
+   "N:Z": "rearCamera"
+  },
+  "methods": {
+   "r(I)V": "setWidth",
+   "n(Z)V": "unbindFramebuffer",
+   "V()I": "getHeight",
+   "O()V": "updateState",
+   "a(I)V": "setHeight",
+   "E()Z": "isReady",
+   "F()I": "getWidth",
+   "i()V": "createFramebuffer",
+   "T(DDDD)V": "renderFramebuffer",
+   "W()Z": "isRearCameraEnabled",
+   "R()Z": "isBound",
+   "U(Z)V": "setBound"
+  }
+ },
+ "_H": {
+  "fields": {},
+  "methods": {
+   "U(DDFFFFFF)V": "drawTextureRegion",
+   "b(FFFF)V": "setColor",
+   "S(DDDD)V": "drawLine",
+   "p()V": "flush",
+   "x(IZ)V": "bindTexture"
+  }
+ },
+ "rN": {
+  "fields": {
+   "E:Ljava/util/Map;": "stateCache"
+  },
+  "methods": {
+   "F(I)V": "restoreState",
+   "c()V": "restoreAll",
+   "k(IZ)V": "cacheState"
+  }
+ },
+ "net/Vt": {
+  "fields": {
+   "K:I": "glTarget"
+  },
+  "methods": {
+   "I()I": "getGlTarget"
+  }
+ },
+ "y7": {
+  "fields": {
+   "U:I": "blurLevels",
+   "o:Ljava/util/List;": "framebuffers"
+  },
+  "methods": {
+   "D(I)V": "createFramebuffers",
+   "c(III)V": "renderGlow",
+   "C(Lnet/minecraft/client/shader/w;ILyH;F)V": "renderBlurPass"
+  }
+ },
+ "e_": {
+  "fields": {
+   "t:I": "textureWidth",
+   "b:I": "textureHeight",
+   "Z:I": "textureId",
+   "H:Z": "antiAlias",
+   "W:I": "maxGlyphHeight",
+   "G:I": "spacing"
+  },
+  "methods": {
+   "v(Ljava/lang/String;)I": "getStringWidth",
+   "U(Ljava/lang/String;)I": "getStringHeight",
+   "i(Ljava/awt/Color;)V": "setColor",
+   "R()I": "getFontHeight",
+   "d(CFF)V": "drawGlyph",
+   "c(Ljava/lang/String;DDIZ)V": "drawString",
+   "G(ZZI)V": "buildAtlas",
+   "G(FFFFFFFF)V": "drawGlyphQuad",
+   "H(I)V": "setColor"
+  }
+ },
+ "Cf": {
+  "fields": {
+   "G:I": "width",
+   "p:I": "height",
+   "n:I": "atlasX",
+   "V:I": "atlasY"
+  },
+  "methods": {}
+ },
+ "p": {
+  "fields": {},
+  "methods": {
+   "I(Lcom/google/gson/JsonObject;Ljava/lang/String;Lcom/google/gson/JsonElement;)V": "putElement",
+   "C(Lcom/google/gson/JsonObject;Ljava/lang/String;C)V": "putChar",
+   "m(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/Number;)V": "putNumber",
+   "f(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)V": "putString",
+   "o(Lcom/google/gson/JsonObject;Ljava/lang/String;Z)V": "putBoolean",
+   "v(Lcom/google/gson/JsonObject;Ljava/lang/String;)Ljava/lang/String;": "getString",
+   "s(Lcom/google/gson/JsonArray;I)Ljava/lang/String;": "getString"
+  }
+ },
+ "rv": {
+  "fields": {},
+  "methods": {
+   "v(Ljava/io/InputStreamReader;)Ljava/lang/String;": "readAll",
+   "v(Ljava/net/HttpURLConnection;)Ljava/lang/String;": "readResponse"
+  }
+ },
+ "x": {
+  "fields": {
+   "c:Ljava/lang/String;": "methodName"
+  },
+  "methods": {}
+ },
+ "UI": {
+  "fields": {},
+  "methods": {
+   "j(Ljava/lang/String;)V": "openUrl"
+  }
+ },
+ "rH": {
+  "fields": {},
+  "methods": {
+   "O(Ljava/lang/String;I)Ljava/lang/String;": "trimStringToWidth",
+   "I(Ljava/lang/String;FFIZ)I": "drawString",
+   "t(Ljava/lang/String;)F": "getStringWidth",
+   "r(Ljava/lang/String;IZ)Ljava/lang/String;": "trimStringToWidth",
+   "l(Ljava/lang/String;FFLjava/awt/Color;)V": "drawString",
+   "z(Ljava/lang/String;FFI)I": "drawString",
+   "N(Ljava/lang/String;FFLjava/awt/Color;)V": "drawCenteredString",
+   "F()I": "getFontHeight",
+   "H(Ljava/lang/String;FFI)I": "drawCenteredString",
+   "J(Ljava/lang/String;FFI)V": "drawCenteredStringWithShadow",
+   "J(Ljava/lang/String;FFI)I": "drawStringWithShadow",
+   "J(Ljava/lang/String;FFLjava/awt/Color;)V": "drawCenteredStringWithShadow",
+   "r(F)F": "getCenteredY"
+  }
+ },
+ "_w": {
+  "fields": {
+   "w:Z": "monitorsDirty",
+   "H:Z": "lastFocused"
+  },
+  "methods": {
+   "P(F)V": "addMouseWheel",
+   "v()Z": "init",
+   "i()V": "updateFocus",
+   "x(I)V": "addInputCharacter",
+   "A(FFF)V": "newFrame",
+   "B()V": "dispose",
+   "V()V": "updateMouse",
+   "Q()V": "updateMonitors",
+   "X()V": "updateKeys"
+  }
+ },
+ "_v": {
+  "fields": {
+   "t:Ljava/lang/String;": "playerName"
+  },
+  "methods": {}
+ },
+ "y_": {
+  "fields": {},
+  "methods": {
+   "e(IIZ)V": "clickSlot",
+   "x(IZ)V": "clickSlot",
+   "z(I)V": "doubleClickSlot",
+   "Q()Z": "isHoldingPlaceableBlock",
+   "K()Z": "isHoldingBlock",
+   "j()Z": "isHoldingFireball",
+   "t()Z": "isHoldingBow",
+   "U(IZ)I": "findBestSword",
+   "Q(IZ)I": "findBestPickaxe",
+   "P(IZ)I": "findBestAxe",
+   "f(IZ)I": "findBestShovel",
+   "M(ILnet/minecraft/block/x;)I": "findBestToolForBlock",
+   "y(IZ)I": "findBestArmor",
+   "I(I)I": "findBestPlaceableSlot",
+   "G()Z": "isHoldingWeapon",
+   "M()Z": "isHoldingTool",
+   "d()Z": "isHoldingSword",
+   "D()Z": "isHoldingFoodOrPotion",
+   "h()Z": "isHoldingConsumable"
+  }
+ },
+ "net/GO": {
+  "fields": {},
+  "methods": {
+   "i(Lcom/google/gson/JsonObject;Ljava/lang/String;F)F": "getFloat",
+   "Q(Lcom/google/gson/JsonObject;Ljava/lang/String;)Ljava/lang/String;": "getString",
+   "Q(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "getString"
+  }
+ },
+ "Ux": {
+  "fields": {
+   "M:Z": "mouse",
+   "h:Ljava/lang/String;": "keyName",
+   "K:I": "keyCode"
+  },
+  "methods": {
+   "Q()V": "onKeyPressed",
+   "N()I": "getKeyCode",
+   "u()Z": "isModifierActive",
+   "u()V": "onKeyReleased",
+   "O()Z": "isMouse",
+   "k(I)V": "setKeyCode",
+   "h(Z)V": "setMouse"
+  }
+ },
+ "net/DF": {
+  "fields": {},
+  "methods": {
+   "P([Lnet/minecraft/client/settings/t;[Lnet/minecraft/client/settings/t;)V": "clearConflictingKeybinds"
+  }
+ },
+ "Ui": {
+  "fields": {},
+  "methods": {
+   "C(I)Ljava/lang/String;": "getKeyName",
+   "T(I)V": "updateKeyState",
+   "t(IZ)V": "setKeyState",
+   "E(I)V": "pressKey"
+  }
+ },
+ "net/Gi": {
+  "fields": {},
+  "methods": {
+   "c()V": "loadLanguageFiles",
+   "j(Lnet/minecraft/client/resources/J;[Ljava/lang/String;Ljava/util/Map;)V": "loadFromResourcePack",
+   "Q(Ljava/io/InputStream;Ljava/util/Map;)V": "loadFromStream",
+   "H(Ljava/lang/String;)Ljava/lang/String;": "translate",
+   "O(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;": "translateOrFallback",
+   "k()Ljava/lang/String;": "getOnText",
+   "H()Ljava/lang/String;": "getOffText",
+   "p()Ljava/lang/String;": "getFastGraphicsText",
+   "Q()Ljava/lang/String;": "getFancyGraphicsText",
+   "g()Ljava/lang/String;": "getDefaultText"
+  }
+ },
+ "G0": {
+  "fields": {},
+  "methods": {
+   "x(Ljava/util/List;)V": "onList"
+  }
+ },
+ "net/Tk": {
+  "fields": {
+   "h:I": "lockCount",
+   "a:Ljava/lang/String;": "LOCK_COUNT_PREFIX"
+  },
+  "methods": {
+   "o()Z": "isLocked",
+   "l()Z": "acquire",
+   "w()I": "getLockCount",
+   "b()Z": "release"
+  }
+ },
+ "net/ko": {
+  "fields": {},
+  "methods": {
+   "Y(FFF)F": "clamp",
+   "m(II)I": "floorMod"
+  }
+ },
+ "Uz": {
+  "fields": {},
+  "methods": {
+   "I(II)I": "randomInt",
+   "k(FFF)F": "clamp",
+   "m(DDD)D": "lerp",
+   "A(FFF)F": "lerp",
+   "Z(DI)D": "round",
+   "D(DD)D": "roundToMultiple",
+   "B(Ljava/lang/Double;)Z": "isWholeNumber",
+   "y(D)D": "roundToHalf",
+   "v(FF)F": "gaussian"
+  }
+ },
+ "net/Tf": {
+  "fields": {
+   "I:F": "PI",
+   "M:F": "TWO_PI",
+   "e:F": "HALF_PI"
+  },
+  "methods": {
+   "o(F)F": "asin",
+   "y(F)F": "acos",
+   "j([I)I": "average",
+   "I([I)I": "sum",
+   "J(I)I": "floorPowerOfTwo",
+   "k(F)F": "toDegrees",
+   "w(F)F": "toRadians",
+   "F(D)F": "roundTo8Decimals"
+  }
+ },
+ "net/g": {
+  "fields": {
+   "I:J": "lastGcTime",
+   "d:J": "lastGcMemory",
+   "X:J": "prevTime",
+   "b:J": "prevMemory",
+   "s:Z": "gcDetected",
+   "t:I": "bytesPerSecond",
+   "F:J": "BYTES_PER_MB"
+  },
+  "methods": {
+   "O()V": "updateStats",
+   "q()J": "getUsedMemory",
+   "m()J": "getLastGcMemoryMb",
+   "F()Z": "isGcDetected",
+   "K()J": "getMemoryRateMb"
+  }
+ },
+ "ql": {
+  "fields": {
+   "T:Ljava/lang/String;": "name",
+   "y:Ljava/lang/String;": "value"
+  },
+  "methods": {
+   "c(Ljava/lang/String;)V": "setValue"
+  }
+ },
+ "net/VP": {
+  "fields": {
+   "N:F": "EPSILON"
+  },
+  "methods": {
+   "u(Ljava/util/List;Lnet/minecraft/client/renderer/texture/L;Lnet/minecraft/client/renderer/texture/L;)V": "replaceSprites",
+   "y(F)F": "snapToUnit"
+  }
+ },
+ "eg": {
+  "fields": {
+   "K:Z": "conditionMet"
+  },
+  "methods": {
+   "E()Z": "isConditionMet",
+   "H(I)V": "checkModuleNotNull"
+  }
+ },
+ "yz": {
+  "fields": {},
+  "methods": {
+   "a(Ljava/lang/Object;)V": "setObj",
+   "o(Ljava/lang/Boolean;)V": "setBooleanValue"
+  }
+ },
+ "y": {
+  "fields": {
+   "i:I": "lastTick",
+   "S:F": "movementYaw"
+  },
+  "methods": {
+   "Y(DDI)V": "addMovement"
+  }
+ },
+ "CA": {
+  "fields": {},
+  "methods": {
+   "g()I": "getMouseX",
+   "I()I": "getMouseY"
+  }
+ },
+ "ye": {
+  "fields": {},
+  "methods": {
+   "g()F": "getMoveSpeed",
+   "b(D)V": "setMotion",
+   "Y(DF)V": "setMotion",
+   "W()Z": "hasMovementInput",
+   "r()D": "getForwardInput",
+   "x()D": "getStrafeInput",
+   "M(Lnet/minecraft/entity/player/s;FF)V": "updatePlayerMovement",
+   "R()D": "getHorizontalSpeed",
+   "E(DD)D": "hypot",
+   "O(FDD)D": "getDirectionRadians",
+   "S()D": "getStrafeYawRadians",
+   "o()D": "getMovementYaw",
+   "B(LHn;F)V": "snapMovementInput",
+   "f()I": "getForwardKey",
+   "J()I": "getStrafeKey"
+  }
+ },
+ "UD": {
+  "fields": {},
+  "methods": {
+   "s(LH4;LWy;)V": "setJumpMotion",
+   "P(LH4;LWy;)V": "setStrafeFixJumpMotion",
+   "j(LH6;Lnet/minecraft/entity/player/s;)V": "correctMotionY",
+   "K(LH6;Lnet/minecraft/client/entity/a;)V": "applyHypixelMotion"
+  }
+ },
+ "eh": {
+  "fields": {
+   "a:Ljava/lang/String;": "THREAD_NAME_PREFIX"
+  },
+  "methods": {}
+ },
+ "net/TR": {
+  "fields": {
+   "y:I": "rotation",
+   "n:Z": "flip"
+  },
+  "methods": {
+   "q()Z": "isActive"
+  }
+ },
+ "net/Vw": {
+  "fields": {},
+  "methods": {
+   "V()V": "loadConfig"
+  }
+ }
+}

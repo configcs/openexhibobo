@@ -1,0 +1,482 @@
+{
+  "net/DC": {
+    "fields": {
+      "I:Ljava/lang/String;": "title",
+      "b:Ljava/lang/String;": "statusMessage",
+      "c:J": "messageExpireTime",
+      "o:Ljava/lang/String;": "editorLink"
+    },
+    "methods": {
+      "Y(Ljava/lang/String;)V": "setEditorLink",
+      "c(Ljava/lang/String;J)V": "showStatusMessage"
+    }
+  },
+  "net/DR": {
+    "fields": {
+      "d:Ljava/lang/String;": "RELOAD_SHADERS_COMMAND",
+      "W:Ljava/lang/String;": "RELOAD_CHUNKS_COMMAND"
+    },
+    "methods": {
+      "i(Ljava/lang/String;)Z": "handleReloadCommand"
+    }
+  },
+  "net/Da": {
+    "fields": {
+      "t:Ljava/lang/String;": "title",
+      "L:Ljava/lang/String;": "message",
+      "o:Ljava/util/List;": "messageLines",
+      "Z:Ljava/lang/String;": "doneButtonText",
+      "g:I": "enableDelayTicks",
+      "b:Ljava/lang/String;": "DONE_TRANSLATION_KEY"
+    },
+    "methods": {
+      "U(I)V": "setEnableDelay"
+    }
+  },
+  "net/DG": {
+    "fields": {
+      "K:Ljava/lang/String;": "title",
+      "d:J": "TITLE_COLOR"
+    },
+    "methods": {}
+  },
+  "net/Tq": {
+    "fields": {},
+    "methods": {
+      "Q()I": "getSeed",
+      "l()I": "getMaxHealth",
+      "s()I": "getHealth",
+      "S()Ljava/lang/String;": "getName"
+    }
+  },
+  "net/kT": {
+    "fields": {},
+    "methods": {
+      "o()V": "initialize"
+    }
+  },
+  "net/T6": {
+    "fields": {
+      "Z:I": "size",
+      "M:I": "maxSize"
+    },
+    "methods": {
+      "O()I": "getSize",
+      "J(I)V": "add",
+      "W([I)V": "add",
+      "x()I": "getMaxSize",
+      "R(I)I": "get",
+      "k(II)V": "set",
+      "U(I)V": "setSize",
+      "i()V": "clear"
+    }
+  },
+  "net/GI": {
+    "fields": {
+      "a:Ljava/lang/String;": "SEPARATOR"
+    },
+    "methods": {
+      "U()I": "size"
+    }
+  },
+  "net/Vk": {
+    "fields": {
+      "b:J": "ITERATION_COUNT"
+    },
+    "methods": {
+      "e(Lnet/Gt;I)V": "checkList",
+      "s(Ljava/util/List;Ljava/util/List;I)V": "checkListSizes",
+      "s(Ljava/lang/String;)V": "log"
+    }
+  },
+  "net/G5": {
+    "fields": {
+      "b:Ljava/lang/Object;": "value"
+    },
+    "methods": {
+      "r()Ljava/lang/Object;": "getValue"
+    }
+  },
+  "net/Ux": {
+    "fields": {
+      "M:I": "scaleMode",
+      "X:I": "scale",
+      "l:Z": "center",
+      "k:I": "SCALE_MODE_STRETCH",
+      "K:I": "SCALE_MODE_FIXED",
+      "I:I": "SCALE_MODE_FULL",
+      "g:I": "DEFAULT_SCALE"
+    },
+    "methods": {
+      "G(II)V": "renderBackground",
+      "W(Ljava/lang/String;ILjava/util/Properties;)Ljava/lang/String;": "getProperty",
+      "h(Ljava/lang/String;)I": "parseScaleMode",
+      "U(Ljava/lang/String;I)I": "parseScale"
+    }
+  },
+  "net/kh": {
+    "fields": {
+      "x:I": "blockId"
+    },
+    "methods": {
+      "M(I)V": "addMetadata",
+      "d()I": "getBlockId"
+    }
+  },
+  "net/Vd": {
+    "fields": {},
+    "methods": {
+      "a([F[F[F)V": "multiplyMat4",
+      "p([F[F[F)V": "transformVec4",
+      "h([F[F)V": "invertMat4",
+      "K(Ljava/nio/FloatBuffer;Ljava/nio/FloatBuffer;[F[F)V": "invertMat4Buffer"
+    }
+  },
+  "net/Dh": {
+    "fields": {
+      "Y:I": "blockId"
+    },
+    "methods": {
+      "c()I": "getBlockId"
+    }
+  },
+  "net/TL": {
+    "fields": {},
+    "methods": {
+      "U()V": "updateExpressions"
+    }
+  },
+  "net/kQ": {
+    "fields": {},
+    "methods": {
+      "U(Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V": "logQuads",
+      "q(Ljava/lang/String;Lnet/minecraft/client/renderer/block/model/m;Ljava/lang/String;)V": "logQuad",
+      "u([ILjava/lang/String;)V": "logVertexData"
+    }
+  },
+  "net/Gl": {
+    "fields": {
+      "I:Ljava/lang/String;": "variableName",
+      "D:Ljava/lang/String;": "expression"
+    },
+    "methods": {
+      "Z()V": "evaluate"
+    }
+  },
+  "net/kI": {
+    "fields": {
+      "A:Ljava/util/Map;": "partIndexMap"
+    },
+    "methods": {
+      "q()Ljava/util/Map;": "getPartIndexMap"
+    }
+  },
+  "net/G": {
+    "fields": {
+      "O:Ljava/lang/String;": "partName",
+      "Z:Z": "isAttach"
+    },
+    "methods": {
+      "W()Z": "isAttach"
+    }
+  },
+  "net/kN": {
+    "fields": {
+      "S:Ljava/lang/String;": "expression"
+    },
+    "methods": {
+      "t()F": "getFieldValue",
+      "r(F)V": "setFieldValue"
+    }
+  },
+  "net/k_": {
+    "fields": {
+      "n:Ljava/lang/String;": "key"
+    },
+    "methods": {
+      "d(Lnet/minecraft/client/model/d;F)V": "setFloatForModelRenderer"
+    }
+  },
+  "net/T_": {
+    "fields": {
+      "I:Ljava/lang/String;": "entityName",
+      "S:Ljava/lang/String;": "basePath",
+      "n:F": "shadowSize"
+    },
+    "methods": {}
+  },
+  "net/To": {
+    "fields": {
+      "b:I": "CORNER_TOP_LEFT",
+      "N:I": "CORNER_TOP_RIGHT",
+      "M:I": "CORNER_BOTTOM_RIGHT",
+      "S:I": "CORNER_BOTTOM_LEFT",
+      "k:I": "CORNER_COUNT"
+    },
+    "methods": {
+      "d([IILnet/minecraft/client/renderer/texture/L;Lnet/minecraft/client/renderer/texture/L;IIIII)V": "remapVertexUV"
+    }
+  },
+  "net/T8": {
+    "fields": {
+      "Z:I": "baseTexture",
+      "a:I": "normalTexture",
+      "M:I": "specularTexture"
+    },
+    "methods": {}
+  },
+  "net/DA": {
+    "fields": {
+      "R:Ljava/lang/String;": "tagName",
+      "j:Z": "isInverted",
+      "X:I": "matchType",
+      "z:Ljava/lang/String;": "pattern",
+      "k:I": "hexColorMode",
+      "w:I": "MATCH_TYPE_EQUALS",
+      "V:I": "MATCH_TYPE_PATTERN",
+      "G:I": "MATCH_TYPE_IPATTERN",
+      "D:I": "MATCH_TYPE_REGEX",
+      "f:I": "MATCH_TYPE_IREGEX",
+      "h:Ljava/lang/String;": "PREFIX_PATTERN",
+      "p:Ljava/lang/String;": "PREFIX_IPATTERN",
+      "u:Ljava/lang/String;": "PREFIX_REGEX",
+      "P:Ljava/lang/String;": "PREFIX_IREGEX",
+      "g:I": "FORMAT_DECIMAL",
+      "S:I": "FORMAT_HEX",
+      "B:Ljava/lang/String;": "HEX_PREFIX"
+    },
+    "methods": {
+      "M(Ljava/lang/String;)Z": "matchesValue",
+      "m(Ljava/lang/String;Ljava/lang/String;)Z": "matchesWildcard",
+      "b(Ljava/lang/String;Ljava/lang/String;)Z": "matchesRegex",
+      "A(Lnet/minecraft/nbt/y;I)Ljava/lang/String;": "formatNbtValue"
+    }
+  },
+  "net/TD": {
+    "fields": {
+      "T:I": "textureId",
+      "I:I": "textureUnit",
+      "a:J": "DEFAULT_TEXTURE_UNIT"
+    },
+    "methods": {
+      "U()I": "getTextureId",
+      "f()I": "getGlTextureId",
+      "w()V": "deleteTexture",
+      "l()I": "getGlTextureTarget",
+      "c()I": "getTextureUnit",
+      "W(I)I": "xorshift32"
+    }
+  },
+  "net/GS": {
+    "fields": {
+      "F:Ljava/util/Map;": "partIndexMap"
+    },
+    "methods": {
+      "r()Ljava/util/Map;": "getPartIndexMap"
+    }
+  },
+  "net/Vy": {
+    "fields": {
+      "y:Z": "isEnabled",
+      "O:J": "windowStartTime",
+      "A:I": "errorCount",
+      "g:I": "suppressedCount",
+      "s:Z": "isSuppressing",
+      "L:Z": "allowNextError",
+      "D:J": "WINDOW_MS",
+      "c:I": "MAX_ERRORS"
+    },
+    "methods": {
+      "f()V": "updateSuppressionWindow"
+    }
+  },
+  "net/DQ": {
+    "fields": {
+      "b:Ljava/lang/String;": "TOOLTIP_SUFFIX"
+    },
+    "methods": {
+      "i()Z": "hasBorder"
+    }
+  },
+  "net/DJ": {
+    "fields": {
+      "I:Ljava/util/Set;": "orderedKeys"
+    },
+    "methods": {}
+  },
+  "_D": {
+    "fields": {
+      "a:Ljava/lang/String;": "TO_STRING_PREFIX"
+    },
+    "methods": {
+      "X(Ljava/lang/Object;)Z": "canEqual",
+      "A(Lnet/minecraft/network/play/Z;)V": "handlePacket"
+    }
+  },
+  "_X": {
+    "fields": {
+      "H:I": "sequence"
+    },
+    "methods": {
+      "o()I": "getSequence",
+      "h(Lnet/minecraft/network/play/Z;)V": "handlePacket"
+    }
+  },
+  "rW": {
+    "fields": {
+      "D:F": "targetYaw",
+      "q:F": "targetPitch"
+    },
+    "methods": {}
+  },
+  "net/US": {
+    "fields": {
+      "q:Ljava/util/Map;": "playerLayerMap",
+      "w:Z": "reloadEnabled",
+      "t:J": "lastReloadTime",
+      "b:J": "RELOAD_INTERVAL_MS"
+    },
+    "methods": {
+      "m(Lnet/minecraft/client/model/r;Lnet/minecraft/client/entity/Z;FF)V": "renderPlayerLayers",
+      "F(Ljava/lang/String;Lnet/UU;)V": "putPlayerLayerRenderer",
+      "o()Ljava/util/Map;": "getPlayerLayerMap"
+    }
+  },
+  "_u": {
+    "fields": {
+      "E:F": "eyeHeight",
+      "C:F": "prevEyeHeight",
+      "r:Z": "isInitialized",
+      "D:Z": "isSneakKeyForced",
+      "j:J": "lastUpdateTime"
+    },
+    "methods": {
+      "E()V": "applyWaterSneakGravity",
+      "M()Z": "isFlying",
+      "D()Z": "shouldPushOutOfBlocks",
+      "r()V": "updateEyeHeight",
+      "L()V": "updatePlayerHeight"
+    }
+  },
+  "net/m": {
+    "fields": {
+      "u:Z": "usePlayerSkin",
+      "m:I": "PART_BODY",
+      "P:I": "PART_HEAD",
+      "i:I": "PART_LEFT_ARM",
+      "E:I": "PART_RIGHT_ARM",
+      "Q:I": "PART_LEFT_LEG",
+      "f:I": "PART_RIGHT_LEG",
+      "a:I": "PART_CAPE",
+      "b:Ljava/lang/String;": "DEFAULT_TEXTURE_PATH"
+    },
+    "methods": {
+      "W(Lnet/minecraft/client/model/r;Lnet/minecraft/client/entity/Z;FF)V": "render",
+      "k()Z": "isUsePlayerSkin"
+    }
+  },
+  "net/ka": {
+    "fields": {
+      "e:Ljava/lang/String;": "playerName",
+      "W:Ljava/lang/String;": "TYPE_KEY"
+    },
+    "methods": {}
+  },
+  "net/UU": {
+    "fields": {
+      "k:Z": "isEnabled"
+    },
+    "methods": {
+      "B(Z)V": "setEnabled",
+      "n(Lnet/minecraft/client/model/r;Lnet/minecraft/client/entity/Z;FF)V": "render",
+      "s()Z": "isEnabled"
+    }
+  },
+  "net/U_": {
+    "fields": {
+      "J:I": "partIndex"
+    },
+    "methods": {
+      "k(Lnet/minecraft/client/model/r;F)V": "render"
+    }
+  },
+  "net/Gm": {
+    "fields": {
+      "x:J": "startTime",
+      "F:J": "elapsedTime"
+    },
+    "methods": {
+      "Y()V": "start",
+      "T()V": "stop",
+      "P()V": "reset"
+    }
+  },
+  "net/GT": {
+    "fields": {
+      "x:Ljava/util/Map;": "partIndexMap"
+    },
+    "methods": {
+      "p()Ljava/util/Map;": "getPartIndexMap"
+    }
+  },
+  "net/T9": {
+    "fields": {
+      "x:Ljava/util/Map;": "propertiesMap",
+      "h:Z": "isActive",
+      "g:Z": "isResolving",
+      "Y:Ljava/lang/String;": "EXT_PNG",
+      "T:Ljava/lang/String;": "EXT_PROPERTIES",
+      "U:Ljava/lang/String;": "PREFIX_TEXTURES_ENTITY",
+      "Z:Ljava/lang/String;": "PREFIX_TEXTURES_PAINTING",
+      "E:Ljava/lang/String;": "PREFIX_TEXTURES",
+      "F:Ljava/lang/String;": "PREFIX_OPTIFINE_RANDOM",
+      "w:Ljava/lang/String;": "PREFIX_MCPATCHER_MOB",
+      "K:Ljava/lang/String;": "PREFIX_HORSE"
+    },
+    "methods": {
+      "g(Lnet/minecraft/entity/t;Lnet/minecraft/world/e;)V": "updateEntity",
+      "I(Lnet/minecraft/entity/t;Lnet/minecraft/world/e;)V": "onEntityRemoved",
+      "s(Ljava/util/UUID;Lnet/minecraft/entity/passive/C;)V": "updateVillagerData",
+      "i(Lnet/minecraft/world/e;Lnet/minecraft/world/e;)V": "onWorldChanged",
+      "u(Ljava/lang/String;I)Ljava/lang/String;": "resolveHorseTexture",
+      "A(Ljava/lang/String;)Ljava/lang/String;": "toVanillaTexturePath",
+      "j(Ljava/lang/String;)Ljava/lang/String;": "stripVariantSuffix",
+      "A()V": "reload",
+      "o()V": "loadProperties",
+      "z(Ljava/lang/String;)V": "logInfo",
+      "R(Ljava/lang/String;)V": "logError"
+    }
+  },
+  "net/kd": {
+    "fields": {
+      "Q:Ljava/lang/String;": "name",
+      "O:Ljava/lang/String;": "basePath"
+    },
+    "methods": {
+      "i(Ljava/lang/String;)Z": "isValid",
+      "p()Z": "isEmpty"
+    }
+  },
+  "net/O": {
+    "fields": {
+      "C:I": "min",
+      "j:I": "max"
+    },
+    "methods": {
+      "l()I": "getMin",
+      "N()I": "getMax"
+    }
+  },
+  "net/l": {
+    "fields": {
+      "s:I": "textureUnit",
+      "F:I": "textureId"
+    },
+    "methods": {
+      "f()I": "getGlTextureId",
+      "w()V": "deleteTexture",
+      "l()I": "getGlTextureTarget",
+      "c()I": "getTextureUnit"
+    }
+  }
+}

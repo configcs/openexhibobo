@@ -1,0 +1,519 @@
+{
+  "net/Ul": {
+    "fields": {
+      "T9:Z": "FORGE_LOGGED",
+      "Wx:Z": "VANILLA_LOGGED"
+    },
+    "methods": {
+      "H(Lnet/VK;[Ljava/lang/Object;)V": "invokeStatic",
+      "h(Lnet/VK;[Ljava/lang/Object;)I": "invokeStaticInt",
+      "O(Lnet/VK;[Ljava/lang/Object;)F": "invokeStaticFloat",
+      "R(Lnet/VK;[Ljava/lang/Object;)D": "invokeStaticDouble",
+      "w(Lnet/VK;[Ljava/lang/Object;)Ljava/lang/String;": "invokeStaticString",
+      "o(Lnet/VK;[Ljava/lang/Object;)Ljava/lang/Object;": "invokeStaticObject",
+      "w(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)V": "invoke",
+      "Q(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)Z": "invokeBoolean",
+      "l(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)I": "invokeInt",
+      "Z(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)F": "invokeFloat",
+      "t(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)D": "invokeDouble",
+      "f(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)Ljava/lang/String;": "invokeString",
+      "h(Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)Ljava/lang/Object;": "invokeObject",
+      "J(Ljava/lang/Object;Lnet/Di;)Ljava/lang/Object;": "getFieldValue",
+      "l(Ljava/lang/Object;Lnet/Di;Z)Z": "getFieldBoolean",
+      "l(Lnet/T2;I)Ljava/lang/Object;": "getFieldValue",
+      "i(Ljava/lang/Object;Lnet/T2;I)Ljava/lang/Object;": "getFieldValue",
+      "T(Ljava/lang/Object;Lnet/Di;F)F": "getFieldFloat",
+      "n(Ljava/lang/Object;Lnet/Di;I)I": "getFieldInt",
+      "w(Ljava/lang/Object;Lnet/Di;J)J": "getFieldLong",
+      "N(Ljava/lang/Object;Lnet/Di;Ljava/lang/Object;)Z": "setFieldValue",
+      "a(Ljava/lang/Object;Lnet/Di;I)Z": "setFieldInt",
+      "S(Ljava/lang/Object;)Z": "postForgeEvent",
+      "u(Lnet/Ti;[Ljava/lang/Object;)Ljava/lang/Object;": "newInstance",
+      "e(ZLjava/lang/String;Lnet/VK;[Ljava/lang/Object;Ljava/lang/Object;)V": "logMethodResult",
+      "X(ZLjava/lang/String;Lnet/VK;[Ljava/lang/Object;)V": "logMethodCall",
+      "M(ZLjava/lang/String;Lnet/Di;Ljava/lang/Object;)V": "logFieldValue",
+      "D(Ljava/lang/Throwable;Ljava/lang/Object;Lnet/VK;[Ljava/lang/Object;)V": "handleMethodException",
+      "c(Ljava/lang/Throwable;Lnet/Ti;[Ljava/lang/Object;)V": "handleConstructorException",
+      "m(Ljava/lang/String;)Z": "logInfo",
+      "N(Ljava/lang/String;)Z": "logTask"
+    }
+  },
+  "net/GC": {
+    "fields": {
+      "m:Ljava/lang/String;": "className",
+      "W:Z": "initialized",
+      "a:Ljava/lang/String;": "NOT_PRESENT_MESSAGE"
+    },
+    "methods": {
+      "o()V": "resolve",
+      "Q(Ljava/lang/Object;)Z": "isInstance",
+      "c()Z": "exists"
+    }
+  },
+  "net/D1": {
+    "fields": {
+      "w:Ljava/lang/reflect/Field;": "targetField"
+    },
+    "methods": {}
+  },
+  "net/V7": {
+    "fields": {
+      "q:Ljava/lang/Object;": "ALLOW",
+      "T:Ljava/lang/Object;": "DENY",
+      "E:Ljava/lang/Object;": "DEFAULT"
+    },
+    "methods": {
+      "d(Lnet/minecraft/util/QZ;Ljava/lang/String;)V": "trackBrokenTexture",
+      "t(Ljava/lang/String;Ljava/lang/Object;)V": "setLaunchBlackboard"
+    }
+  },
+  "net/GA": {
+    "fields": {
+      "P:Z": "enabled"
+    },
+    "methods": {
+      "a()Z": "isEnabled",
+      "D()V": "updateEnabled",
+      "y(I)V": "markSpriteUsed",
+      "C()V": "clearUsedSprites",
+      "G(I)V": "markTextureBound",
+      "b()V": "clearBoundTextures"
+    }
+  },
+  "net/Gy": {
+    "fields": {},
+    "methods": {
+      "e()Z": "isOff",
+      "U()Z": "isFast",
+      "X(Ljava/lang/String;)Z": "setValue",
+      "V()Z": "isFancy",
+      "M()Z": "isDefault"
+    }
+  },
+  "net/U4": {
+    "fields": {
+      "t:I": "vertexSize",
+      "W:I": "offsetNormal",
+      "A:I": "offsetUV",
+      "X:I": "offsetUVCenter",
+      "m:Z": "hasNormal",
+      "I:Z": "hasTangent",
+      "r:Z": "hasUV",
+      "K:Z": "hasMidUV",
+      "d:I": "entityDataIndex"
+    },
+    "methods": {
+      "a(J)V": "pushEntity",
+      "d()V": "popEntity",
+      "k(Lnet/minecraft/client/renderer/se;I)V": "calcQuadNormalTangent",
+      "i(Lnet/minecraft/block/state/j;Lnet/minecraft/util/h;Lnet/minecraft/world/w;Lnet/minecraft/client/renderer/se;)V": "pushEntity",
+      "W(Lnet/minecraft/client/renderer/se;[I)V": "fillEntityDataArray",
+      "L(Lnet/minecraft/client/renderer/se;Ljava/nio/ByteBuffer;)V": "fillEntityDataBuffer",
+      "C(IIILnet/minecraft/client/renderer/se;)V": "drawArrays"
+    }
+  },
+  "rw": {
+    "fields": {
+      "X:I": "sequence",
+      "E:Z": "active"
+    },
+    "methods": {
+      "u()Z": "isTracking",
+      "w(Z)V": "setActive",
+      "c(Lnet/minecraft/util/h;Lnet/minecraft/block/state/j;Lnet/minecraft/client/entity/a;)V": "retainKnownServerState",
+      "F()V": "reset",
+      "r()Z": "isPredictionEnabled",
+      "L()I": "getSequence",
+      "o(ILnet/minecraft/client/multiplayer/R;)V": "acknowledgeBlockChanges",
+      "y(I)V": "setSequence"
+    }
+  },
+  "_N": {
+    "fields": {
+      "l:I": "sequence"
+    },
+    "methods": {
+      "k(I)V": "setSequence",
+      "g(Ljava/lang/Object;)Z": "canEqual",
+      "Z(Lnet/minecraft/network/play/Z;)V": "handlePacket",
+      "R()I": "getSequence"
+    }
+  },
+  "net/Z": {
+    "fields": {
+      "a:I": "type",
+      "U:Ljava/lang/String;": "name",
+      "O:Ljava/lang/String;": "value",
+      "Z:Ljava/lang/String;": "sourceLine",
+      "N:I": "TYPE_UNIFORM",
+      "X:I": "TYPE_ATTRIBUTE",
+      "f:I": "TYPE_CONST_INT",
+      "j:I": "TYPE_CONST_FLOAT",
+      "e:I": "TYPE_CONST_BOOL",
+      "H:I": "TYPE_PROPERTY",
+      "k:I": "TYPE_EXTENSION",
+      "C:I": "TYPE_CONST_VEC4"
+    },
+    "methods": {
+      "B()Z": "isConstBool",
+      "a(Ljava/lang/String;)Z": "isConstIntSuffix",
+      "h()F": "parseFloatValue",
+      "l(Ljava/lang/String;Z)Z": "isConstBoolSuffixValue",
+      "N()Z": "isConstVec4",
+      "G(Ljava/lang/String;Ljava/lang/String;)Z": "isPropertyNamedValue",
+      "u(Ljava/lang/String;Ljava/lang/String;)Z": "isConstBoolNamedAny",
+      "D()I": "parseIntValue",
+      "Z(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Z": "isConstBoolNamedAny3Value",
+      "i(Ljava/lang/String;)Z": "isConstFloatNamed",
+      "c(Ljava/lang/String;)Z": "isConstBoolNamed",
+      "v()Z": "isUniform",
+      "I(Ljava/lang/String;)Z": "isConstIntNamed",
+      "s(Ljava/lang/String;)Z": "isAttributeNamed",
+      "U()I": "getType",
+      "T(Ljava/lang/String;)Z": "isConstBoolSuffix",
+      "K()Z": "parseBooleanValue",
+      "h(Ljava/lang/String;)Z": "isUniformNamed",
+      "w()Z": "isConstInt",
+      "l()Z": "isProperty",
+      "E()Z": "isAttribute",
+      "R(Ljava/lang/String;)Z": "isExtensionNamed",
+      "R(Ljava/lang/String;Ljava/lang/String;Z)Z": "isConstBoolNamedAnyValue",
+      "Z(Ljava/lang/String;)Z": "isPropertyNamed",
+      "y(Ljava/lang/String;Z)Z": "isConstBoolNamedValue",
+      "X(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z": "isConstBoolNamedAny3",
+      "e(Ljava/lang/String;)Z": "isConstVec4Suffix",
+      "L()Z": "isExtension",
+      "W()Z": "isConstFloat"
+    }
+  },
+  "net/VY": {
+    "fields": {
+      "K:I": "precedence",
+      "w:Ljava/lang/String;": "symbol",
+      "A:Ljava/util/Map;": "FUNCTION_MAP",
+      "c:J": "TICKS_PER_DAY"
+    },
+    "methods": {
+      "B([Lnet/f;)F": "evaluateFloat",
+      "a()I": "getPrecedence",
+      "y([Lnet/f;)I": "computeParameterCount",
+      "a([Lnet/f;)F": "computeMin",
+      "e([Lnet/f;)F": "computeMax",
+      "Z([Lnet/f;I)F": "computeFloatArg"
+    }
+  },
+  "net/E": {
+    "fields": {},
+    "methods": {
+      "S(I)V": "bindProgram",
+      "i()V": "reset",
+      "S()V": "updateUniforms",
+      "s()V": "runCallbacks"
+    }
+  },
+  "net/Dn": {
+    "fields": {
+      "a:Ljava/lang/String;": "SUFFIX"
+    },
+    "methods": {
+      "j()Z": "evaluate"
+    }
+  },
+  "net/o": {
+    "fields": {
+      "a:Ljava/lang/String;": "SUFFIX"
+    },
+    "methods": {}
+  },
+  "net/Dz": {
+    "fields": {
+      "g:I": "cacheId",
+      "a:Ljava/lang/String;": "SUFFIX"
+    },
+    "methods": {
+      "i([Lnet/f;I)F": "computeFloatArg"
+    }
+  },
+  "net/G1": {
+    "fields": {
+      "J:Ljava/util/Map;": "macros"
+    },
+    "methods": {}
+  },
+  "net/A": {
+    "fields": {
+      "T:Ljava/lang/String;": "prefix"
+    },
+    "methods": {
+      "z()Ljava/lang/String;": "getOsMacro",
+      "M()Ljava/lang/String;": "getVendorMacro",
+      "E()Ljava/lang/String;": "getRendererMacro",
+      "e()Ljava/lang/String;": "getSystemMacros",
+      "I()Ljava/lang/String;": "getConfigMacros",
+      "i(Ljava/lang/StringBuilder;Ljava/lang/String;I)V": "appendIntMacro",
+      "r(Ljava/lang/StringBuilder;Ljava/lang/String;F)V": "appendFloatMacro",
+      "j(Ljava/lang/StringBuilder;Ljava/lang/String;)V": "appendFlagMacro"
+    }
+  },
+  "net/Vj": {
+    "fields": {
+      "s:Ljava/lang/String;": "name",
+      "m:Ljava/lang/String;": "description",
+      "Y:Ljava/lang/String;": "value",
+      "C:Ljava/lang/String;": "defaultValue",
+      "g:Z": "enabled",
+      "Z:Z": "visible",
+      "w:Ljava/lang/String;": "COLOR_GREEN",
+      "W:Ljava/lang/String;": "COLOR_RED",
+      "i:Ljava/lang/String;": "COLOR_BLUE"
+    },
+    "methods": {
+      "s()Ljava/lang/String;": "getDescriptionText",
+      "J(Z)V": "setVisible",
+      "p()V": "prevValue",
+      "E(Z)V": "setEnabled",
+      "y()Ljava/lang/String;": "getDisplayName",
+      "j()V": "resetValue",
+      "t([Ljava/lang/String;)V": "addPaths",
+      "L()Z": "isSwitchOption",
+      "T()V": "nextValue",
+      "H(Ljava/lang/String;)Z": "setValue",
+      "k(Ljava/lang/String;)Z": "matchesOptionLine",
+      "p(F)V": "setValueFraction",
+      "j(Ljava/lang/String;)Ljava/lang/String;": "getValueText",
+      "x(Ljava/lang/String;)Ljava/lang/String;": "getValueColor",
+      "R()Z": "isEnabled",
+      "G()Z": "isVisible",
+      "h()Z": "isValueChanged",
+      "s()F": "getValueFraction",
+      "M()Ljava/lang/String;": "getSourceLine",
+      "l(Ljava/lang/String;)Z": "isValidValue",
+      "Q(Ljava/lang/String;)Z": "matchesConditionLine",
+      "r(Ljava/lang/String;[Ljava/lang/String;)I": "getValueIndex"
+    }
+  },
+  "net/GF": {
+    "fields": {},
+    "methods": {
+      "j()Z": "evaluate"
+    }
+  },
+  "net/VO": {
+    "fields": {
+      "V:Ljava/lang/String;": "type"
+    },
+    "methods": {
+      "k(Ljava/lang/String;)Z": "matchesOptionLine",
+      "M()Ljava/lang/String;": "getSourceLine"
+    }
+  },
+  "net/v": {
+    "fields": {
+      "U:I": "componentIndex",
+      "B:I": "subIndex"
+    },
+    "methods": {}
+  },
+  "net/Vz": {
+    "fields": {
+      "Q:Ljava/lang/String;": "PROFILE_NAME",
+      "J:Ljava/lang/String;": "CUSTOM_PROFILE"
+    },
+    "methods": {
+      "s()Ljava/lang/String;": "getDescriptionText",
+      "y()Ljava/lang/String;": "getDisplayName",
+      "T()V": "nextValue",
+      "U()V": "prevValue",
+      "j(Ljava/lang/String;)Ljava/lang/String;": "getValueText",
+      "x(Ljava/lang/String;)Ljava/lang/String;": "getValueColor",
+      "k()V": "resetValue",
+      "q([Lnet/Vm;[Lnet/Vj;)Ljava/lang/String;": "computeProfileName",
+      "R([Lnet/Vm;[Lnet/Vj;Z)Ljava/lang/String;": "computeProfileName"
+    }
+  },
+  "net/V2": {
+    "fields": {},
+    "methods": {
+      "L()Z": "isSwitchOption",
+      "k(Ljava/lang/String;)Z": "matchesOptionLine",
+      "j(Ljava/lang/String;)Ljava/lang/String;": "getValueText",
+      "x(Ljava/lang/String;)Ljava/lang/String;": "getValueColor",
+      "M()Ljava/lang/String;": "getSourceLine",
+      "Q(Ljava/lang/String;)Z": "matchesConditionLine",
+      "t(Ljava/lang/String;)Z": "parseBoolean"
+    }
+  },
+  "net/Vq": {
+    "fields": {},
+    "methods": {
+      "k(Ljava/lang/String;)Z": "matchesOptionLine",
+      "j(Ljava/lang/String;)Ljava/lang/String;": "getValueText",
+      "x(Ljava/lang/String;)Ljava/lang/String;": "getValueColor",
+      "M()Ljava/lang/String;": "getSourceLine"
+    }
+  },
+  "net/Vm": {
+    "fields": {
+      "z:Ljava/lang/String;": "name",
+      "g:Ljava/util/Map;": "optionValues",
+      "K:Ljava/util/Set;": "disabledPrograms"
+    },
+    "methods": {
+      "H(Ljava/lang/String;)V": "disableProgram",
+      "v([Lnet/Vj;)V": "applyOptions",
+      "j(Ljava/lang/String;)Z": "isProgramDisabled",
+      "B(Ljava/lang/String;)Ljava/lang/String;": "getOptionValue",
+      "p(Ljava/lang/String;)V": "enableProgram",
+      "s(Ljava/lang/String;Ljava/lang/String;)V": "setOptionValue"
+    }
+  },
+  "net/Vc": {
+    "fields": {
+      "G:I": "selectedIndex",
+      "O:J": "lastClickTime",
+      "c:J": "TEXT_COLOR"
+    },
+    "methods": {
+      "E()V": "refresh",
+      "l()I": "getSelectedIndex",
+      "n(I)V": "selectShaderPack"
+    }
+  },
+  "net/Gw": {
+    "fields": {},
+    "methods": {
+      "q()V": "close",
+      "u(Ljava/lang/String;)Z": "isDirectory"
+    }
+  },
+  "net/TV": {
+    "fields": {
+      "c:I": "packIndex"
+    },
+    "methods": {}
+  },
+  "net/Dx": {
+    "fields": {
+      "O:I": "index",
+      "f:Ljava/lang/String;": "name",
+      "p:I": "programId",
+      "t:I": "objectId",
+      "I:Ljava/lang/String;": "drawBuffers",
+      "F:I": "mipmapEnabled",
+      "A:I": "countInstances"
+    },
+    "methods": {
+      "O()I": "getIndex",
+      "p(I)V": "setObjectId",
+      "g()I": "getMipmapEnabled",
+      "W()V": "resetStates",
+      "X(I)V": "setProgramId",
+      "L()Ljava/lang/String;": "getResolvedName",
+      "F()V": "resetProgramIds",
+      "F(I)V": "setCountInstances",
+      "G()V": "resetProperties",
+      "Y(I)V": "setMipmapEnabled",
+      "B()I": "getCountInstances",
+      "o()I": "getObjectId",
+      "C()I": "getProgramId"
+    }
+  },
+  "net/k4": {
+    "fields": {
+      "j:Ljava/util/List;": "programs"
+    },
+    "methods": {
+      "P()I": "getProgramCount"
+    }
+  },
+  "net/G_": {
+    "fields": {
+      "H:I": "defaultValue",
+      "l:Ljava/lang/String;": "name",
+      "Z:Ljava/lang/String;": "label",
+      "I:I": "valueIndex"
+    },
+    "methods": {
+      "B()V": "reset",
+      "w()I": "getValueIndex",
+      "x()Ljava/lang/String;": "getValueText",
+      "h(I)V": "setValueIndex",
+      "X(Ljava/lang/String;)Z": "setValue",
+      "D(Z)V": "cycleValue",
+      "E()Ljava/lang/String;": "getConfigValue"
+    }
+  },
+  "net/Tg": {
+    "fields": {
+      "s:Ljava/lang/String;": "texturePath"
+    },
+    "methods": {}
+  },
+  "net/Vs": {
+    "fields": {
+      "T:Ljava/lang/String;": "name",
+      "m:I": "programId",
+      "n:I": "INVALID_LOCATION",
+      "d:I": "PENDING_LOCATION"
+    },
+    "methods": {
+      "D()V": "invalidateLocation",
+      "X(I)V": "ensureCapacity",
+      "q()Z": "isValid",
+      "x(I)V": "setProgram",
+      "Y()V": "reset",
+      "H()I": "getLocation",
+      "X()I": "getProgramId",
+      "K()V": "resetState",
+      "x()V": "invalidateOnGlError",
+      "I()V": "ensureLocationCacheSize"
+    }
+  },
+  "net/VJ": {
+    "fields": {
+      "P:F": "UNSET_AMOUNT"
+    },
+    "methods": {
+      "X(I)V": "ensureCapacity",
+      "E(F)V": "setAmount",
+      "Y()V": "reset",
+      "n()F": "getAmount"
+    }
+  },
+  "net/VL": {
+    "fields": {
+      "S:F": "UNSET_AMOUNT"
+    },
+    "methods": {
+      "X(I)V": "ensureCapacity",
+      "Y()V": "reset",
+      "F(FF)V": "setAmount"
+    }
+  },
+  "net/Dv": {
+    "fields": {
+      "w:F": "UNSET_AMOUNT"
+    },
+    "methods": {
+      "X(I)V": "ensureCapacity",
+      "Y()V": "reset",
+      "Z(FFFF)V": "setAmount"
+    }
+  },
+  "net/Dc": {
+    "fields": {
+      "W:I": "UNSET_VALUE"
+    },
+    "methods": {
+      "X(I)V": "ensureCapacity",
+      "Y()V": "reset",
+      "P(IIII)V": "setValue"
+    }
+  },
+  "net/Ty": {
+    "fields": {
+      "v:Ljava/util/Map;": "variables"
+    },
+    "methods": {}
+  }
+}

@@ -1,0 +1,445 @@
+{
+ "t7": {
+  "mapped": "client/command/ApiCommand",
+  "generic_fields": {
+   "c:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tA": {
+  "mapped": "client/command/ColorPaletteDebug",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update",
+   "Z()V": "update",
+   "x()V": "update_2"
+  }
+ },
+ "tG": {
+  "mapped": "client/command/Command",
+  "generic_fields": {
+   "a:Ljava/lang/String;": "text",
+   "O:Ljava/lang/String;": "text_2"
+  },
+  "generic_methods": {
+   "H()V": "update",
+   "Z(Ljava/lang/String;)Z": "isString",
+   "f()V": "update_2",
+   "c(Ljava/lang/String;)V": "processString",
+   "y()Ljava/lang/String;": "getString"
+  }
+ },
+ "tp": {
+  "mapped": "client/command/CopyName",
+  "generic_fields": {
+   "c:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "yS": {
+  "mapped": "client/command/ICommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tH": {
+  "mapped": "client/command/Ign",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tx": {
+  "mapped": "client/command/InspectCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tl": {
+  "mapped": "client/command/IrcChatCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tP": {
+  "mapped": "client/command/LoadCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tZ": {
+  "mapped": "client/command/MouseDebug",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "ta": {
+  "mapped": "client/command/Plugins",
+  "generic_fields": {
+   "B:Z": "flag",
+   "d:J": "TIME"
+  },
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tq": {
+  "mapped": "client/command/RawInputCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tb": {
+  "mapped": "client/command/SaveCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tN": {
+  "mapped": "client/command/Say",
+  "generic_fields": {
+   "c:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "tX": {
+  "mapped": "client/command/SpotifyCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update",
+   "p(Ljava/lang/String;)V": "processString",
+   "m(Ljava/lang/String;)V": "processString_2",
+   "e()V": "update",
+   "Q()V": "update_2",
+   "M(Ljava/lang/String;)Ljava/lang/String;": "computeString"
+  }
+ },
+ "t6": {
+  "mapped": "client/command/WaypointCommand",
+  "generic_fields": {},
+  "generic_methods": {
+   "O([Ljava/lang/String;)V": "update"
+  }
+ },
+ "HW": {
+  "mapped": "client/event/AimEvent",
+  "generic_fields": {
+   "Q:F": "amount",
+   "C:F": "amount_2",
+   "J:F": "amount_3",
+   "y:F": "amount_4"
+  },
+  "generic_methods": {
+   "e(FFFF)V": "update"
+  }
+ },
+ "HJ": {
+  "mapped": "client/event/AttackEvent",
+  "generic_fields": {
+   "S:Z": "flag"
+  },
+  "generic_methods": {
+   "m()Z": "isFlag",
+   "K(Lnet/minecraft/entity/t;Z)V": "update",
+   "I()Z": "checkFlag"
+  }
+ },
+ "He": {
+  "mapped": "client/event/BlockAnimationEvent",
+  "generic_fields": {
+   "W:Z": "flag",
+   "b:F": "amount"
+  },
+  "generic_methods": {
+   "Q()Z": "isFlag",
+   "L(ZF)V": "update"
+  }
+ },
+ "Ha": {
+  "mapped": "client/event/BlockBoundsEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "U(Lnet/minecraft/block/x;Lnet/minecraft/util/h;Lnet/minecraft/util/Qm;)V": "update"
+  }
+ },
+ "HT": {
+  "mapped": "client/event/BlockCollisionEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "D(Lnet/minecraft/block/x;Lnet/minecraft/util/h;Lnet/minecraft/util/Qm;)V": "update"
+  }
+ },
+ "Hb": {
+  "mapped": "client/event/BlockDamageEvent",
+  "generic_fields": {
+   "L:F": "amount"
+  },
+  "generic_methods": {
+   "w(Lnet/minecraft/util/h;Lnet/minecraft/util/QW;F)V": "update"
+  }
+ },
+ "Hz": {
+  "mapped": "client/event/BlockPlaceEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "CV": {
+  "mapped": "client/event/BooleanEvent",
+  "generic_fields": {
+   "a:Z": "flag"
+  },
+  "generic_methods": {
+   "z(Z)V": "update",
+   "d(Z)V": "setFlag",
+   "o()Z": "isFlag"
+  }
+ },
+ "HC": {
+  "mapped": "client/event/BooleanValueEvent",
+  "generic_fields": {
+   "u:Z": "flag"
+  },
+  "generic_methods": {
+   "n(Z)V": "setFlag",
+   "P()Z": "isFlag",
+   "J(Z)V": "update"
+  }
+ },
+ "Hq": {
+  "mapped": "client/event/ChatEvent",
+  "generic_fields": {
+   "n:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "Q(Ljava/lang/String;)V": "processString"
+  }
+ },
+ "HR": {
+  "mapped": "client/event/DoubleValueEvent",
+  "generic_fields": {
+   "y:D": "val"
+  },
+  "generic_methods": {
+   "u(D)V": "update"
+  }
+ },
+ "HF": {
+  "mapped": "client/event/EntityRenderEvent",
+  "generic_fields": {
+   "w:D": "val",
+   "G:D": "val_2",
+   "P:D": "val_3"
+  },
+  "generic_methods": {
+   "C(Lnet/minecraft/entity/t;DDD)V": "update"
+  }
+ },
+ "HY": {
+  "mapped": "client/event/Event",
+  "generic_fields": {
+   "A:Z": "flag"
+  },
+  "generic_methods": {
+   "N()V": "update",
+   "w()Z": "isFlag",
+   "y(Z)V": "setFlag"
+  }
+ },
+ "U2": {
+  "mapped": "client/event/EventListener",
+  "generic_fields": {},
+  "generic_methods": {
+   "u()I": "getInt"
+  }
+ },
+ "y1": {
+  "mapped": "client/event/EventListenerList",
+  "generic_fields": {
+   "G:Ljava/util/List;": "list"
+  },
+  "generic_methods": {
+   "w(LHY;)V": "handleValue",
+   "d()Ljava/util/List;": "getList"
+  }
+ },
+ "Cy": {
+  "mapped": "client/event/GameTickEvent",
+  "generic_fields": {
+   "G:Z": "flag"
+  },
+  "generic_methods": {
+   "O()Z": "isFlag",
+   "r(Ljava/lang/Boolean;)V": "processBoolean"
+  }
+ },
+ "HD": {
+  "mapped": "client/event/KeyPressEvent",
+  "generic_fields": {
+   "X:I": "value"
+  },
+  "generic_methods": {
+   "O(I)V": "setValue",
+   "S(I)V": "update",
+   "J()I": "getValue"
+  }
+ },
+ "CG": {
+  "mapped": "client/event/MotionUpdateEvent",
+  "generic_fields": {
+   "f:Z": "flag"
+  },
+  "generic_methods": {
+   "j()Z": "checkFlag",
+   "b()Z": "isFlag",
+   "I(Z)V": "update"
+  }
+ },
+ "H2": {
+  "mapped": "client/event/MouseButtonEvent",
+  "generic_fields": {
+   "m:I": "value",
+   "s:Z": "flag"
+  },
+  "generic_methods": {
+   "v()I": "getValue",
+   "s(IZ)V": "update",
+   "t()Z": "checkFlag",
+   "c()Z": "isFlag",
+   "Z(I)V": "setValue",
+   "D(Z)V": "setFlag"
+  }
+ },
+ "CE": {
+  "mapped": "client/event/MouseEvent",
+  "generic_fields": {
+   "I:I": "value",
+   "z:I": "value_2"
+  },
+  "generic_methods": {
+   "F(I)I": "computeInt",
+   "H(II)V": "update",
+   "B()I": "getValue"
+  }
+ },
+ "H4": {
+  "mapped": "client/event/MoveEvent",
+  "generic_fields": {
+   "Y:D": "val",
+   "m:D": "val_2",
+   "w:D": "val_3"
+  },
+  "generic_methods": {
+   "m(DDD)V": "update"
+  }
+ },
+ "C9": {
+  "mapped": "client/event/MovementEvent",
+  "generic_fields": {
+   "H:D": "val",
+   "h:D": "val_2",
+   "E:Z": "flag",
+   "F:Z": "flag_2"
+  },
+  "generic_methods": {
+   "F(Z)V": "setFlag",
+   "E(ZDD)V": "update",
+   "h()Z": "isFlag",
+   "m(ZD)V": "update",
+   "t()Z": "isFlag_2"
+  }
+ },
+ "Hn": {
+  "mapped": "client/event/MovementInputEvent",
+  "generic_fields": {
+   "h:F": "amount",
+   "I:F": "amount_2",
+   "Z:Z": "flag",
+   "g:Z": "flag_2",
+   "V:D": "val"
+  },
+  "generic_methods": {
+   "R(Z)V": "setFlag",
+   "o()Z": "isFlag_2",
+   "z()Z": "isFlag",
+   "d(Z)V": "setFlag_2",
+   "c(FFZZD)V": "update"
+  }
+ },
+ "HS": {
+  "mapped": "client/event/PacketEvent",
+  "generic_fields": {
+   "g:Z": "flag"
+  },
+  "generic_methods": {
+   "D()Z": "isFlag",
+   "i(Lnet/minecraft/network/y;Z)V": "update",
+   "l()Z": "checkFlag"
+  }
+ },
+ "H6": {
+  "mapped": "client/event/PlayerMotionEvent",
+  "generic_fields": {
+   "C:Z": "flag",
+   "p:F": "amount",
+   "N:F": "amount_2",
+   "P:D": "val",
+   "k:Z": "flag_2",
+   "Z:Z": "flag_3",
+   "t:Z": "flag_4"
+  },
+  "generic_methods": {
+   "R()Z": "isFlag_4",
+   "h(DFFZ)V": "update",
+   "n()Z": "isFlag_2",
+   "N()V": "update",
+   "k()Z": "checkFlag",
+   "l()Z": "isFlag",
+   "Q()Z": "isFlag_3"
+  }
+ },
+ "HL": {
+  "mapped": "client/event/PostTickEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "H8": {
+  "mapped": "client/event/PreLivingUpdateEvent",
+  "generic_fields": {},
+  "generic_methods": {
+   "N()V": "update"
+  }
+ },
+ "Hi": {
+  "mapped": "client/event/ReachEvent",
+  "generic_fields": {
+   "L:D": "val"
+  },
+  "generic_methods": {
+   "J(D)V": "update"
+  }
+ },
+ "HM": {
+  "mapped": "client/event/Render2DEvent",
+  "generic_fields": {
+   "U:F": "amount"
+  },
+  "generic_methods": {}
+ }
+}

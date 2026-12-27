@@ -1,0 +1,203 @@
+{
+ "Vg": {
+  "mapped": "exhibition/module/impl/render/Chams",
+  "generic_fields": {},
+  "generic_methods": {
+   "h()Z": "checkFlag",
+   "J()Z": "checkFlag_2",
+   "k()V": "update"
+  }
+ },
+ "Vw": {
+  "mapped": "exhibition/module/impl/render/Crosshair",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "m:Ljava/lang/String;": "text_2",
+   "v:Ljava/lang/String;": "text_3",
+   "E:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {
+   "J()Z": "checkFlag"
+  }
+ },
+ "VI": {
+  "mapped": "exhibition/module/impl/render/ESP2D",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "O2:Ljava/lang/String;": "text_2",
+   "W:Ljava/lang/String;": "text_3",
+   "Or:Ljava/lang/String;": "text_4",
+   "m:Ljava/lang/String;": "text_5",
+   "O_:Ljava/lang/String;": "text_6",
+   "Og:Ljava/lang/String;": "text_7",
+   "v:Ljava/lang/String;": "text_8",
+   "Oa:Ljava/lang/String;": "text_9",
+   "E:Ljava/lang/String;": "text_10",
+   "OF:Ljava/lang/String;": "text_11",
+   "Op:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "T(Lnet/minecraft/item/aM;Lnet/minecraft/client/resources/model/l;DDI)V": "update",
+   "p(DDDDI)V": "update",
+   "U(Lnet/minecraft/entity/t;Lnet/minecraft/client/gui/Z;DDDD)V": "update",
+   "M(I)Ljava/lang/String;": "computeString",
+   "x()V": "update",
+   "Y()V": "render"
+  }
+ },
+ "VZ": {
+  "mapped": "exhibition/module/impl/render/Freecam",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "m:I": "value",
+   "v:F": "amount",
+   "W:F": "amount_2",
+   "JF:D": "val",
+   "JJ:D": "val_2",
+   "JT:D": "val_3"
+  },
+  "generic_methods": {
+   "v(LHS;Lnet/minecraft/entity/player/s;)V": "update",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "V(Lnet/minecraft/entity/player/s;FF)V": "update",
+   "N()D": "getDouble"
+  }
+ },
+ "Va": {
+  "mapped": "exhibition/module/impl/render/Lines",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "v:Ljava/lang/String;": "text_2",
+   "m:Ljava/lang/String;": "text_3",
+   "E:Ljava/lang/String;": "text_4"
+  },
+  "generic_methods": {}
+ },
+ "Vq": {
+  "mapped": "exhibition/module/impl/render/MoreParticles",
+  "generic_fields": {},
+  "generic_methods": {
+   "j()I": "getInt",
+   "P()I": "getInt_2"
+  }
+ },
+ "VN": {
+  "mapped": "exhibition/module/impl/render/Nametags",
+  "generic_fields": {
+   "Iy:Ljava/util/List;": "list",
+   "Ic:Ljava/util/Map;": "map",
+   "D:Ljava/lang/String;": "text",
+   "If:Ljava/lang/String;": "text_2",
+   "Iw:Ljava/lang/String;": "text_3",
+   "W:Ljava/lang/String;": "text_4",
+   "Im:Lql;": "mode"
+  },
+  "generic_methods": {
+   "Y(I)Ljava/lang/String;": "computeString",
+   "k(Ljava/lang/String;II)V": "render",
+   "o()V": "update",
+   "m()V": "update_2",
+   "D()V": "update_3",
+   "O(Lnet/minecraft/entity/player/s;DDD)V": "render",
+   "h(Lnet/minecraft/item/aM;II)V": "update",
+   "i(Lnet/minecraft/item/aM;II)V": "update_2"
+  }
+ },
+ "V5": {
+  "mapped": "exhibition/module/impl/render/Outline",
+  "generic_fields": {
+   "m:LyO;": "width",
+   "v:Z": "flag",
+   "W:I": "value"
+  },
+  "generic_methods": {}
+ },
+ "VT": {
+  "mapped": "exhibition/module/impl/render/SilentView",
+  "generic_fields": {
+   "v:F": "amount",
+   "E:F": "amount_2",
+   "m:F": "amount_3",
+   "D:F": "amount_4",
+   "W:Z": "flag",
+   "E0:F": "amount_5",
+   "E7:F": "amount_6"
+  },
+  "generic_methods": {
+   "W()Z": "checkFlag",
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "P(F)F": "computeFloat",
+   "h(F)F": "computeFloat_2",
+   "O()Z": "checkFlag_2"
+  }
+ },
+ "Vx": {
+  "mapped": "exhibition/module/impl/render/SpookySkeltal",
+  "generic_fields": {
+   "m:Ljava/util/Map;": "map"
+  },
+  "generic_methods": {
+   "c()V": "update",
+   "C(Lnet/minecraft/entity/player/s;Lnet/minecraft/client/model/L;)V": "update"
+  }
+ },
+ "V6": {
+  "mapped": "exhibition/module/impl/render/Tags",
+  "generic_fields": {},
+  "generic_methods": {
+   "w(Lnet/minecraft/entity/player/s;DDD)V": "render",
+   "V(Lnet/minecraft/item/aM;II)V": "update",
+   "k(Lnet/minecraft/item/aM;II)V": "update_2"
+  }
+ },
+ "V4": {
+  "mapped": "exhibition/module/impl/render/TestRearCamera",
+  "generic_fields": {
+   "m:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {
+   "X()V": "update_3"
+  }
+ },
+ "VF": {
+  "mapped": "exhibition/module/impl/render/Waypoints",
+  "generic_fields": {
+   "m:D": "val",
+   "W:Ljava/util/Map;": "map",
+   "OJ:Ljava/lang/String;": "text",
+   "E:Ljava/lang/String;": "text_2",
+   "D:Z": "flag"
+  },
+  "generic_methods": {
+   "d()V": "update",
+   "T()V": "update_2",
+   "H(DDDLd;)V": "render",
+   "o(DDDD)F": "computeFloat"
+  }
+ },
+ "VS": {
+  "mapped": "exhibition/module/impl/render/Weather",
+  "generic_fields": {
+   "v:Ljava/lang/String;": "text"
+  },
+  "generic_methods": {}
+ },
+ "VR": {
+  "mapped": "exhibition/module/impl/render/Xray",
+  "generic_fields": {
+   "D:Ljava/lang/String;": "text",
+   "E:Ljava/lang/String;": "text_2",
+   "v:Ljava/lang/String;": "text_3",
+   "Ma:I": "value",
+   "W:Ljava/util/List;": "list",
+   "db:J": "TIME"
+  },
+  "generic_methods": {
+   "X()V": "update_3",
+   "M()V": "update_4",
+   "P()I": "getValue"
+  }
+ }
+}

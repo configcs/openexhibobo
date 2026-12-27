@@ -1,0 +1,118 @@
+{
+  "net/W": {
+    "fields": {
+      "g:Z": "reloadPending",
+      "r:I": "NO_MAPPING"
+    },
+    "methods": {
+      "T(I)I": "mapItemId",
+      "e()V": "processPendingReload",
+      "J(Ljava/util/List;)V": "processResourcePacks",
+      "D(Ljava/io/InputStream;Ljava/lang/String;Ljava/util/List;)V": "parseItemMappings",
+      "E(Ljava/util/List;II)V": "putMapping",
+      "Q()V": "reset"
+    }
+  },
+  "net/Gr": {
+    "fields": {
+      "D:Ljava/lang/String;": "PREFIX"
+    },
+    "methods": {
+      "D(Ljava/lang/String;)V": "error",
+      "M(Ljava/lang/String;)V": "warn",
+      "p(Ljava/lang/String;)V": "info",
+      "A(Ljava/lang/String;)V": "debug",
+      "I(Ljava/lang/String;[Ljava/lang/Object;)V": "error",
+      "V(Ljava/lang/String;[Ljava/lang/Object;)V": "warn",
+      "F(Ljava/lang/String;[Ljava/lang/Object;)V": "info",
+      "j(Ljava/lang/String;[Ljava/lang/Object;)V": "debug"
+    }
+  },
+  "net/Vl": {
+    "fields": {},
+    "methods": {
+      "Y(Lnet/minecraft/client/renderer/culling/b;DDD)V": "setCameraPosition",
+      "m(Lnet/minecraft/client/renderer/sF;Lnet/minecraft/entity/t;DLnet/minecraft/client/renderer/culling/b;IZ)V": "setupTerrain",
+      "v()V": "beginTerrainSolid",
+      "r()V": "beginTerrainCutoutMipped",
+      "A()V": "beginTerrainCutout",
+      "n()V": "endTerrain",
+      "j()V": "beginWaterPass",
+      "Q()V": "endWaterPass",
+      "f(Lnet/minecraft/client/renderer/sW;FI)V": "renderHandSolid",
+      "d(Lnet/minecraft/client/renderer/sW;FI)V": "renderHandTranslucent",
+      "T(Lnet/minecraft/client/renderer/Q;FZ)V": "renderItemInFirstPerson",
+      "H(Lnet/minecraft/client/renderer/sW;FI)V": "renderHandOverlays",
+      "P()V": "preRenderDamagedBlocks",
+      "q()V": "postRenderDamagedBlocks",
+      "m(Lnet/minecraft/client/renderer/sW;IFJ)V": "renderShadowPass",
+      "v(Lnet/minecraft/util/Qq;)V": "preRenderChunkLayer",
+      "u(Lnet/minecraft/util/Qq;)V": "postRenderChunkLayer",
+      "e()V": "setupArrayPointersVbo",
+      "Y()V": "useBeaconBeamProgram",
+      "L()V": "disableBlend",
+      "I()V": "beginArmorGlint",
+      "s()V": "endArmorGlint"
+    }
+  },
+  "net/Gz": {
+    "fields": {
+      "B:Ljava/lang/String;": "uniformName"
+    },
+    "methods": {
+      "A(II)F": "getFloatValue",
+      "X(Ljava/lang/Object;[Ljava/lang/Class;)Z": "isInstanceOfAny"
+    }
+  },
+  "net/Dk": {
+    "fields": {
+      "k:Ljava/lang/String;": "sourceTexture",
+      "R:Ljava/lang/String;": "targetTexture",
+      "X:I": "glTextureId",
+      "d:I": "targetX",
+      "I:I": "targetY",
+      "r:I": "frameWidth",
+      "L:I": "frameHeight",
+      "p:I": "activeFrame",
+      "u:Z": "interpolate",
+      "i:I": "interpolationStep",
+      "f:Z": "active",
+      "m:Z": "hasTexture"
+    },
+    "methods": {
+      "m()V": "updateAnimation",
+      "k()Z": "isActive",
+      "e()I": "getFrameCount",
+      "s()Z": "updateFrame",
+      "c(Lnet/VX;Lnet/VX;D)V": "renderInterpolatedFrame",
+      "y(IID)I": "lerpComponent"
+    }
+  },
+  "net/VX": {
+    "fields": {
+      "D:I": "index",
+      "O:I": "duration",
+      "F:I": "ticks"
+    },
+    "methods": {}
+  },
+  "net/GJ": {
+    "fields": {
+      "x:I": "textureUnit",
+      "b:Ljava/lang/String;": "path"
+    },
+    "methods": {
+      "f()I": "getTextureId",
+      "w()V": "deleteTexture",
+      "l()I": "getTextureTarget",
+      "c()I": "getTextureUnit"
+    }
+  },
+  "net/a": {
+    "fields": {},
+    "methods": {
+      "A(Ljava/util/Properties;[F)V": "loadWidths",
+      "u(Ljava/util/Properties;Ljava/lang/String;F)F": "getFloatProperty"
+    }
+  }
+}
